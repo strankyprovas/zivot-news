@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-01",
+ "date_cz": "01.12.2026",
+ "updated_at": "2026-12-01T08:31+01:00",
+ "sections": [
+  {
+   "key": "cr",
+   "title": "🇨🇿 Česká republika",
+   "items": [
+    {
+     "title": "Steinmeier přijel do Prahy na rozlučkovou návštěvu",
+     "text": "Německý prezident Frank-Walter Steinmeier dnes přijel na jednodenní návštěvu Prahy. Rozloučí se s prezidentem Petrem Pavlem a odpoledne jedná s premiérem Babišem v Kramářově vile. Mluvit mají o evropských otázkách, bezpečnosti a česko-německých vztazích, blíží se také 30. výročí česko-německé deklarace. Steinmeierovi končí mandát 18. března 2027."
+    },
+    {
+     "title": "Poradcem pro národní bezpečnost bude Jakub Landovský",
+     "text": "Vláda jmenovala Jakuba Landovského poradcem pro národní bezpečnost, oznámil to premiér Andrej Babiš. Kabinet také zvýšil kvóty na zastupitelských úřadech pro kvalifikované pracovníky ze zahraničí."
+    },
+    {
+     "title": "Policie dostane techniku proti dronům za 140 milionů",
+     "text": "Vláda schválila pro policii nákup technologií na ochranu proti dronům za 140 milionů korun. Oznámil to ministr vnitra Lubomír Metnar, technické detaily jsou utajené."
+    },
+    {
+     "title": "Od prosince platí změny stavebního zákona, senátoři se obrátí na Ústavní soud",
+     "text": "Od 1. prosince se v řízeních o povolení stavby zkracuje lhůta pro námitky a menší garáže už nepotřebují povolení. Další část reformy přijde 1. ledna 2027. Senátoři z klubu Starostů mají 17 podpisů potřebných k návrhu na zrušení novely. Vadí jim, jak byla připravena a přijata, a podle nich zvýhodňuje velké developery."
+    },
+    {
+     "title": "Na silnicích v listopadu zemřelo nejméně 35 lidí",
+     "text": "Podle dosavadních údajů policie zemřelo v listopadu na českých silnicích 35 lidí. Konečnou bilanci policie zveřejní zhruba týden po skončení měsíce."
+    }
+   ]
+  },
+  {
+   "key": "svet",
+   "title": "🌍 Svět",
+   "items": [
+    {
+     "title": "Výbuchy v Kyjevě, diplomacie pokračuje",
+     "text": "Z Kyjeva byly hlášeny výbuchy a Rusko tvrdí, že v Černém moři zasáhlo nákladní loď. Americký vyjednavač Kushner mluví o pozitivních rozhovorech o konci války. Velvyslanec USA při NATO Whitaker ale řekl, že dohoda teď vypadá méně nadějně. Rusko navrhlo od 5. prosince místní příměří, aby šlo opravit vedení k Záporožské jaderné elektrárně."
+    },
+    {
+     "title": "Kim Čong-un jede poprvé na státní návštěvu Číny",
+     "text": "Severokorejský vůdce odjel na pozvání Si Ťin-pchinga svým vlakem do Číny na první státní návštěvu. Analytici ji spojují s diplomacií vůči Washingtonu, protože Si se tento měsíc setká s Trumpem na summitu G20 v Miami."
+    },
+    {
+     "title": "Ve Španělsku vyhrála pravice, Sánchez odstupuje",
+     "text": "Pravice vyhrála španělské volby a do vlády se může dostat i krajní pravice. Pedro Sánchez po porážce odstoupil z čela socialistů a vzdal se poslaneckého mandátu."
+    },
+    {
+     "title": "Estonsko zavřelo hranici s Ruskem",
+     "text": "Estonsko uzavřelo hranici s Ruskem kvůli údajné sabotáži. Po Evropě přibývá žhářství, sabotáží a kyberútoků, které se připisují Rusku."
+    },
+    {
+     "title": "Írán hrozí útoky na americká datová centra",
+     "text": "Írán varoval, že pokud USA obnoví vojenskou akci proti němu, zaútočí na datová centra amerických firem na Blízkém východě. V Izraeli se rozpadly rozhovory o jednotě a Netanjahu svolává shromáždění."
+    }
+   ]
+  },
+  {
+   "key": "ekonomika",
+   "title": "📈 Ekonomika a trhy",
+   "items": [
+    {
+     "title": "Wall Street: technologie táhly pondělí, listopad byl ale ztrátový",
+     "text": "V pondělí 30. 11. posílil Nasdaq o 1,45 % na 24 479 bodů, S&P 500 o 0,65 % na 7 345 bodů a Dow Jones o 0,1 % na 50 824 bodů. Za celý listopad ale Nasdaq ztratil 3,8 % a S&P 500 3,1 %, což jsou největší měsíční poklesy od března. Uzavírací čísla za dnešní úterý zatím ve výsledcích vyhledávání nejsou."
+    },
+    {
+     "title": "Trhy čekají zvýšení sazeb Fedu, výnosy rostou",
+     "text": "Futures dávají asi 96% pravděpodobnost, že Fed 9. prosince zvýší sazby o čtvrt procentního bodu. Na zvýšení o půl bodu sázejí zhruba z 8 %. Výnos desetiletých amerických dluhopisů vzrostl asi na 4,95 % a dvouletých na 4,76 %. Tlačí je inflace, cenový index PCE roste meziročně o 3,8 %. Index volatility VIX je kolem 22."
+    },
+    {
+     "title": "Bitcoin spadl na 58 tisíc dolarů",
+     "text": "Bitcoin za 24 hodin ztratil asi 4 % na přibližně 58 000 USD a je nejníž od září 2024. Na trhu panuje „extrémní strach“ (index 20). Od říjnového rekordu z roku 2025 kolem 126 000 USD ztratil víc než polovinu."
+    },
+    {
+     "title": "Zlato a ropa oslabují",
+     "text": "Silnější dolar tlačí na zlato, které kleslo asi o 0,7 % k 3 627 USD za unci. Brent se drží kolem 90,7 USD za barel a WTI kolem 82,6 USD. Ropa má za sebou první měsíční ztrátu od června, i přes útoky na tankery v Hormuzském průlivu."
+    },
+    {
+     "title": "Evropské akcie v pondělí beze změny",
+     "text": "V pondělí uzavřel STOXX 600 prakticky beze změny (+0,01 %) na 643,92 bodu. DAX ztratil 0,27 % na 25 374 bodů, CAC 40 0,07 % a FTSE 100 0,03 %. Nejlépe si vedly energetika a suroviny. Trhy reagovaly i na vítězství pravice ve Španělsku."
+    }
+   ]
+  }
+ ]
+}

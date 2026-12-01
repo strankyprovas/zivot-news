@@ -1,35 +1,31 @@
 {
- "date": "2026-11-29",
- "date_cz": "29.11.2026",
- "updated_at": "2026-11-29T23:59+01:00",
+ "date": "2026-12-01",
+ "date_cz": "01.12.2026",
+ "updated_at": "2026-12-01T08:31+01:00",
  "sections": [
   {
    "key": "cr",
    "title": "🇨🇿 Česká republika",
    "items": [
     {
-     "title": "Portál občana kvůli pokusu o kyberútok nefungoval",
-     "text": "Portál občana byl v neděli ráno dočasně nedostupný, protože se o něj někdo pokusil kybernetickým útokem. Digitální a informační agentura ho preventivně vypnula spolu s Portálem veřejné správy. Podle úřadů žádné údaje neunikly."
+     "title": "Steinmeier přijel do Prahy na rozlučkovou návštěvu",
+     "text": "Německý prezident Frank-Walter Steinmeier dnes přijel na jednodenní návštěvu Prahy. Rozloučí se s prezidentem Petrem Pavlem a odpoledne jedná s premiérem Babišem v Kramářově vile. Mluvit mají o evropských otázkách, bezpečnosti a česko-německých vztazích, blíží se také 30. výročí česko-německé deklarace. Steinmeierovi končí mandát 18. března 2027."
     },
     {
-     "title": "Prezident Pavel kritizoval ministra obrany Zůnu",
-     "text": "Prezident Petr Pavel ministrovi obrany Zůnovi vytkl, že blokuje cesty náčelníka generálního štábu na Ukrajinu. Ministr Zůna na kritiku veřejně odpověděl."
+     "title": "Poradcem pro národní bezpečnost bude Jakub Landovský",
+     "text": "Vláda jmenovala Jakuba Landovského poradcem pro národní bezpečnost, oznámil to premiér Andrej Babiš. Kabinet také zvýšil kvóty na zastupitelských úřadech pro kvalifikované pracovníky ze zahraničí."
     },
     {
-     "title": "Babiš: opozice blokuje důležité zákony",
-     "text": "Premiér Andrej Babiš obvinil opozici, že brzdí přijetí důležitých zákonů. Zmínil také, že se připravuje jeho cesta do Číny."
+     "title": "Policie dostane techniku proti dronům za 140 milionů",
+     "text": "Vláda schválila pro policii nákup technologií na ochranu proti dronům za 140 milionů korun. Oznámil to ministr vnitra Lubomír Metnar, technické detaily jsou utajené."
     },
     {
-     "title": "Schillerová o financování ČT a ČRo",
-     "text": "Ministryně Alena Schillerová uvedla, že Česká televize a Český rozhlas se zřejmě nebudou financovat ze státního rozpočtu ani z nové daně."
+     "title": "Od prosince platí změny stavebního zákona, senátoři se obrátí na Ústavní soud",
+     "text": "Od 1. prosince se v řízeních o povolení stavby zkracuje lhůta pro námitky a menší garáže už nepotřebují povolení. Další část reformy přijde 1. ledna 2027. Senátoři z klubu Starostů mají 17 podpisů potřebných k návrhu na zrušení novely. Vadí jim, jak byla připravena a přijata, a podle nich zvýhodňuje velké developery."
     },
     {
-     "title": "Silné mrazy a sněhové jazyky",
-     "text": "Na Jizerce ráno naměřili −24,2 °C. Meteorologové varují před silným větrem a sněhem, na Vysočině mohou vznikat sněhové jazyky. V příštích dnech mají mrazy dosáhnout až −15 °C a ve čtvrtek hrozí ledovka."
-    },
-    {
-     "title": "Rekordní aukce obrazu Toyen",
-     "text": "Obraz malířky Toyen se v Praze vydražil za rekordních 116,4 milionu korun."
+     "title": "Na silnicích v listopadu zemřelo nejméně 35 lidí",
+     "text": "Podle dosavadních údajů policie zemřelo v listopadu na českých silnicích 35 lidí. Konečnou bilanci policie zveřejní zhruba týden po skončení měsíce."
     }
    ]
   },
@@ -38,28 +34,24 @@
    "title": "🌍 Svět",
    "items": [
     {
-     "title": "Španělsko volí nový parlament",
-     "text": "Španělé v neděli volí 350 poslanců a 208 senátorů a volební účast byla v průběžném měření rekordní. V předvolebním průzkumu Sigma Dos vedla Lidová strana (PP) s 30,8 %, před socialisty (PSOE) s 25,3 % a stranou Vox s 19,6 %. Lidová strana nevyloučila spolupráci s Voxem. Výsledky zatím nebyly k dispozici."
+     "title": "Výbuchy v Kyjevě, diplomacie pokračuje",
+     "text": "Z Kyjeva byly hlášeny výbuchy a Rusko tvrdí, že v Černém moři zasáhlo nákladní loď. Americký vyjednavač Kushner mluví o pozitivních rozhovorech o konci války. Velvyslanec USA při NATO Whitaker ale řekl, že dohoda teď vypadá méně nadějně. Rusko navrhlo od 5. prosince místní příměří, aby šlo opravit vedení k Záporožské jaderné elektrárně."
     },
     {
-     "title": "Tanker v Hormuzském průlivu najel na minu",
-     "text": "Podle íránské armády začal v Hormuzském průlivu hořet ropný tanker poté, co narazil na námořní minu."
+     "title": "Kim Čong-un jede poprvé na státní návštěvu Číny",
+     "text": "Severokorejský vůdce odjel na pozvání Si Ťin-pchinga svým vlakem do Číny na první státní návštěvu. Analytici ji spojují s diplomacií vůči Washingtonu, protože Si se tento měsíc setká s Trumpem na summitu G20 v Miami."
     },
     {
-     "title": "Výbuch ve škole v Afghánistánu",
-     "text": "Při výbuchu ve škole v provincii Kunar zemřelo 10 lidí a asi 110 bylo zraněno. Většinou jde o děti."
+     "title": "Ve Španělsku vyhrála pravice, Sánchez odstupuje",
+     "text": "Pravice vyhrála španělské volby a do vlády se může dostat i krajní pravice. Pedro Sánchez po porážce odstoupil z čela socialistů a vzdal se poslaneckého mandátu."
     },
     {
-     "title": "Hútíové vystřelili rakety na Saúdskou Arábii",
-     "text": "Koalice vedená Saúdskou Arábií uvedla, že zachytila tři balistické rakety, které vystřelili jemenští hútíové. Koalice slíbila odvetu."
+     "title": "Estonsko zavřelo hranici s Ruskem",
+     "text": "Estonsko uzavřelo hranici s Ruskem kvůli údajné sabotáži. Po Evropě přibývá žhářství, sabotáží a kyberútoků, které se připisují Rusku."
     },
     {
-     "title": "Myanmar: nálety armády zabily přes 70 lidí",
-     "text": "Podle zpráv zabily nálety myanmarské armády během dvou dnů více než 70 lidí, mezi nimi i děti."
-    },
-    {
-     "title": "Tribunál odmítl návrh Argentiny kvůli Falklandům",
-     "text": "Mezinárodní tribunál poměrem hlasů 18 : 3 odmítl žádost Argentiny o dočasné zastavení ropného projektu Sea Lion u Falklandských ostrovů za 2,1 miliardy dolarů."
+     "title": "Írán hrozí útoky na americká datová centra",
+     "text": "Írán varoval, že pokud USA obnoví vojenskou akci proti němu, zaútočí na datová centra amerických firem na Blízkém východě. V Izraeli se rozpadly rozhovory o jednotě a Netanjahu svolává shromáždění."
     }
    ]
   },
@@ -68,28 +60,24 @@
    "title": "📈 Ekonomika a trhy",
    "items": [
     {
-     "title": "Wall Street posílila ve zkráceném obchodování na Black Friday",
-     "text": "V neděli se neobchodovalo, poslední obchodní den byl pátek 27. 11. Ve zkrácené seanci po Dni díkůvzdání vzrostl S&P 500 o 1,60 % na 7 297,49 bodu, Dow Jones o 1,18 % na 50 774,94 bodu a Nasdaq o 2,31 % na 24 129,50 bodu."
+     "title": "Wall Street: technologie táhly pondělí, listopad byl ale ztrátový",
+     "text": "V pondělí 30. 11. posílil Nasdaq o 1,45 % na 24 479 bodů, S&P 500 o 0,65 % na 7 345 bodů a Dow Jones o 0,1 % na 50 824 bodů. Za celý listopad ale Nasdaq ztratil 3,8 % a S&P 500 3,1 %, což jsou největší měsíční poklesy od března. Uzavírací čísla za dnešní úterý zatím ve výsledcích vyhledávání nejsou."
     },
     {
-     "title": "Nejlepší týden pro S&P 500 od dubna 2025",
-     "text": "Za týden přidal S&P 500 asi 5,6 %, Dow Jones 5,5 % (nejvíc od roku 2022) a Nasdaq 6,7 %. Růst táhly akcie firem kolem umělé inteligence a čipů, které předtím stály za listopadovým propadem. Za celý listopad je ale index stále v minusu."
+     "title": "Trhy čekají zvýšení sazeb Fedu, výnosy rostou",
+     "text": "Futures dávají asi 96% pravděpodobnost, že Fed 9. prosince zvýší sazby o čtvrt procentního bodu. Na zvýšení o půl bodu sázejí zhruba z 8 %. Výnos desetiletých amerických dluhopisů vzrostl asi na 4,95 % a dvouletých na 4,76 %. Tlačí je inflace, cenový index PCE roste meziročně o 3,8 %. Index volatility VIX je kolem 22."
     },
     {
-     "title": "Výrazně rostly SanDisk, Dell a Amazon",
-     "text": "Akcie SanDisku v pátek vyskočily o 15,96 %, Dell posílil o 6,70 %. Amazon přidal 3,96 % díky silné poptávce na Black Friday."
+     "title": "Bitcoin spadl na 58 tisíc dolarů",
+     "text": "Bitcoin za 24 hodin ztratil asi 4 % na přibližně 58 000 USD a je nejníž od září 2024. Na trhu panuje „extrémní strach“ (index 20). Od říjnového rekordu z roku 2025 kolem 126 000 USD ztratil víc než polovinu."
     },
     {
-     "title": "Bitcoin se drží těsně pod 60 000 dolarů",
-     "text": "Bitcoin se v neděli obchodoval zhruba za 58 900 až 60 300 dolarů. Za listopad ztratil asi 25 % z úrovně kolem 79 700 dolarů. Ether stál přibližně 1 634 dolarů."
+     "title": "Zlato a ropa oslabují",
+     "text": "Silnější dolar tlačí na zlato, které kleslo asi o 0,7 % k 3 627 USD za unci. Brent se drží kolem 90,7 USD za barel a WTI kolem 82,6 USD. Ropa má za sebou první měsíční ztrátu od června, i přes útoky na tankery v Hormuzském průlivu."
     },
     {
-     "title": "Zlato si po třech týdnech připsalo týdenní zisk",
-     "text": "Spotová cena zlata uzavřela pátek kolem 3 653 dolarů za unci a za týden vzrostla o 3,25 %. Ve středu 25. 11. přitom spadla na nejnižší úroveň od srpna 2025."
-    },
-    {
-     "title": "Trhy čekají, že Fed v prosinci zvýší sazby",
-     "text": "Futures k 27. 11. ukazovaly 99,4% pravděpodobnost, že Fed na zasedání 8.–9. prosince zvýší sazby o 0,25 procentního bodu. Klíčovým údajem tohoto týdne bude zpráva o americkém trhu práce za listopad, která vyjde 4. prosince."
+     "title": "Evropské akcie v pondělí beze změny",
+     "text": "V pondělí uzavřel STOXX 600 prakticky beze změny (+0,01 %) na 643,92 bodu. DAX ztratil 0,27 % na 25 374 bodů, CAC 40 0,07 % a FTSE 100 0,03 %. Nejlépe si vedly energetika a suroviny. Trhy reagovaly i na vítězství pravice ve Španělsku."
     }
    ]
   }
