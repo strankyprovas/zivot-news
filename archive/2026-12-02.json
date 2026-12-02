@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-02",
+ "date_cz": "02.12.2026",
+ "updated_at": "2026-12-02T15:18+01:00",
+ "sections": [
+  {
+   "key": "cr",
+   "title": "🇨🇿 Česká republika",
+   "items": [
+    {
+     "title": "Sněmovna hlasuje o rozpočtu na rok 2027",
+     "text": "Poslanci dnes ve třetím čtení schvalují státní rozpočet na rok 2027 se schodkem 386 miliard korun. Je to druhý nejvyšší schodek v historii. Spolu s rozpočtem se hlasuje i o příspěvku pro důchodce. Výsledek závěrečného hlasování se zatím nepodařilo ověřit."
+    },
+    {
+     "title": "Schillerová odmítla návrhy opozice k rozpočtu",
+     "text": "Ministryně financí Alena Schillerová podle ČT odmítla pozměňovací návrhy opozice. Rozpočet podle ní je reálný a pravdivý. Pirátská poslankyně Andrea Hoffmannová chce převést 200 milionů korun z dotací pro agroholdingy na divadla, orchestry a sbory."
+    },
+    {
+     "title": "Šéfovi antimonopolního úřadu končí mandát",
+     "text": "Petru Mlsnovi dnes končí šestiletý mandát předsedy Úřadu pro ochranu hospodářské soutěže. Prezident Pavel chtěl s premiérem Babišem probrat výběr nástupce. Mlsna se o funkci může ucházet znovu."
+    },
+    {
+     "title": "Kauza Visapoint se znovu otevře",
+     "text": "Podle ČTK uspěla nejvyšší státní zástupkyně Lenka Bradáčová u Nejvyššího soudu. Kauza Visapoint se tak vrací k novému projednání."
+    },
+    {
+     "title": "Silné mrazy a ve čtvrtek hrozí ledovka",
+     "text": "V noci na středu klesly teploty v Česku na −7 až −12 °C, místy až na −14 °C, a ČHMÚ upozorňoval na silnou zátěž chladem. Na čtvrtek předpovědi varují před ledovkou."
+    },
+    {
+     "title": "Přibývá respiračních infekcí",
+     "text": "V Jihočeském kraji stoupla nemocnost akutními infekcemi dýchacích cest o 17 % na 1 193 případů na 100 tisíc obyvatel."
+    }
+   ]
+  },
+  {
+   "key": "svet",
+   "title": "🌍 Svět",
+   "items": [
+    {
+     "title": "Napětí v Hormuzském průlivu roste",
+     "text": "Íránské revoluční gardy oznámily, že tři tankery při vyplouvání z Hormuzského průlivu narazily na miny. Předseda íránského parlamentu Ghalíbáf varoval, že pokud Írán kvůli americké námořní blokádě nemůže vyvážet ropu, nebude ji vyvážet ani žádný jiný stát v Zálivu. Írán také hrozí útoky na ropovody a exportní terminály."
+    },
+    {
+     "title": "OSN: Izrael se mohl v Libanonu dopustit válečných zločinů",
+     "text": "Úřad OSN pro lidská práva uvádí, že existují rozumné důvody se domnívat, že Izrael při operacích v Libanonu spáchal válečné zločiny a možná i zločiny proti lidskosti. Zpráva upozorňuje i na útoky Hizballáhu na sever Izraele."
+    },
+    {
+     "title": "Gazu zasáhly přívalové deště",
+     "text": "Silné deště zaplavily tisíce stanů vysídlených Palestinců a také některá nemocniční oddělení. Lidé stany zpevňovali pytli s pískem."
+    },
+    {
+     "title": "Čína hlídkuje nad Východočínským mořem",
+     "text": "Čínská armáda podle agentury Reuters provedla bojové letecké hlídky nad Východočínským mořem. Označila je za reakci na „provokace“ Japonska."
+    },
+    {
+     "title": "Desítky mrtvých při útocích v Nigérii",
+     "text": "Bandité podle zpráv zabili ve státě Niger na severu Nigérie více než 52 obyvatel. Při dalším, samostatném útoku ozbrojenci zabili přes 40 lidí."
+    },
+    {
+     "title": "Nejvyšší soud USA projednává pušky typu AR-15",
+     "text": "Americký Nejvyšší soud vyslechl argumenty k otázce, zda pušky typu AR-15 chrání druhý dodatek ústavy. OSN mezitím odsoudila pokračující násilí armády v Myanmaru a nálety, při kterých umírají civilisté."
+    }
+   ]
+  },
+  {
+   "key": "ekonomika",
+   "title": "📈 Ekonomika a trhy",
+   "items": [
+    {
+     "title": "Zemřel Warren Buffett",
+     "text": "Legendární investor a čestný předseda Berkshire Hathaway zemřel v úterý ve věku 96 let. Akcie Berkshire třídy B po zprávě oslabily v mimoburzovním obchodování zhruba o 1 %. Firmu od ledna vede jako CEO Greg Abel."
+    },
+    {
+     "title": "Wall Street: úterní růst, ve středu opatrný start",
+     "text": "V úterý trhy uzavřely v zisku: S&P 500 posílil o 0,8 % na 7 404,20 bodu, Nasdaq o 1,3 % na 24 800,05 bodu a Dow Jones o 0,2 % na 50 935,33 bodu. Ve středu před otevřením futures na Nasdaq 100 ztrácely až kolem 0,9 %, protože čipové firmy vybíraly zisky. Středeční uzavírací hodnoty nebyly v dostupných zdrojích k dispozici."
+    },
+    {
+     "title": "Ropa prudce zdražuje kvůli Íránu",
+     "text": "Brent posílil zhruba o 4,8 % na přibližně 95 USD za barel a ve středu se obchodoval kolem 96 USD. WTI stála asi 87,5 USD. Goldman Sachs zvýšil prosincový odhad ceny Brentu z 90 na 105 USD."
+    },
+    {
+     "title": "ADP: soukromý sektor přidal 76 tisíc míst",
+     "text": "Soukromí zaměstnavatelé v USA v listopadu vytvořili 76 tisíc pracovních míst, odhady se pohybovaly mezi 75 a 80 tisíci. Říjnové číslo bylo zpětně sníženo z 86 na 67 tisíc. Výnos desetiletých amerických dluhopisů se drží kolem 5 % a trh teď čeká na páteční oficiální data o pracovním trhu."
+    },
+    {
+     "title": "Nvidia pod tlakem kvůli výslechu Huanga",
+     "text": "Akcie Nvidie po úterním růstu o 2,7 % ve středu před otevřením oslabovaly. Investoři reagovali na neveřejnou výpověď bývalého šéfa Jensena Huanga před výbory Sněmovny reprezentantů, která souvisí s vyšetřováním jeho vazeb na manažerku firmy Megaspeed. Ve čtvrtek má Huang veřejně vypovídat před Senátem."
+    },
+    {
+     "title": "Bitcoin a zlato",
+     "text": "Bitcoin se drží kolem 60 tisíc USD, zdroje se ale v údajích o denním pohybu rozcházejí (od −2,3 % do +1,7 %). Zlato se obchoduje zhruba mezi 3 630 a 3 660 USD za unci."
+    }
+   ]
+  }
+ ]
+}
