@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-03",
+ "date_cz": "03.12.2026",
+ "updated_at": "2026-12-03T19:37+01:00",
+ "sections": [
+  {
+   "key": "cr",
+   "title": "🇨🇿 Česká republika",
+   "items": [
+    {
+     "title": "Policejní zásah u lobbisty Iva Rittiga",
+     "text": "Detektivové z Národní centrály proti organizovanému zločinu (NCOZ) zasahovali v domě lobbisty Iva Rittiga na pražských Vinohradech. Podle státního zastupitelství jde o podezření z krácení daní. Obviněn zatím nebyl nikdo."
+    },
+    {
+     "title": "Liberty Ostrava definitivně prohrála spor o emisní povolenky",
+     "text": "Nejvyšší správní soud potvrdil firmě pokutu zhruba pět miliard korun za emisní povolenky. Spor se státem tím pro ni definitivně skončil."
+    },
+    {
+     "title": "Česko nepodpořilo půjčku Ukrajině",
+     "text": "Česká vláda Andreje Babiše se nepřipojila k podpoře unijní půjčky Ukrajině. Kritici varují, že Česko může přijít o vliv v EU."
+    },
+    {
+     "title": "Spotové ceny elektřiny rekordně vzrostly",
+     "text": "Kvůli bezvětří, malému množství slunce a drahému plynu se cena megawatthodiny na spotovém trhu přiblížila 937 eurům."
+    },
+    {
+     "title": "MŠMT chce změnit přijímačky na střední školy",
+     "text": "Ministerstvo školství navrhuje, aby žáci psali povinné testy ještě před podáním přihlášek. Od jara 2029 by deváťáky k jednotné přijímací zkoušce přihlašovaly jejich základní školy."
+    },
+    {
+     "title": "České dráhy budou propouštět",
+     "text": "Propouštění se týká i generálního ředitelství ČD. Na víkend meteorologové hlásí mrazy a málo slunce."
+    }
+   ]
+  },
+  {
+   "key": "svet",
+   "title": "🌍 Svět",
+   "items": [
+    {
+     "title": "Ruské útoky na Ukrajinu si vyžádaly desítky obětí",
+     "text": "Při středečních ruských útocích zemřelo na Ukrajině nejméně 21 lidí, z toho 9 v Kyjevě, kde bylo zhruba 60 zraněných. Ve čtvrtek byl v Kyjevě zasažen nákupní areál a nejméně sedm lidí se zranilo. Německo si kvůli incidentu s dronem v Kyjevě předvolalo ruského velvyslance."
+    },
+    {
+     "title": "V Hormuzském průlivu explodoval další tanker",
+     "text": "Íránské Revoluční gardy uvedly, že další ropný tanker najel v Hormuzském průlivu na íránskou námořní minu a explodoval."
+    },
+    {
+     "title": "Útok Húsíů na základnu v Saúdské Arábii",
+     "text": "Při útoku jemenských Húsíů na vojenskou základnu v Saúdské Arábii podle zpráv zahynuli nejméně čtyři syrští vojáci."
+    },
+    {
+     "title": "Tragédie migrantů u Mauritánie",
+     "text": "Podle senegalského představitele, kterého cituje BBC, zemřelo nejméně 224 lidí, když se u pobřeží Mauritánie převrhla loď s migranty."
+    },
+    {
+     "title": "Listopadové oteplení poprvé nad 2 °C",
+     "text": "Podle dat byla průměrná globální povrchová teplota v listopadu o více než 2 °C vyšší než před průmyslovou revolucí. OSN uvádí, že silný El Niño se blíží vrcholu."
+    },
+    {
+     "title": "Nepál prohlásil za mrtvé tisíce pohřešovaných",
+     "text": "Úřady oficiálně prohlásily za mrtvé tisíce lidí, kteří se pohřešují po ničivých srpnových povodních."
+    }
+   ]
+  },
+  {
+   "key": "ekonomika",
+   "title": "📈 Ekonomika a trhy",
+   "items": [
+    {
+     "title": "Bitcoin padl na dvouleté minimum",
+     "text": "Bitcoin klesl o více než 13 % až na zhruba 50 862 USD, nejníž za víc než dva roky. Později se podle některých zdrojů vrátil nad 54 000 USD. Výprodej spustilo varování americké NSA, že nové objevy v oblasti AI mohou ohrozit šifrování. Akcie Strategy, Coinbase a Robinhood klesaly, kybernetická bezpečnost a kvantové výpočty naopak rostly."
+    },
+    {
+     "title": "Wall Street během dne smíšená, závěrečná čísla zatím chybí",
+     "text": "Kolem poledne východoamerického času byl Dow Jones níž o 182 bodů (−0,4 %), Nasdaq výš o 0,5 % a S&P 500 o 0,1 %. S&P 500 se tak vrátil z ranní ztráty 0,8 %. Ve středu Dow Jones uzavřel na 51 257 bodech (+0,63 %), S&P 500 na 7 401 bodech (−0,04 %) a Nasdaq na 24 689 bodech (−0,45 %)."
+    },
+    {
+     "title": "Nvidia: Huang vypovídal před Senátem",
+     "text": "Šéf Nvidie Jensen Huang vypovídal v americkém Senátu kvůli obavám z pašování čipů. Akcie Nvidie ráno klesly až o 3,7 %, ztrátu pak krátce smazaly a poté se vrátily k poklesu kolem 0,4 %."
+    },
+    {
+     "title": "Evropské akcie blízko rekordu",
+     "text": "STOXX 600 ve středu zavřel na rekordních 656,76 bodu (+0,11 %) a DAX na 25 826 bodech (+0,10 %). Ve čtvrtek dopoledne STOXX 600 rostl o 0,3 % na 658 bodů. Investoři čekají na páteční data z amerického trhu práce, která napoví, jak bude Fed postupovat se sazbami v roce 2027."
+    },
+    {
+     "title": "Energie: rekordní spotová cena elektřiny",
+     "text": "Spotová cena elektřiny se na českém trhu přiblížila 937 EUR/MWh. Důvodem je slabá výroba z větru a slunce a drahý plyn. Na ropný trh dál působí napětí kolem Hormuzského průlivu."
+    }
+   ]
+  }
+ ]
+}

@@ -1,35 +1,35 @@
 {
- "date": "2026-12-02",
- "date_cz": "02.12.2026",
- "updated_at": "2026-12-02T15:18+01:00",
+ "date": "2026-12-03",
+ "date_cz": "03.12.2026",
+ "updated_at": "2026-12-03T19:37+01:00",
  "sections": [
   {
    "key": "cr",
    "title": "🇨🇿 Česká republika",
    "items": [
     {
-     "title": "Sněmovna hlasuje o rozpočtu na rok 2027",
-     "text": "Poslanci dnes ve třetím čtení schvalují státní rozpočet na rok 2027 se schodkem 386 miliard korun. Je to druhý nejvyšší schodek v historii. Spolu s rozpočtem se hlasuje i o příspěvku pro důchodce. Výsledek závěrečného hlasování se zatím nepodařilo ověřit."
+     "title": "Policejní zásah u lobbisty Iva Rittiga",
+     "text": "Detektivové z Národní centrály proti organizovanému zločinu (NCOZ) zasahovali v domě lobbisty Iva Rittiga na pražských Vinohradech. Podle státního zastupitelství jde o podezření z krácení daní. Obviněn zatím nebyl nikdo."
     },
     {
-     "title": "Schillerová odmítla návrhy opozice k rozpočtu",
-     "text": "Ministryně financí Alena Schillerová podle ČT odmítla pozměňovací návrhy opozice. Rozpočet podle ní je reálný a pravdivý. Pirátská poslankyně Andrea Hoffmannová chce převést 200 milionů korun z dotací pro agroholdingy na divadla, orchestry a sbory."
+     "title": "Liberty Ostrava definitivně prohrála spor o emisní povolenky",
+     "text": "Nejvyšší správní soud potvrdil firmě pokutu zhruba pět miliard korun za emisní povolenky. Spor se státem tím pro ni definitivně skončil."
     },
     {
-     "title": "Šéfovi antimonopolního úřadu končí mandát",
-     "text": "Petru Mlsnovi dnes končí šestiletý mandát předsedy Úřadu pro ochranu hospodářské soutěže. Prezident Pavel chtěl s premiérem Babišem probrat výběr nástupce. Mlsna se o funkci může ucházet znovu."
+     "title": "Česko nepodpořilo půjčku Ukrajině",
+     "text": "Česká vláda Andreje Babiše se nepřipojila k podpoře unijní půjčky Ukrajině. Kritici varují, že Česko může přijít o vliv v EU."
     },
     {
-     "title": "Kauza Visapoint se znovu otevře",
-     "text": "Podle ČTK uspěla nejvyšší státní zástupkyně Lenka Bradáčová u Nejvyššího soudu. Kauza Visapoint se tak vrací k novému projednání."
+     "title": "Spotové ceny elektřiny rekordně vzrostly",
+     "text": "Kvůli bezvětří, malému množství slunce a drahému plynu se cena megawatthodiny na spotovém trhu přiblížila 937 eurům."
     },
     {
-     "title": "Silné mrazy a ve čtvrtek hrozí ledovka",
-     "text": "V noci na středu klesly teploty v Česku na −7 až −12 °C, místy až na −14 °C, a ČHMÚ upozorňoval na silnou zátěž chladem. Na čtvrtek předpovědi varují před ledovkou."
+     "title": "MŠMT chce změnit přijímačky na střední školy",
+     "text": "Ministerstvo školství navrhuje, aby žáci psali povinné testy ještě před podáním přihlášek. Od jara 2029 by deváťáky k jednotné přijímací zkoušce přihlašovaly jejich základní školy."
     },
     {
-     "title": "Přibývá respiračních infekcí",
-     "text": "V Jihočeském kraji stoupla nemocnost akutními infekcemi dýchacích cest o 17 % na 1 193 případů na 100 tisíc obyvatel."
+     "title": "České dráhy budou propouštět",
+     "text": "Propouštění se týká i generálního ředitelství ČD. Na víkend meteorologové hlásí mrazy a málo slunce."
     }
    ]
   },
@@ -38,28 +38,28 @@
    "title": "🌍 Svět",
    "items": [
     {
-     "title": "Napětí v Hormuzském průlivu roste",
-     "text": "Íránské revoluční gardy oznámily, že tři tankery při vyplouvání z Hormuzského průlivu narazily na miny. Předseda íránského parlamentu Ghalíbáf varoval, že pokud Írán kvůli americké námořní blokádě nemůže vyvážet ropu, nebude ji vyvážet ani žádný jiný stát v Zálivu. Írán také hrozí útoky na ropovody a exportní terminály."
+     "title": "Ruské útoky na Ukrajinu si vyžádaly desítky obětí",
+     "text": "Při středečních ruských útocích zemřelo na Ukrajině nejméně 21 lidí, z toho 9 v Kyjevě, kde bylo zhruba 60 zraněných. Ve čtvrtek byl v Kyjevě zasažen nákupní areál a nejméně sedm lidí se zranilo. Německo si kvůli incidentu s dronem v Kyjevě předvolalo ruského velvyslance."
     },
     {
-     "title": "OSN: Izrael se mohl v Libanonu dopustit válečných zločinů",
-     "text": "Úřad OSN pro lidská práva uvádí, že existují rozumné důvody se domnívat, že Izrael při operacích v Libanonu spáchal válečné zločiny a možná i zločiny proti lidskosti. Zpráva upozorňuje i na útoky Hizballáhu na sever Izraele."
+     "title": "V Hormuzském průlivu explodoval další tanker",
+     "text": "Íránské Revoluční gardy uvedly, že další ropný tanker najel v Hormuzském průlivu na íránskou námořní minu a explodoval."
     },
     {
-     "title": "Gazu zasáhly přívalové deště",
-     "text": "Silné deště zaplavily tisíce stanů vysídlených Palestinců a také některá nemocniční oddělení. Lidé stany zpevňovali pytli s pískem."
+     "title": "Útok Húsíů na základnu v Saúdské Arábii",
+     "text": "Při útoku jemenských Húsíů na vojenskou základnu v Saúdské Arábii podle zpráv zahynuli nejméně čtyři syrští vojáci."
     },
     {
-     "title": "Čína hlídkuje nad Východočínským mořem",
-     "text": "Čínská armáda podle agentury Reuters provedla bojové letecké hlídky nad Východočínským mořem. Označila je za reakci na „provokace“ Japonska."
+     "title": "Tragédie migrantů u Mauritánie",
+     "text": "Podle senegalského představitele, kterého cituje BBC, zemřelo nejméně 224 lidí, když se u pobřeží Mauritánie převrhla loď s migranty."
     },
     {
-     "title": "Desítky mrtvých při útocích v Nigérii",
-     "text": "Bandité podle zpráv zabili ve státě Niger na severu Nigérie více než 52 obyvatel. Při dalším, samostatném útoku ozbrojenci zabili přes 40 lidí."
+     "title": "Listopadové oteplení poprvé nad 2 °C",
+     "text": "Podle dat byla průměrná globální povrchová teplota v listopadu o více než 2 °C vyšší než před průmyslovou revolucí. OSN uvádí, že silný El Niño se blíží vrcholu."
     },
     {
-     "title": "Nejvyšší soud USA projednává pušky typu AR-15",
-     "text": "Americký Nejvyšší soud vyslechl argumenty k otázce, zda pušky typu AR-15 chrání druhý dodatek ústavy. OSN mezitím odsoudila pokračující násilí armády v Myanmaru a nálety, při kterých umírají civilisté."
+     "title": "Nepál prohlásil za mrtvé tisíce pohřešovaných",
+     "text": "Úřady oficiálně prohlásily za mrtvé tisíce lidí, kteří se pohřešují po ničivých srpnových povodních."
     }
    ]
   },
@@ -68,28 +68,24 @@
    "title": "📈 Ekonomika a trhy",
    "items": [
     {
-     "title": "Zemřel Warren Buffett",
-     "text": "Legendární investor a čestný předseda Berkshire Hathaway zemřel v úterý ve věku 96 let. Akcie Berkshire třídy B po zprávě oslabily v mimoburzovním obchodování zhruba o 1 %. Firmu od ledna vede jako CEO Greg Abel."
+     "title": "Bitcoin padl na dvouleté minimum",
+     "text": "Bitcoin klesl o více než 13 % až na zhruba 50 862 USD, nejníž za víc než dva roky. Později se podle některých zdrojů vrátil nad 54 000 USD. Výprodej spustilo varování americké NSA, že nové objevy v oblasti AI mohou ohrozit šifrování. Akcie Strategy, Coinbase a Robinhood klesaly, kybernetická bezpečnost a kvantové výpočty naopak rostly."
     },
     {
-     "title": "Wall Street: úterní růst, ve středu opatrný start",
-     "text": "V úterý trhy uzavřely v zisku: S&P 500 posílil o 0,8 % na 7 404,20 bodu, Nasdaq o 1,3 % na 24 800,05 bodu a Dow Jones o 0,2 % na 50 935,33 bodu. Ve středu před otevřením futures na Nasdaq 100 ztrácely až kolem 0,9 %, protože čipové firmy vybíraly zisky. Středeční uzavírací hodnoty nebyly v dostupných zdrojích k dispozici."
+     "title": "Wall Street během dne smíšená, závěrečná čísla zatím chybí",
+     "text": "Kolem poledne východoamerického času byl Dow Jones níž o 182 bodů (−0,4 %), Nasdaq výš o 0,5 % a S&P 500 o 0,1 %. S&P 500 se tak vrátil z ranní ztráty 0,8 %. Ve středu Dow Jones uzavřel na 51 257 bodech (+0,63 %), S&P 500 na 7 401 bodech (−0,04 %) a Nasdaq na 24 689 bodech (−0,45 %)."
     },
     {
-     "title": "Ropa prudce zdražuje kvůli Íránu",
-     "text": "Brent posílil zhruba o 4,8 % na přibližně 95 USD za barel a ve středu se obchodoval kolem 96 USD. WTI stála asi 87,5 USD. Goldman Sachs zvýšil prosincový odhad ceny Brentu z 90 na 105 USD."
+     "title": "Nvidia: Huang vypovídal před Senátem",
+     "text": "Šéf Nvidie Jensen Huang vypovídal v americkém Senátu kvůli obavám z pašování čipů. Akcie Nvidie ráno klesly až o 3,7 %, ztrátu pak krátce smazaly a poté se vrátily k poklesu kolem 0,4 %."
     },
     {
-     "title": "ADP: soukromý sektor přidal 76 tisíc míst",
-     "text": "Soukromí zaměstnavatelé v USA v listopadu vytvořili 76 tisíc pracovních míst, odhady se pohybovaly mezi 75 a 80 tisíci. Říjnové číslo bylo zpětně sníženo z 86 na 67 tisíc. Výnos desetiletých amerických dluhopisů se drží kolem 5 % a trh teď čeká na páteční oficiální data o pracovním trhu."
+     "title": "Evropské akcie blízko rekordu",
+     "text": "STOXX 600 ve středu zavřel na rekordních 656,76 bodu (+0,11 %) a DAX na 25 826 bodech (+0,10 %). Ve čtvrtek dopoledne STOXX 600 rostl o 0,3 % na 658 bodů. Investoři čekají na páteční data z amerického trhu práce, která napoví, jak bude Fed postupovat se sazbami v roce 2027."
     },
     {
-     "title": "Nvidia pod tlakem kvůli výslechu Huanga",
-     "text": "Akcie Nvidie po úterním růstu o 2,7 % ve středu před otevřením oslabovaly. Investoři reagovali na neveřejnou výpověď bývalého šéfa Jensena Huanga před výbory Sněmovny reprezentantů, která souvisí s vyšetřováním jeho vazeb na manažerku firmy Megaspeed. Ve čtvrtek má Huang veřejně vypovídat před Senátem."
-    },
-    {
-     "title": "Bitcoin a zlato",
-     "text": "Bitcoin se drží kolem 60 tisíc USD, zdroje se ale v údajích o denním pohybu rozcházejí (od −2,3 % do +1,7 %). Zlato se obchoduje zhruba mezi 3 630 a 3 660 USD za unci."
+     "title": "Energie: rekordní spotová cena elektřiny",
+     "text": "Spotová cena elektřiny se na českém trhu přiblížila 937 EUR/MWh. Důvodem je slabá výroba z větru a slunce a drahý plyn. Na ropný trh dál působí napětí kolem Hormuzského průlivu."
     }
    ]
   }
