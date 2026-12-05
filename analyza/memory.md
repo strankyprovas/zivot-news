@@ -1,31 +1,32 @@
-- 2026-12-04 (pá): BTC $51 611, 1D −12,33 %, nové roční dno, 9. týdenní pokles v řadě. Dva strašáci: kvantové varování NSA/CISA + Binance hack $6 mld. (běží, klíčové)
-- 2026-12-04 (pá): BTC obrat až na STABILIZACI nad ~$60k několik dní s objemem. Přeprodanost (3M −39,18 %) ≠ dno, dokud žije nový strašák. (běží, klíčové)
-- 2026-12-04 (pá): ETH $1 573, YTD −46,99 %, 1R −49,82 %. Nejslabší nůž, obrat jen s celým kryptem. (běží)
-- 2026-12-04 (pá): NFP dnes 14:30 CET, konzensus ~90k / 4,1 %, rozptyl 50–210k. Po silných claims bias k překvapení nahoru → 10Y výš, tech dolů. (běží, klíčové, láme se dnes)
-- 2026-12-04 (pá): ZLATO $3 771, 1D +2,48 %, 1T +6,65 %, YTD −13,13 % = dlouhodobě levné vs max $5 586. Hedge, přikupovat na zaváhání, ne po skoku. (běží, klíčové)
-- 2026-12-04 (pá): STŘÍBRO $45,93, 1T +14,67 % (short-covering), ale 3M −31,43 %. Obrat až nad ~$50 s objemem. Nepřehřát. (běží, klíčové)
-- 2026-12-04 (pá): DESETILETÝ 5,076 %, kotva nad 5 % drží (1T +4,70 %). Silné NFP = ještě výš, dusí tech. (běží, klíčové)
-- 2026-12-04 (pá): FED HIKE 9.12. nacenený ~95 % (čtvrt bodu), CPI 10.12. Tón > sazba, riziko pro tech. (běží, klíčové)
-- 2026-12-04 (pá): DOLAR USD/CZK 22,50, 52t max 22,52, YTD +9,14 %. US aktiva v USD drahá, nákup = sázka i na kurz. (běží, klíčové)
-- 2026-12-04 (pá): SUCHÝ PRACH v CZK — 3M poukázka 4,213 %, bez kurzového rizika drahého dolaru. Placené parkoviště před makrem. (běží)
-- 2026-12-04 (pá): JÁDRO = DCA, VWCE €170,04 (YTD +16,93 %), MSCI World €130,52. Oba kousek pod 52t max. Malé tranše, velkou po NFP. (běží, klíčové)
-- 2026-12-04 (pá): TECH KOREKCE = TREND — Nasdaq 3M −6,81 %, 1M −2,36 %; QQQ 3M −6,34 %. Jeden zelený den trend neotáčí. (běží, klíčové)
-- 2026-12-04 (pá): VIX 18,46, strach pryč, málo polštáře den před NFP. Žhavé číslo může rychle nadhodit. (sledovat)
-- 2026-12-04 (pá): TLT $79,87, 1R −9,83 %, u ročního dna. Padající nůž, vstup až 10Y trvale pod 4,5 %. (běží)
-- 2026-12-04 (pá): ROPA WTI $84,36, 1D −3,02 %, ale YTD +46,92 %. Vysoká base, ne slabost. (sledovat)
-- 2026-12-04 (pá): MĚĎ $5,618, 1T +5,35 %, ale 3M −14,58 %. Odskok bez čínského fundamentu, obrat nad ~$6. (běží)
-- 2026-12-04 (pá): ZEMNÍ PLYN $3,659 (1M +26,39 %, 1T +11,93 %) — rozjetý vlak, nenaskakovat. (sledovat)
-- 2026-12-04 (pá): EVROPA silná (DAX YTD +5,40 %... pozor, viz tabulka +8,94 % 1R; ES50 YTD +7,33 %) bez US tech kotvy, ale slabé euro (EUR/USD 1,0815, YTD −7,93 %). Sledovat, ne sázet. (sledovat)
-- 2026-12-04 (pá): 20% CLA (Trump) — risk-off katalyzátor, tlak hlavně na tech. (běží, klíčové)
-- 2026-12-04 (pá): PRAVIDLO — ani zelený/červený den obrat nedělá, dokud trh řeší marže/ocenění/sazby/cla. Potvrdit přežitím přes makro. (běží, klíčové)
-- 2026-12-04 (pá): PRAVIDLO — nechytat nůž na první odskok a nepředbíhat forecast (claims přišly žhavější, PCE taky). (běží, klíčové)
-- 2026-12-04 (pá): United Fidelity Bank kontejnováno (First Citizens), 7. pád letos, CRE stres. Systémový watchlist. (běží)
-- 2026-12-04 (pá): NOVÉ RIZIKO — Binance hack $6 mld. jako druhý katalyzátor kryptopádu vedle kvanta. Sleduj, zda se nákaza přelije do Nasdaqu. (sledovat)
+- 2026-12-05 (so): NFP teze NEVYŠLA ve směru — přišlo −6 000 míst (čekalo +90k), výnosy klesly, ne vzrostly. Ale tech stejně padl (AI pochybnosti, ne sazby). Poučení: nepředbíhat směr ani forecast. (uzavřeno)
+- 2026-12-05 (so): BTC $44 059, 1D −16,49 %, 1T −26,52 %, YTD −49,65 %, nové roční dno (~$41,7k intraday). Kvantum + ~$1 mld. likvidací + odliv ETF. Padající nůž. (běží, klíčové)
+- 2026-12-05 (so): BTC obrat až na STABILIZACI nad ~$55–60k několik dní s objemem, ne na první zelenou svíčku. Teze „žádné dno dokud žije strašák" VYCHÁZÍ. (běží, klíčové)
+- 2026-12-05 (so): ETH $1 390, 1D −13,69 %, 1R −54,03 %, u 52t dna ($1 361). Nejslabší nůž, obrat jen s celým kryptem. (běží)
+- 2026-12-05 (so): AI VÝPRODEJ — Nvidia −8 %, AMD −8 % v pátek. OpenAI zaostává ~20 % za plánem tržeb, Nvidia možná nestihne výkaz SEC. Pochybnost o ziskovosti AI, ne sazby. (běží, klíčové)
+- 2026-12-05 (so): TECH KOREKCE = TREND — Nasdaq 1D −2,37 %, 1M −6,02 %, 3M −8,75 %; QQQ 3M −8,98 %. Týden přitom skoro flat (S&P 1T −0,01 %). (běží, klíčové)
+- 2026-12-05 (so): ZLATO $3 820, 1D +1,30 %, 1T +4,96 %, YTD −12 % vs max $5 586 = levný hedge, co FUNGUJE. Přikupovat na červených dnech, ne po skoku. (běží, klíčové)
+- 2026-12-05 (so): STŘÍBRO $46,50, 1T +7,72 % (short-covering), ale 3M −29,60 %. Obrat až nad ~$50 s objemem. Přehřáté. (běží)
+- 2026-12-05 (so): DESETILETÝ 5,022 %, 1D −1,06 % na slabém NFP, ale kotva nad 5 % drží. Dusí dluhopisy. (běží, klíčové)
+- 2026-12-05 (so): FED HIKE 9.12. nacenený ~95–97 % (čtvrt bodu na 4,00–4,25 %). CPI 10.12. AŽ PO rozhodnutí. Tón Powella > sazba. (běží, klíčové, láme se tento týden)
+- 2026-12-05 (so): VIX 21,67, 1D +17,39 % — strach zpět. Málo polštáře před Fedem. (sledovat)
+- 2026-12-05 (so): DOLAR USD/CZK 22,49, kousek pod 52t max 22,61, YTD +9,08 %. Nákup US aktiv = sázka i na drahý dolar. (běží, klíčové)
+- 2026-12-05 (so): SUCHÝ PRACH v CZK — 3M poukázka 4,218 %, bez kurzového rizika. Placené čekání před Fedem/CPI. (běží)
+- 2026-12-05 (so): JÁDRO = DCA, VWCE €170,78 (YTD +17,44 %), MSCI World €130,96. U 52t max, drží i když US tech padá (Evropa + měna). Malé tranše. (běží, klíčové)
+- 2026-12-05 (so): TLT $80,51, 1R −8,69 %, u ročního dna. Padající nůž, vstup až 10Y trvale pod 4,5 %. (běží)
+- 2026-12-05 (so): EVROPA nejsilnější — DAX YTD +5,83 %, 1R +8,52 %; ES50 YTD +6,99 % — bez US tech kotvy, ale slabé euro (EUR/USD 1,0813, YTD −7,95 %). Sledovat, ne sázet. (sledovat)
+- 2026-12-05 (so): MĚĎ $5,677, 1T +2,89 %, ale 3M −13,95 %. Odskok bez čínského fundamentu, obrat nad ~$6. (běží)
+- 2026-12-05 (so): ROPA WTI $83,07, 1D −1,53 %, ale YTD +44,67 %. Vysoká base, ne slabost. (sledovat)
+- 2026-12-05 (so): ZEMNÍ PLYN $3,553, 1M +20,07 % — rozjetý vlak, nenaskakovat. (sledovat)
+- 2026-12-05 (so): PRAVIDLO — ani zelený/červený den obrat nedělá, dokud trh řeší AI marže / ocenění / sazby / cla. Potvrdit přežitím přes makro. (běží, klíčové)
+- 2026-12-05 (so): PRAVIDLO — nechytat nůž na první odskok a nepředbíhat forecast ANI směr (NFP −6k místo +90k, PCE i claims žhavější). (běží, klíčové)
+- 2026-12-05 (so): United Fidelity Bank kontejnováno (First Citizens), 7. pád letos, CRE stres. Systémový watchlist. (běží)
+- 2026-12-05 (so): 20% CLA (Trump) — risk-off katalyzátor, tlak hlavně na tech. (běží)
+- 2026-12-05 (so): Binance hack $6 mld. — druhý katalyzátor kryptopádu vedle kvanta. Sledovat přelití do Nasdaqu. (sledovat)
 
 ## Uzavřeno
-- 2026-12-03: „BTC obrat nad $65k" → NEVYŠLO: místo obratu −11 %, nové dno, nový strašák (kvantum). Poučení: nechytat nůž na první odskok.
-- 2026-12-03: „Huang katalyzátor, tón > fakta" → VYŠLO: přiznal odklon čipů, trh ustál.
-- 2026-12-03: „Dolar nové roční max" → VYŠLO: 22,50, strop 22,48 padl.
-- 2026-12-03: „Claims ~188k" → NEVYŠLO: přišlo 181k (silnější). Poučení: nepředbíhat forecast směrem dolů.
-- 2026-11-25: „PCE binární spouštěč přežito klidně" → NEVYŠLO: jádro 3,3 %, výprodej. Poučení: nepředbíhat forecast.
+- 2026-12-05: „NFP bias nahoru → výnosy výš" → NEVYŠLO: přišlo −6k (šok dolů), výnosy klesly. Tech přesto padl (AI). Poučení: nepředbíhat směr.
+- 2026-12-03: „BTC obrat nad $65k" → NEVYŠLO: místo obratu nové dno, nový strašák. Poučení: nechytat nůž na první odskok.
+- 2026-12-03: „Huang katalyzátor, tón > fakta" → VYŠLO: trh slyšení ustál (ale v pátek dozvuky).
+- 2026-12-03: „Dolar nové roční max" → VYŠLO: strop padl.
+- 2026-11-25: „PCE přežito klidně" → NEVYŠLO: jádro 3,3 %, výprodej. Poučení: nepředbíhat forecast.
 - 2026-10-30: „Intel slabý výhled" → VYŠLO: −30 %, spouštěč tech korekce.
