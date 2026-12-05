@@ -1,35 +1,31 @@
 {
  "date": "2026-12-05",
  "date_cz": "05.12.2026",
- "updated_at": "2026-12-05T00:39+01:00",
+ "updated_at": "2026-12-05T23:55+01:00",
  "sections": [
   {
    "key": "cr",
    "title": "🇨🇿 Česká republika",
    "items": [
     {
-     "title": "Sněmovna schválila rozpočet na rok 2027",
-     "text": "Poslanci schválili státní rozpočet na rok 2027 se schodkem 386 miliard korun. Pro hlasovalo 104 poslanců, proti bylo 88, hlavně z opozice. Zákon teď půjde k podpisu prezidentovi."
+     "title": "Požár domu pro seniory v Rýmařově si vyžádal tři oběti",
+     "text": "V pátek nad ránem vyhořel bytový dům pro seniory Vila Gardénie v Rýmařově na Bruntálsku. Zemřeli tři lidé a čtyři se zranili. Oheň se podle dosavadních informací rozšířil z hořícího auta. Hasiči likvidaci dokončili v sobotu odpoledne. Policie případ vyšetřuje jako obecné ohrožení z nedbalosti a škodu předběžně vyčíslila na 30 milionů korun."
     },
     {
-     "title": "Babiš a Havlíček odlétají do Vietnamu",
-     "text": "Premiér Andrej Babiš a vicepremiér Karel Havlíček budou od 5. do 9. prosince na oficiální návštěvě Vietnamu. Chtějí tam posílit obchod a investice. V sobotu je na programu slavnostní uvítání, jednání s vietnamským premiérem a zahájení česko-vietnamského obchodního fóra."
+     "title": "Babiš míří na oficiální návštěvu Vietnamu",
+     "text": "Premiér Andrej Babiš měl v sobotu před odletem do Vietnamu briefing. Doprovází ho podnikatelská mise. V programu jsou obchodní fóra a návštěva továrny Škoda Auto v provincii Quang Ninh. Návštěva má trvat do 9. prosince."
     },
     {
-     "title": "Prezident jednal s premiérem o armádě",
-     "text": "Prezident se 4. prosince sešel s premiérem Babišem. Mluvili o stavu armády a o plnění spojeneckých závazků v NATO."
+     "title": "Sněmovna zpřísnila postih neplatičů výživného",
+     "text": "Poslanci v pátek rozšířili skutkovou podstatu trestného činu neplacení výživného. Sněmovna podle Echo24 schválila také přísnější podmínky dočasné ochrany pro Ukrajince."
     },
     {
-     "title": "Havlíček povede Ministerstvo hospodářství",
-     "text": "Ministerstvo průmyslu a obchodu se přejmenuje na Ministerstvo hospodářství. Na návrh premiéra pověřil prezident jeho řízením Karla Havlíčka od 1. ledna."
+     "title": "V Hamburku zabavili Čechům přes 300 kg kokainu",
+     "text": "Celníci v německém Hamburku zajistili u českých občanů více než 300 kilogramů kokainu, informovala ČT24."
     },
     {
-     "title": "Požár domova pro seniory v Rýmařově",
-     "text": "Podle zpravodajství hasiči v domově pro seniory v Rýmařově na Bruntálsku našli další oběť, požár si tak vyžádal tři mrtvé."
-    },
-    {
-     "title": "Stropy cen pohonných hmot a mrazy o víkendu",
-     "text": "O víkendu se zvednou stropy cen paliv, u benzinu o 38 haléřů na 39,29 Kč za litr. Meteorologové hlásí na víkend a začátek týdne noční mrazy až −9 °C a riziko ledovky."
+     "title": "Plzeňský kraj je připraven na Zimní olympiádu dětí a mládeže",
+     "text": "Kraj spolu s pěti městy dokončil hlavní úpravy sportovišť pro lednovou olympiádu v roce 2027. Investice přesáhly 60 milionů korun."
     }
    ]
   },
@@ -38,28 +34,28 @@
    "title": "🌍 Svět",
    "items": [
     {
-     "title": "Polsko zvažuje sestřelování ruských raket nad Ukrajinou",
-     "text": "Varšava zvažuje, že by sestřelovala ruské rakety a drony ještě nad ukrajinským územím. Ministr zahraničí Sikorski řekl, že armáda má zatím jen posoudit technické možnosti. Kreml pohrozil „symetrickými opatřeními“. Šéf americké diplomacie Rubio v plánu nevidí nic kontroverzního, pokud se Varšava domluví s Kyjevem."
+     "title": "Útok separatistů na důl Reko Diq v Pákistánu",
+     "text": "Ozbrojenci v Balúčistánu zaútočili na těžební projekt Reko Diq. Podle úřadů zabili nejméně tři cizince a pět pákistánských civilistů a asi dvě desítky lidí drželi jako rukojmí. Veškerý provoz dolu byl zastaven."
     },
     {
-     "title": "Výbuch v ruském jaderném výzkumném zařízení",
-     "text": "Při výbuchu v ruském výzkumném zařízení pro jaderné zbraně zahynulo pět lidí. Úřady tvrdí, že nehrozí žádné nebezpečí."
+     "title": "Nad Hormuzským průlivem se zřítil americký F-16",
+     "text": "U Hormuzského průlivu spadl americký stíhací letoun F-16 a jeho pilota zachránil bezposádkový člun. Írán tvrdí, že letoun nejspíš sestřelila vlastní palba."
     },
     {
-     "title": "Spor kolem uniklého hovoru Macrona a Starmera",
-     "text": "Británie a Francie označily ruská tvrzení o uniklém hovoru svých lídrů za „nové dno“. Německý armádní velitel zároveň označil průnik ruských raket do Polska za „jasný signál“ Západu."
+     "title": "Požár kamionu v čínském tunelu zabil 26 lidí",
+     "text": "V dálničním tunelu v jihočínské provincii Fu-ťien začal hořet návěs kamionu. Zahynulo 26 lidí."
     },
     {
-     "title": "Bejrút: čtvrtý den blokád a střetů",
-     "text": "Příznivci Hizballáhu už čtvrtý den za sebou blokují hlavní silnice v Bejrútu a střetávají se s bezpečnostními složkami. Spojené arabské emiráty mezitím vystoupily z mírové skupiny pro Súdán, kterou vedou USA."
+     "title": "USA: první vojenská poprava po 65 letech a vězení pro Boltona",
+     "text": "Nejvyšší soud uvolnil cestu první vojenské popravě za 65 let. Útočník z Fort Hood byl popraven zastřelením. Bývalý poradce pro národní bezpečnost John Bolton dostal šest měsíců vězení za zadržování utajovaných informací."
     },
     {
-     "title": "USA: Bolton dostal šest měsíců vězení",
-     "text": "Bývalý poradce pro národní bezpečnost John Bolton byl odsouzen k šesti měsícům vězení za nakládání s utajovanými materiály. Senát jednomyslně schválil zákon o zveřejnění Epsteinových spisů a poslal ho Trumpovi k podpisu."
+     "title": "Kolona Machadové ve Venezuele se stala terčem útoku",
+     "text": "Na kolonu opoziční vůdkyně Maríe Coriny Machadové lidé na západě Venezuely házeli kameny a lahve. Nikdo nebyl zraněn."
     },
     {
-     "title": "Letáky nad Havanou, do Venezuely se vrátil González",
-     "text": "Dvě malá letadla shodila nad Havanou letáky s výzvou ke svobodným volbám a svobodě projevu. Prezident Díaz-Canel to odsoudil jako provokaci. Do Venezuely se po více než dvou letech v exilu vrátil Edmundo González, kterého velká část světa považuje za vítěze minulých prezidentských voleb."
+     "title": "Belgická vláda se snaží odvrátit pád",
+     "text": "Belgický premiér svolal jednání koalice o rozpočtu. Cílem je zabránit rozpadu vlády."
     }
    ]
   },
@@ -68,28 +64,28 @@
    "title": "📈 Ekonomika a trhy",
    "items": [
     {
-     "title": "Wall Street v pátek padala kvůli technologiím",
-     "text": "Nasdaq ztratil zhruba 2,4 % na 24 186,78 bodu. S&P 500 klesl asi o 1,5 % na 7 297,07 a Dow Jones o 0,8 % (−396 bodů) na 50 760,79. Přesná procenta se podle zdrojů mírně liší. Na trhy dolehly obavy kolem AI a OpenAI, propad čipů a slabá data z trhu práce."
+     "title": "Wall Street v pátek klesla kvůli výprodeji AI a čipů",
+     "text": "S&P 500 ztratil 1,47 % na 7 297,07 bodu a Nasdaq Composite 2,37 % na 24 186,78 bodu. Dow Jones klesl o 0,77 % na 50 760,79 bodu. Za týden zůstaly indexy zhruba na nule. Polovodičový index SOX spadl asi o 6,4 %."
     },
     {
-     "title": "Nvidia ztratila přes 8 %",
-     "text": "Akcie Nvidie spadly zhruba o 8 % na přibližně 136,5 USD. Podle zatím nepotvrzených zpráv může firma odložit podání čtvrtletní zprávy 10-Q pro SEC. Trhy znepokojily i zprávy, že OpenAI nesplnila interní cíle tržeb za 4. čtvrtletí."
+     "title": "Nvidia a Broadcom spadly téměř o 8 %",
+     "text": "Akcie Nvidie klesly o 7,81 % a Broadcomu o 7,82 %. Pokles odstartovala zpráva WSJ, že roční tempo tržeb OpenAI je téměř o 20 % pod jejím vlastním výhledem pro toto čtvrtletí."
     },
     {
-     "title": "Americká ekonomika v listopadu ztratila pracovní místa",
-     "text": "Počet pracovních míst mimo zemědělství klesl o 6 tisíc, analytici přitom čekali růst asi o 90 tisíc. Slabá data oslabila dolar a stáhla dolů výnosy dluhopisů."
+     "title": "Americký trh práce v listopadu nečekaně ztratil 6 000 míst",
+     "text": "Podle úřadu BLS ubylo v listopadu mimo zemědělství 6 000 pracovních míst, přestože analytici čekali růst asi o 82 až 90 tisíc. Nezaměstnanost přesto klesla na 4,0 %. Hodinové mzdy vzrostly o 0,2 %. Fed zasedá 8. a 9. prosince a trhy podle některých zdrojů počítají se zvýšením sazeb."
     },
     {
-     "title": "Bitcoin spadl pod 50 000 USD",
-     "text": "Bitcoin klesl pod 50 000 dolarů poprvé od roku 2024. Během dne se podle některých zdrojů dostal až na zhruba 47 500 USD. Tlak zvyšovaly odlivy peněz ze spotových bitcoinových ETF."
+     "title": "Evropa uzavřela smíšeně",
+     "text": "STOXX 600 skončil téměř beze změny na 656,60 bodu (−0,01 %), čímž přerušil šest dní růstu. DAX přidal 0,40 % na 25 917 bodů a FTSE 100 0,46 %. Euro Stoxx 50 ztratil 0,31 %, CAC 40 0,22 % a IBEX 35 0,63 %. Nejslabší byly banky (−1,09 %)."
     },
     {
-     "title": "Evropa skončila smíšeně, ropa zlevnila",
-     "text": "DAX přidal asi 0,4 % na 25 917 bodů, FTSE 100 0,46 %, CAC 40 ztratil 0,22 %. STOXX 600 skončil téměř beze změny kolem 656 bodů a za týden přidal asi 2 %. Ropa WTI zlevnila o 2,3 % na zhruba 82,4 USD za barel. U zlata si zdroje odporují, zda dnes posílilo, nebo oslabilo."
+     "title": "Bitcoin spadl pod 50 000 dolarů, zlato roste",
+     "text": "Bitcoin klesl poprvé od začátku roku 2024 pod 50 000 USD. Zdroje uvádějí ceny zhruba mezi 43 a 45 tisíci dolary a čísla se mezi nimi liší. Zlato se drží kolem 3 780–3 810 USD za unci a za týden přidalo asi 3,5 %. Ropa WTI stojí zhruba na 83 USD za barel."
     },
     {
-     "title": "Rozpočet 2027 a výhled ČNB",
-     "text": "Státní rozpočet na rok 2027 počítá se schodkem 386 mld. Kč. Podle podzimní prognózy ČNB by inflace měla v prosinci dosáhnout 2,9 % a po většinu roku 2027 zůstat nad 3 %. Kurz koruny ČNB předpokládá zhruba 24,3 CZK/EUR."
+     "title": "OECD zvýšila výhled světového růstu",
+     "text": "OECD zvýšila odhad globálního růstu pro rok 2026 na 3,2 %. Pomáhají mu investice spojené s AI, válka na Blízkém východě ale zvyšuje ceny energií."
     }
    ]
   }
