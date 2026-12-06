@@ -1,31 +1,31 @@
 {
- "date": "2026-12-05",
- "date_cz": "05.12.2026",
- "updated_at": "2026-12-05T23:55+01:00",
+ "date": "2026-12-07",
+ "date_cz": "07.12.2026",
+ "updated_at": "2026-12-07T00:05+01:00",
  "sections": [
   {
    "key": "cr",
    "title": "🇨🇿 Česká republika",
    "items": [
     {
-     "title": "Požár domu pro seniory v Rýmařově si vyžádal tři oběti",
-     "text": "V pátek nad ránem vyhořel bytový dům pro seniory Vila Gardénie v Rýmařově na Bruntálsku. Zemřeli tři lidé a čtyři se zranili. Oheň se podle dosavadních informací rozšířil z hořícího auta. Hasiči likvidaci dokončili v sobotu odpoledne. Policie případ vyšetřuje jako obecné ohrožení z nedbalosti a škodu předběžně vyčíslila na 30 milionů korun."
+     "title": "Babiš s Havlíčkem jsou na oficiální návštěvě Vietnamu",
+     "text": "Premiér Andrej Babiš a vicepremiér Karel Havlíček jsou ve Vietnamu od 5. do 9. prosince. Jednají o posílení obchodu a investic. Na neděli bylo v Hanoji naplánované setkání se zástupci vietnamských firem."
     },
     {
-     "title": "Babiš míří na oficiální návštěvu Vietnamu",
-     "text": "Premiér Andrej Babiš měl v sobotu před odletem do Vietnamu briefing. Doprovází ho podnikatelská mise. V programu jsou obchodní fóra a návštěva továrny Škoda Auto v provincii Quang Ninh. Návštěva má trvat do 9. prosince."
+     "title": "Babiš chce kratom stáhnout z prodeje ještě v prosinci",
+     "text": "Premiér v nedělním videu ohlásil tvrdší postup proti kratomu a chce, aby se jeho stažení z prodeje řešilo ještě letos. Ministr zdravotnictví Adam Vojtěch připravuje i návrh, který by obcím umožnil omezit noční prodej alkoholu. Koaliční Motoristé tento návrh kritizují."
     },
     {
-     "title": "Sněmovna zpřísnila postih neplatičů výživného",
-     "text": "Poslanci v pátek rozšířili skutkovou podstatu trestného činu neplacení výživného. Sněmovna podle Echo24 schválila také přísnější podmínky dočasné ochrany pro Ukrajince."
+     "title": "Pokračuje spor prezidenta Pavla s ministrem obrany Zůnou",
+     "text": "Prezident Petr Pavel řekl, že ministr obrany Jaromír Zůna (za SPD) ztratil jeho důvěru a že jeho kroky oslabují obranyschopnost země. Babiš ministrovi důvěru zatím ponechává, ale chce, aby se víc věnoval řízení resortu. Ministry bude premiér hodnotit příští týden."
     },
     {
-     "title": "V Hamburku zabavili Čechům přes 300 kg kokainu",
-     "text": "Celníci v německém Hamburku zajistili u českých občanů více než 300 kilogramů kokainu, informovala ČT24."
+     "title": "Výstraha před ledovkou, sníh přijde později",
+     "text": "ČHMÚ vydal pro celé Česko výstrahu před ledovkou a náledím, která platí do pondělí 7. prosince. Silnější sněžení meteorologové očekávají až zhruba od 14. prosince."
     },
     {
-     "title": "Plzeňský kraj je připraven na Zimní olympiádu dětí a mládeže",
-     "text": "Kraj spolu s pěti městy dokončil hlavní úpravy sportovišť pro lednovou olympiádu v roce 2027. Investice přesáhly 60 milionů korun."
+     "title": "Odstávka v bance Creditas",
+     "text": "Klienti Creditas nemohou kvůli plánované technické odstávce používat své účty. Odstávka má trvat do pondělí 7. prosince do 18:00."
     }
    ]
   },
@@ -34,28 +34,28 @@
    "title": "🌍 Svět",
    "items": [
     {
-     "title": "Útok separatistů na důl Reko Diq v Pákistánu",
-     "text": "Ozbrojenci v Balúčistánu zaútočili na těžební projekt Reko Diq. Podle úřadů zabili nejméně tři cizince a pět pákistánských civilistů a asi dvě desítky lidí drželi jako rukojmí. Veškerý provoz dolu byl zastaven."
+     "title": "Izrael: zabit velitel vojenského křídla Hamásu, Eisenkot může sestavit vládu",
+     "text": "Izrael oznámil, že jeho síly v Gaze zabily šéfa vojenského křídla Hamásu. Opoziční předák Gadi Eisenkot si podle zpráv zajistil dost podpory na sestavení koaliční vlády a mohl by se stát premiérem."
     },
     {
-     "title": "Nad Hormuzským průlivem se zřítil americký F-16",
-     "text": "U Hormuzského průlivu spadl americký stíhací letoun F-16 a jeho pilota zachránil bezposádkový člun. Írán tvrdí, že letoun nejspíš sestřelila vlastní palba."
+     "title": "Hútíové zasáhli mrakodrap v Rijádu",
+     "text": "Jemenští hútíové podporovaní Íránem v neděli zasáhli mrakodrap v hlavním městě Saúdské Arábie. Íránský ministr zahraničí Abbás Arakčí zároveň oznámil, že Írán zahájil dialog se zeměmi Rady pro spolupráci v Zálivu."
     },
     {
-     "title": "Požár kamionu v čínském tunelu zabil 26 lidí",
-     "text": "V dálničním tunelu v jihočínské provincii Fu-ťien začal hořet návěs kamionu. Zahynulo 26 lidí."
+     "title": "Ruský útok na Kyjev, EU mluví o možných válečných zločinech",
+     "text": "Při ruském útoku drony na Kyjev zahynulo nejméně deset lidí. Podle EU mohou nedávné ruské útoky na Ukrajinu naplňovat znaky válečných zločinů."
     },
     {
-     "title": "USA: první vojenská poprava po 65 letech a vězení pro Boltona",
-     "text": "Nejvyšší soud uvolnil cestu první vojenské popravě za 65 let. Útočník z Fort Hood byl popraven zastřelením. Bývalý poradce pro národní bezpečnost John Bolton dostal šest měsíců vězení za zadržování utajovaných informací."
+     "title": "Estonsko zavřelo všechny přechody s Ruskem",
+     "text": "Estonsko uzavřelo všech pět hraničních přechodů s Ruskem. Reaguje tak na pokus o sabotáž namířený proti estonským zbrojním firmám."
     },
     {
-     "title": "Kolona Machadové ve Venezuele se stala terčem útoku",
-     "text": "Na kolonu opoziční vůdkyně Maríe Coriny Machadové lidé na západě Venezuely házeli kameny a lahve. Nikdo nebyl zraněn."
+     "title": "Pákistán: Barrick po zabití rukojmí přerušil těžbu v Reko Diq",
+     "text": "Kanadská těžařská firma Barrick přerušila práce na měděném a zlatém projektu Reko Diq v Pákistánu. Důvodem je, že ozbrojenci zabili osm rukojmí."
     },
     {
-     "title": "Belgická vláda se snaží odvrátit pád",
-     "text": "Belgický premiér svolal jednání koalice o rozpočtu. Cílem je zabránit rozpadu vlády."
+     "title": "Čína: požár v tunelu si vyžádal 26 obětí",
+     "text": "V tunelu na jihovýchodě Číny začal hořet nákladní vůz a zablokoval další vozidla. Zemřelo 26 cestujících dálkového autobusu."
     }
    ]
   },
@@ -64,28 +64,24 @@
    "title": "📈 Ekonomika a trhy",
    "items": [
     {
-     "title": "Wall Street v pátek klesla kvůli výprodeji AI a čipů",
-     "text": "S&P 500 ztratil 1,47 % na 7 297,07 bodu a Nasdaq Composite 2,37 % na 24 186,78 bodu. Dow Jones klesl o 0,77 % na 50 760,79 bodu. Za týden zůstaly indexy zhruba na nule. Polovodičový index SOX spadl asi o 6,4 %."
+     "title": "Wall Street: poslední obchodní den (pátek 4. 12.) v červeném",
+     "text": "Index S&P 500 klesl o 1,47 % na 7 297,07 bodu, Nasdaq Composite o 2,37 % na 24 186,78 a Dow Jones o 0,77 % na 50 760,79. Nejvíc ztrácely čipové firmy. Za celý týden zůstaly Dow i S&P 500 zhruba beze změny a Nasdaq si udržel mírný zisk. Pondělní obchodování zatím neskončilo."
     },
     {
-     "title": "Nvidia a Broadcom spadly téměř o 8 %",
-     "text": "Akcie Nvidie klesly o 7,81 % a Broadcomu o 7,82 %. Pokles odstartovala zpráva WSJ, že roční tempo tržeb OpenAI je téměř o 20 % pod jejím vlastním výhledem pro toto čtvrtletí."
+     "title": "Bitcoin po prudkém propadu kolísá kolem 43–45 tisíc dolarů",
+     "text": "Bitcoin se v neděli obchodoval zhruba mezi 40,8 a 45,3 tisíce dolarů. Zdroje se v číslech rozcházejí: jeden uvádí odraz o 9 % na 45 099 USD, jiný cenu 43 427 USD a týdenní ztrátu kolem 27 %."
     },
     {
-     "title": "Americký trh práce v listopadu nečekaně ztratil 6 000 míst",
-     "text": "Podle úřadu BLS ubylo v listopadu mimo zemědělství 6 000 pracovních míst, přestože analytici čekali růst asi o 82 až 90 tisíc. Nezaměstnanost přesto klesla na 4,0 %. Hodinové mzdy vzrostly o 0,2 %. Fed zasedá 8. a 9. prosince a trhy podle některých zdrojů počítají se zvýšením sazeb."
+     "title": "Týden ve znamení Fedu, inflace a Broadcomu",
+     "text": "Ve středu 9. prosince Fed naposledy v tomto roce rozhodne o sazbách a po zavření amerického trhu zveřejní výsledky Broadcom. Firma čeká tržby kolem 34,8 mld. USD, tedy meziročně o 93 % víc. Ve čtvrtek vyjdou americká inflační data (CPI). Kolem 11. prosince vyprší financování americké vlády, takže hrozí další shutdown."
     },
     {
-     "title": "Evropa uzavřela smíšeně",
-     "text": "STOXX 600 skončil téměř beze změny na 656,60 bodu (−0,01 %), čímž přerušil šest dní růstu. DAX přidal 0,40 % na 25 917 bodů a FTSE 100 0,46 %. Euro Stoxx 50 ztratil 0,31 %, CAC 40 0,22 % a IBEX 35 0,63 %. Nejslabší byly banky (−1,09 %)."
+     "title": "Komodity: ropa nad 90 dolary, zlato oslabilo",
+     "text": "Poslední dohledaná cena ropy Brent je 94,79 USD za barel a WTI 86,41 USD (vyrovnání k 1. 12.). Zlato podle Saxo Bank v pátek po předchozím růstu zase kleslo. Přesné páteční uzavírací ceny se ověřit nepodařilo."
     },
     {
-     "title": "Bitcoin spadl pod 50 000 dolarů, zlato roste",
-     "text": "Bitcoin klesl poprvé od začátku roku 2024 pod 50 000 USD. Zdroje uvádějí ceny zhruba mezi 43 a 45 tisíci dolary a čísla se mezi nimi liší. Zlato se drží kolem 3 780–3 810 USD za unci a za týden přidalo asi 3,5 %. Ropa WTI stojí zhruba na 83 USD za barel."
-    },
-    {
-     "title": "OECD zvýšila výhled světového růstu",
-     "text": "OECD zvýšila odhad globálního růstu pro rok 2026 na 3,2 %. Pomáhají mu investice spojené s AI, válka na Blízkém východě ale zvyšuje ceny energií."
+     "title": "V pondělí vyjdou české makrodata",
+     "text": "Český statistický úřad v pondělí zveřejní údaje o průmyslu, stavebnictví a zahraničním obchodu za říjen."
     }
    ]
   }
