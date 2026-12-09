@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-09",
+ "date_cz": "09.12.2026",
+ "updated_at": "2026-12-09T03:18+01:00",
+ "sections": [
+  {
+   "key": "cr",
+   "title": "🇨🇿 Česká republika",
+   "items": [
+    {
+     "title": "Jurečka kritizuje zavádění superdávky",
+     "text": "Bývalý ministr práce Marian Jurečka tvrdí, že ministerstvo neupravilo parametry superdávky tak, jak bylo potřeba. Podle iROZHLAS teď mnoho žadatelů dostává méně než dřív a některé výplaty přicházejí pozdě."
+    },
+    {
+     "title": "Ministerstvo prohrálo soud kvůli škodě po očkování proti covidu",
+     "text": "Ministerstvo musí podle rozhodnutí soudu zaplatit odškodnění za újmu způsobenou očkováním proti covidu-19. Na iROZHLAS jde o jeden z nejčtenějších článků dne."
+    },
+    {
+     "title": "Ledovka a sníh komplikují dopravu",
+     "text": "V úterý zaznamenala policie ve Středočeském kraji kvůli namrzajícím srážkám asi 130 nehod, podle ČTK kolem 150 a jedna z nich byla smrtelná. Výstraha ČHMÚ před ledovkou platila do středy 9:00 a předpověď hlásí až 15 cm sněhu."
+    },
+    {
+     "title": "Opozice chce společný program proti Babišovi",
+     "text": "Podle Seznam Zpráv a Bloombergu jednají lídři opozice o společných programových prioritách, aby mohli proti vládě premiéra Andreje Babiše postupovat koordinovaněji."
+    },
+    {
+     "title": "Z NCOZ musel odejít policista kvůli členství ve straně",
+     "text": "Ředitel NCOZ Jiří Mazánek propustil z jednotky operativce kvůli jeho členství v politické straně, informoval iROZHLAS."
+    },
+    {
+     "title": "Česko je na prahu chřipkové epidemie",
+     "text": "Státní zdravotní ústav upozorňuje, že nemocnost chřipkou se blíží epidemickému prahu."
+    }
+   ]
+  },
+  {
+   "key": "svet",
+   "title": "🌍 Svět",
+   "items": [
+    {
+     "title": "V Hormuzském průlivu hoří další tankery",
+     "text": "Íránské Revoluční gardy oznámily, že tři ropné tankery najely v Hormuzském průlivu na námořní miny a začaly hořet. Spolu s dalším hlášeným incidentem jde o čtyři tankery za jediný den. Nezávisle to ověřené není. USA říkají, že miny z plavebních tras odstraňují, a Írán viní z útoků na obchodní lodě."
+    },
+    {
+     "title": "Izrael: Eisenkot chce sestavit vládu, Netanjahu svolává protest",
+     "text": "Gadi Eisenkot se pokouší sestavit novou izraelskou vládu. Úřadující premiér Benjamin Netanjahu ji označil za „vládu podvodu“ a „národní katastrofu“ a vyzval své příznivce k protestu před parlamentem."
+    },
+    {
+     "title": "AfD poprvé vede německou spolkovou zemi",
+     "text": "Ulrich Siegmund z AfD byl zvolen premiérem Saska-Anhaltska. Je to poprvé od druhé světové války, kdy německou spolkovou zemi vede politik krajně pravicové strany."
+    },
+    {
+     "title": "Válka na Ukrajině: útoky na Izjum, Poltavu a Vinnycju",
+     "text": "Ruské řízené pumy zabily v Izjumu dvě ženy, dronový útok na obytný dům v Poltavě zranil 11 lidí včetně dítěte a útok na Vinnycju si vyžádal tři mrtvé. Ukrajina se dohodla s MMF na tranši 1,6 miliardy dolarů a Zelenskyj při návštěvě Finska získal peníze na kryty a protivzdušnou obranu."
+    },
+    {
+     "title": "New York: obvinění z vraždy kuchaře v metru",
+     "text": "Dva mladiství jsou obviněni z vraždy čínského kuchaře, kterého ubili v newyorském metru. Prezident Trump označil mladšího z podezřelých za „zvíře“ a požaduje odplatu."
+    }
+   ]
+  },
+  {
+   "key": "ekonomika",
+   "title": "📈 Ekonomika a trhy",
+   "items": [
+    {
+     "title": "Fed dnes rozhoduje, čeká se zvýšení sazeb",
+     "text": "Fed pod vedením Kevina Warshe zveřejní rozhodnutí ve 20:00 SEČ. Trhy téměř s jistotou čekají zvýšení o 0,25 bodu na 4,00–4,25 %, malou šanci dávají i zvýšení o 0,5 bodu. Výsledek zatím není potvrzený. Investoři budou sledovat hlavně výhled dalšího zvyšování sazeb v roce 2027."
+    },
+    {
+     "title": "Wall Street před Fedem: úterní zisky",
+     "text": "Dnešní zavírací kurzy zatím nejsou k dispozici. V úterý Dow Jones posílil o 0,6 % na 50 738 bodů a ukončil tři dny poklesů. S&P 500 přidal 0,5 % na 7 257 bodů, ale stále je asi 7,2 % pod říjnovým maximem. Nasdaq stoupl o 0,8 % na 24 026 bodů a táhly ho akcie softwarových firem."
+    },
+    {
+     "title": "Evropské akcie potřetí za sebou ve ztrátě",
+     "text": "Dnešní zavírací kurzy zatím nejsou k dispozici. V úterý klesl STOXX 600 asi o 0,3 % na 653,2 bodu, DAX o 0,2 % na 25 759 bodů a CAC 40 o 0,4 %. Thyssenkrupp odepsal 11 %, protože v tomto fiskálním roce čeká záporné peněžní toky."
+    },
+    {
+     "title": "Ropa drží nad 80 dolary, bitcoin oslabuje",
+     "text": "Kvůli napětí v Hormuzském průlivu se Brent pohybuje kolem 90–93 USD za barel a WTI kolem 82 USD. Bitcoin se před rozhodnutím Fedu obchodoval kolem 47 400 USD. U zlata se zdroje rozcházejí, údaje jsou zhruba 3 660–3 800 USD za unci."
+    },
+    {
+     "title": "Tesla klesá po krachu jednání se SpaceX",
+     "text": "Podle dostupných zpráv akcie Tesly padají poté, co zkrachovala jednání o fúzi se SpaceX. Oslabovaly i Nvidia a další čipové firmy. Informace zatím potvrdilo jen málo zdrojů."
+    },
+    {
+     "title": "ČNB a ECB zasednou 17. prosince",
+     "text": "Obě centrální banky rozhodnou o sazbách ve čtvrtek 17. prosince. Ministerstvo financí do 10. ledna 2027 přijímá objednávky na třetí emisi spořicích dluhopisů."
+    }
+   ]
+  }
+ ]
+}

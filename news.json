@@ -1,31 +1,35 @@
 {
- "date": "2026-12-08",
- "date_cz": "08.12.2026",
- "updated_at": "2026-12-08T06:32+01:00",
+ "date": "2026-12-09",
+ "date_cz": "09.12.2026",
+ "updated_at": "2026-12-09T03:18+01:00",
  "sections": [
   {
    "key": "cr",
    "title": "🇨🇿 Česká republika",
    "items": [
     {
-     "title": "Spor prezidenta Pavla s ministrem obrany Zůnou pokračuje",
-     "text": "Prezident Petr Pavel znovu ostře kritizoval ministra obrany Jaromíra Zůnu (za SPD). Jeho působení označil za destruktivní a škodící České republice. Odvolání po premiérovi požadovat nebude a rozhodnutí nechává na Andreji Babišovi. Zůna kritiku odmítl."
+     "title": "Jurečka kritizuje zavádění superdávky",
+     "text": "Bývalý ministr práce Marian Jurečka tvrdí, že ministerstvo neupravilo parametry superdávky tak, jak bylo potřeba. Podle iROZHLAS teď mnoho žadatelů dostává méně než dřív a některé výplaty přicházejí pozdě."
     },
     {
-     "title": "Okamura výměnu Zůny odmítá",
-     "text": "Předseda Sněmovny Tomio Okamura uvedl, že by s výměnou Zůny v žádném případě nesouhlasil, a vedení SPD se za ministra postavilo. Podle průzkumu STEM je Zůna druhým nejhůře hodnoceným ministrem, a to i mezi voliči vládních stran."
+     "title": "Ministerstvo prohrálo soud kvůli škodě po očkování proti covidu",
+     "text": "Ministerstvo musí podle rozhodnutí soudu zaplatit odškodnění za újmu způsobenou očkováním proti covidu-19. Na iROZHLAS jde o jeden z nejčtenějších článků dne."
     },
     {
-     "title": "Hrad a vláda se přou, kdo pojede na summit NATO",
-     "text": "Pavel a Babiš se po páteční schůzce na Hradě nedohodli, kdo bude Česko zastupovat na červencovém summitu NATO v Ankaře. Prezident trvá na své účasti. Pokud by ho vláda nepustila, hrozí kompetenční žalobou."
+     "title": "Ledovka a sníh komplikují dopravu",
+     "text": "V úterý zaznamenala policie ve Středočeském kraji kvůli namrzajícím srážkám asi 130 nehod, podle ČTK kolem 150 a jedna z nich byla smrtelná. Výstraha ČHMÚ před ledovkou platila do středy 9:00 a předpověď hlásí až 15 cm sněhu."
     },
     {
-     "title": "Babišova vláda je ve funkci téměř rok a personální změny nechystá",
-     "text": "Premiér Andrej Babiš pro ČT řekl, že výměny ministrů neplánuje. Kabinet od svého vzniku personálně téměř nezměnil."
+     "title": "Opozice chce společný program proti Babišovi",
+     "text": "Podle Seznam Zpráv a Bloombergu jednají lídři opozice o společných programových prioritách, aby mohli proti vládě premiéra Andreje Babiše postupovat koordinovaněji."
     },
     {
-     "title": "Rozpočet na rok 2027 čeká na podpis prezidenta",
-     "text": "Sněmovna 2. prosince schválila státní rozpočet se schodkem 386 mld. Kč (příjmy 2 198,6 mld., výdaje 2 584,6 mld. Kč). Zákon jde přímo k podpisu prezidentovi, který dříve uvedl, že ho vetovat nebude. Spolu s rozpočtem prošla i důchodová novela, podle níž penzisté dostanou příští rok mimořádný příspěvek 2 000 Kč."
+     "title": "Z NCOZ musel odejít policista kvůli členství ve straně",
+     "text": "Ředitel NCOZ Jiří Mazánek propustil z jednotky operativce kvůli jeho členství v politické straně, informoval iROZHLAS."
+    },
+    {
+     "title": "Česko je na prahu chřipkové epidemie",
+     "text": "Státní zdravotní ústav upozorňuje, že nemocnost chřipkou se blíží epidemickému prahu."
     }
    ]
   },
@@ -34,28 +38,24 @@
    "title": "🌍 Svět",
    "items": [
     {
-     "title": "Trump hrozí stažením vojáků z Asie a Evropy",
-     "text": "Americký prezident Donald Trump pohrozil, že pokud Kongres neschválí prodloužení financování federální vlády, nechá stáhnout americké vojáky z Asie a Evropy. Jmenovitě zmínil Jižní Koreu a Japonsko."
+     "title": "V Hormuzském průlivu hoří další tankery",
+     "text": "Íránské Revoluční gardy oznámily, že tři ropné tankery najely v Hormuzském průlivu na námořní miny a začaly hořet. Spolu s dalším hlášeným incidentem jde o čtyři tankery za jediný den. Nezávisle to ověřené není. USA říkají, že miny z plavebních tras odstraňují, a Írán viní z útoků na obchodní lodě."
     },
     {
-     "title": "Tankery v Hormuzském průlivu najely na miny",
-     "text": "Íránské Revoluční gardy oznámily, že tři ropné tankery v Hormuzském průlivu začaly hořet po nárazu na námořní miny. Jeden zdroj uvádí čtyři tankery. Britská UKMTO zároveň hlásila zásah tankeru neznámým projektilem."
+     "title": "Izrael: Eisenkot chce sestavit vládu, Netanjahu svolává protest",
+     "text": "Gadi Eisenkot se pokouší sestavit novou izraelskou vládu. Úřadující premiér Benjamin Netanjahu ji označil za „vládu podvodu“ a „národní katastrofu“ a vyzval své příznivce k protestu před parlamentem."
     },
     {
-     "title": "Íránský jaderný program: rozhovory zatím bez souhlasu nejvyššího vůdce",
-     "text": "Nejvyšší vůdce Íránu zatím neschválil jaderné rozhovory s USA. Ministr zahraničí Arakčí uvedl, že Írán je připraven na kroky vůči MAAE, pokud se rozhovory obnoví. USA prosazují nový systém jaderného monitoringu a OSN varuje před mezerami v kontrole."
+     "title": "AfD poprvé vede německou spolkovou zemi",
+     "text": "Ulrich Siegmund z AfD byl zvolen premiérem Saska-Anhaltska. Je to poprvé od druhé světové války, kdy německou spolkovou zemi vede politik krajně pravicové strany."
     },
     {
-     "title": "Saúdské nálety v Jemenu po útoku Húsíů na Rijád",
-     "text": "Podle Húsíů zabily saúdské nálety v pondělí devět lidí. Předcházel tomu útok Húsíů na známý mrakodrap v Rijádu. Saúdská protivzdušná obrana navíc zachytila balistickou raketu mířící na oblast Rijádu."
+     "title": "Válka na Ukrajině: útoky na Izjum, Poltavu a Vinnycju",
+     "text": "Ruské řízené pumy zabily v Izjumu dvě ženy, dronový útok na obytný dům v Poltavě zranil 11 lidí včetně dítěte a útok na Vinnycju si vyžádal tři mrtvé. Ukrajina se dohodla s MMF na tranši 1,6 miliardy dolarů a Zelenskyj při návštěvě Finska získal peníze na kryty a protivzdušnou obranu."
     },
     {
-     "title": "Ukrajina: CIA nečeká mír před jarem",
-     "text": "Ředitel CIA John Ratcliffe očekává, že Putin před jarem mírovou dohodu nezváží a sází na to, že zima zlomí odolnost Ukrajiny. Zelenskyj vyzývá USA ke změně přístupu. Kyjev podle Budanova doufá, že do konce týdne proběhne výměna více než 1 000 zajatců."
-    },
-    {
-     "title": "G20 se příští týden sejde v Miami",
-     "text": "Summit G20 se koná 14.–15. prosince v Miami. Účast už potvrdil například uzbecký prezident Šavkat Mirzijojev."
+     "title": "New York: obvinění z vraždy kuchaře v metru",
+     "text": "Dva mladiství jsou obviněni z vraždy čínského kuchaře, kterého ubili v newyorském metru. Prezident Trump označil mladšího z podezřelých za „zvíře“ a požaduje odplatu."
     }
    ]
   },
@@ -64,28 +64,28 @@
    "title": "📈 Ekonomika a trhy",
    "items": [
     {
-     "title": "Wall Street v pondělí klesla, tahouny poklesu byly technologie",
-     "text": "Uzavírací data za úterý zatím nejsou k dispozici. V pondělí S&P 500 klesl o 1,02 % na 7 222,54 bodu, Nasdaq o 1,49 % na 23 826,04 a Dow Jones o 0,67 % na 50 420,61 bodu. Pokles táhly akcie Nvidie a Tesly."
+     "title": "Fed dnes rozhoduje, čeká se zvýšení sazeb",
+     "text": "Fed pod vedením Kevina Warshe zveřejní rozhodnutí ve 20:00 SEČ. Trhy téměř s jistotou čekají zvýšení o 0,25 bodu na 4,00–4,25 %, malou šanci dávají i zvýšení o 0,5 bodu. Výsledek zatím není potvrzený. Investoři budou sledovat hlavně výhled dalšího zvyšování sazeb v roce 2027."
     },
     {
-     "title": "Nvidia pod tlakem kvůli zpožděnému výkazu",
-     "text": "Nvidia v pondělí odepsala 5,7 % na 130,87 USD. Bylo to čtvrté ztrátové sezení v řadě a akcie jsou zhruba 43 % pod říjnovým maximem. Firma nestihla včas podat čtvrtletní výkaz 10-Q a přiznala materiální slabiny vnitřních kontrol. Zároveň běží nezávislé vyšetřování vazeb CEO Jensena Huanga."
+     "title": "Wall Street před Fedem: úterní zisky",
+     "text": "Dnešní zavírací kurzy zatím nejsou k dispozici. V úterý Dow Jones posílil o 0,6 % na 50 738 bodů a ukončil tři dny poklesů. S&P 500 přidal 0,5 % na 7 257 bodů, ale stále je asi 7,2 % pod říjnovým maximem. Nasdaq stoupl o 0,8 % na 24 026 bodů a táhly ho akcie softwarových firem."
     },
     {
-     "title": "Tesla a SpaceX: zprávy o krachu jednání o fúzi, akcie Tesly prudce dolů",
-     "text": "Podle dnešních zpráv Tesla a SpaceX ukončily jednání o spojení, protože se nedohodly na ocenění. Akcie Tesly během obchodování klesly až o téměř 13 %. Ještě minulý týden předsedkyně boardu Tesly Robyn Denholm uváděla, že jednání pokračují, ale dohoda není jistá."
+     "title": "Evropské akcie potřetí za sebou ve ztrátě",
+     "text": "Dnešní zavírací kurzy zatím nejsou k dispozici. V úterý klesl STOXX 600 asi o 0,3 % na 653,2 bodu, DAX o 0,2 % na 25 759 bodů a CAC 40 o 0,4 %. Thyssenkrupp odepsal 11 %, protože v tomto fiskálním roce čeká záporné peněžní toky."
     },
     {
-     "title": "Fed zítra rozhodne o sazbách, trhy čekají zvýšení",
-     "text": "Zasedání Fedu probíhá 8.–9. prosince. Trhy počítají se zvýšením sazeb o 25 bazických bodů. ECB rozhoduje 17. prosince a s 95% pravděpodobností má zvýšit depozitní sazbu na 2,75 %. Od ČNB se na zasedání 17. prosince podle Commerzbank čeká, že sazby ponechá beze změny."
+     "title": "Ropa drží nad 80 dolary, bitcoin oslabuje",
+     "text": "Kvůli napětí v Hormuzském průlivu se Brent pohybuje kolem 90–93 USD za barel a WTI kolem 82 USD. Bitcoin se před rozhodnutím Fedu obchodoval kolem 47 400 USD. U zlata se zdroje rozcházejí, údaje jsou zhruba 3 660–3 800 USD za unci."
     },
     {
-     "title": "Evropské burzy v pondělí smíšeně, FTSE 100 na rekordu",
-     "text": "Stoxx 600 v pondělí ztratil 0,25 % na 654,96 bodu a DAX zhruba 0,45 % na 25 799 bodů. Technologický sektor tlačila dolů Nvidia, akcie Vestasu se propadly po incidentu na větrném parku. Londýnský FTSE 100 vzrostl o 0,01 % na rekordních 10 976,93 bodu. Pražský PX byl podle posledních dostupných dat (4. 12.) na 2 568,56 bodu a koruna za 24,40 CZK/EUR."
+     "title": "Tesla klesá po krachu jednání se SpaceX",
+     "text": "Podle dostupných zpráv akcie Tesly padají poté, co zkrachovala jednání o fúzi se SpaceX. Oslabovaly i Nvidia a další čipové firmy. Informace zatím potvrdilo jen málo zdrojů."
     },
     {
-     "title": "Bitcoin se po víkendovém výprodeji drží pod 50 000 USD",
-     "text": "Bitcoin o víkendu spadl až k 41 000 USD a v pondělí se pohyboval kolem 47 800 USD. Deutsche Bank jako důvody uvádí očekávané utahování politiky Fedu, rekordní odliv z ETF a výprodej AI akcií. Zlato se v pondělí obchodovalo kolem 3 755 USD za unci."
+     "title": "ČNB a ECB zasednou 17. prosince",
+     "text": "Obě centrální banky rozhodnou o sazbách ve čtvrtek 17. prosince. Ministerstvo financí do 10. ledna 2027 přijímá objednávky na třetí emisi spořicích dluhopisů."
     }
    ]
   }
