@@ -1,35 +1,32 @@
-- 2026-12-10 (čt-večer): CPI listopad VYŠEL neutrálně (~3,7 % titul / ~2,9 % jádro, dle odhadu) → výnosy dolů, akcie bez paliva, krypto dolů. Žádný extrém. (vyšlo)
-- 2026-12-10 (čt-večer): AKCIE plochý den (S&P 7 258 +0,01 %, Nasdaq 24 063 +0,16 %), ale 1T −1,9/−2,5 %, 1M −3,9/−4,7 % = oddech v klesajícím trendu, ne obrat. (běží, klíčové)
-- 2026-12-10 (čt-večer): BTC $47 845, 1D −5,11 %, zpátky pod $48k. Odraz od $50k se rozpadá = „odraz ≠ obrat". 1T stále +11,22 %, ale bez objemu. (běží, klíčové)
-- 2026-12-10 (čt-večer): ETH $1 457, 1D −3,47 %, YTD −50,88 %, 1R −56,18 %. Padá s BTC. (běží)
-- 2026-12-10 (čt-večer): DESETILETÝ 4,937 %, 1D −1,34 %, drží pod 5 % a povolil dál. Mírná úleva dluhopisům, TLT +0,86 %. (běží, klíčové)
-- 2026-12-10 (čt-večer): VIX 21,89, 1D +5,60 % i při ploché burze, 1T +18,58 %. Strach nepolevil. (běží, klíčové)
-- 2026-12-10 (čt-večer): TECH KOREKCE = TREND, Nasdaq 3M −7,74 %, QQQ 3M −7,76 %. Korekce drží. (běží, klíčové)
-- 2026-12-10 (čt-večer): ZLATO $3 794, 1T +0,60 %, ale 3M −13,96 %, 1M −5,87 % = hedge měsíc spíš nefunguje. Dlouhodobě pojistka, přikupovat na červených malé tranše. Riziko: dezinflace + výnosy nad 5 %. (běží, klíčové)
-- 2026-12-10 (čt-večer): ROTACE DO KOVŮ zadrhla — zlato/stříbro/měď dnes lehce −, měď 1M −10,52 %, 3M −13,98 %. Teze oslabuje. (sledovat)
-- 2026-12-10 (čt-večer): STŘÍBRO $45,22, 3M −29,96 %, YTD −35,53 %, u 52t minima. Nůž, obrat nad ~$50. (běží)
-- 2026-12-10 (čt-večer): SUCHÝ PRACH v CZK — 3M poukázka 4,243 %, bez kurzu, placené čekání. Dnes se vyplatilo. (běží, klíčové)
-- 2026-12-10 (čt-večer): JÁDRO = DCA, VWCE €166,34 (YTD +14,39 %, 1T −2,18 %), IWDA €127,68 (+14,23 %). Globální koš drží dvouciferný rok i při pádu US techu. Malé tranše. (běží, klíčové)
-- 2026-12-10 (čt-večer): TLT $81,07, 1R −8,20 % u dna, dnes +0,86 %. Nůž, vstup až 10Y trvale pod 4,5 %. (běží)
-- 2026-12-10 (čt-večer): KRYPTO převis — odlivy z ETF, pákové likvidace, jestřábí Fed (2 zvýšení v plánu 2027). Nekupovat, dokud BTC nevydrží nad $50k s objemem. (běží, klíčové)
-- 2026-12-10 (čt-večer): Costco report po zavírce ČT — reakce v pátek ukáže US spotřebitele. Doznívá Broadcom/Adobe. (sledovat)
-- 2026-12-10 (čt-večer): NVIDIA 10-Q („material weaknesses" + Huang) pořád visí nad čipy, sleduj headliny. (klíčové)
-- 2026-12-10 (čt-večer): DOLAR USD/CZK 22,53, YTD +9,27 %, těsně pod 52t max (22,61). US aktiva = sázka i na drahý dolar. (běží)
-- 2026-12-10 (čt-večer): ZEMNÍ PLYN $3,608, 3M +27,45 %, 1M +9,47 % — přehřáté, nenaskakovat. (sledovat)
-- 2026-12-10 (čt-večer): ROPA WTI $81,94, YTD +42,70 %, ale 3M −18,10 %. Vysoká base, chladne. (sledovat)
-- 2026-12-10 (čt-večer): EVROPA doplněk — DAX YTD +5,59 %, ES50 +6,53 %, slabé euro (EUR/USD 1,0853, YTD −7,61 %) ukusuje korunový výnos. (sledovat)
-- 2026-12-10 (čt-večer): PRAVIDLO — odraz ≠ obrat, nechytat nůž na první odskok. Potvrdit přežitím přes makro + objemem. (běží, klíčové)
-- 2026-12-10 (čt-večer): PRAVIDLO — nepředbíhat forecast ANI směr; po datech čekat na reakci. CPI potvrdilo, že šlo o vyčkání. (běží, klíčové)
-- 2026-12-10 (čt-večer): United Fidelity Bank kontejnováno (First Citizens), 7. pád letos, CRE stres. Systémový watchlist. (běží)
-- 2026-12-10 (čt-večer): 20% CLA (Trump) — risk-off katalyzátor, tlak hlavně na tech. (běží)
-- 2026-12-10 (čt-večer): KRYPTO riziko — kvantové obavy (NSA/OpenAI headliny) jako nový faktor nad celým sektorem. (sledovat)
-- 2026-12-10 (čt-večer): DATA KVALITA — feed čerstvý, zavírací ceny sedí na close. (běží)
-
+- 2026-12-10 (čt-ráno): CPI listopad dle zpráv nad očekáváním, plošný výprodej (S&P 7 079 −2,47 %, Dow 49 373 −2,69 %, Nasdaq 23 445 −2,57 %). Přesná čísla CPI neověřena. (vyšlo – negativně)
+- 2026-12-10: OPRAVA – večer 9.12. zapsáno „CPI neutrální“ jako fakt, šlo jen o odhad. Pravidlo: nikdy nezapisovat forecast jako výsledek. (běží, klíčové)
+- 2026-12-10: Fed 9.12. zvýšil o 25 bp, 2 zvýšení v plánu 2027 + horší inflace = jestřábí režim. (běží, klíčové)
+- 2026-12-10: AKCIE – klesající trend zrychlil, S&P 1M −5,88 %, Nasdaq 3M −10,97 %. Odraz pravděpodobný, ale ≠ obrat. (běží, klíčové)
+- 2026-12-10: VIX 25,89 (+24,89 % 1D, 1M +48 %). Nad 30 hrozí nucené prodeje. Pod ~20 = signál uklidnění. (běží, klíčové)
+- 2026-12-10: TECH KOREKCE = TREND, QQQ 3M −11,04 %. Nekupovat, dokud VIX <20 a Nasdaq 2 týdny nad 23 445. (běží, klíčové)
+- 2026-12-10: 10Y 4,921 % (−0,32 %) i po horší inflaci = trh čte riziko růstu. TLT $81,44. Vstup do TLT až 10Y trvale <4,5 %. (běží)
+- 2026-12-10: DOLAR USD/CZK 22,74 = 52t max, EUR/USD 1,0778 pod 52t min. US aktiva = nákup drahého dolaru. Nepřevádět CZK→USD. (běží, klíčové)
+- 2026-12-10: SUCHÝ PRACH v CZK (spořák/fond peněžního trhu), US 3M 4,24 % u maxima. Dnes se vyplatilo podruhé. (běží, klíčové)
+- 2026-12-10: JÁDRO = DCA VWCE €165,22 (YTD +13,62 %, 3M −0,60 %), IWDA €126,94. Malé tranše v EUR. (běží, klíčové)
+- 2026-12-10: EVROPA relativně silná – DAX 3M +0,65 %, ES50 YTD +5,60 % vs Nasdaq 3M −10,97 %. Doplněk. (sledovat)
+- 2026-12-10: BTC $47 449 (−5,89 %, YTD −45,78 %), ETH $1 469 (YTD −50,50 %). Nekupovat, dokud BTC nevydrží nad $50k s objemem. (běží, klíčové)
+- 2026-12-10: KRYPTO převis – odlivy z ETF, páka, jestřábí Fed, kvantové headliny. (běží)
+- 2026-12-10: ZLATO $3 732, 3M −15,36 %, YTD −14,04 %, ~9 % nad 52t min. Hedge letos nefunguje. Malé tranše až po stabilizaci. (běží)
+- 2026-12-10: STŘÍBRO $44,00, YTD −37,26 %, blízko 52t min $40,05. Nůž, obrat nad ~$50. (běží)
+- 2026-12-10: ROTACE DO KOVŮ zadrhla, měď 1M −11,03 %. Teze slábne. (sledovat)
+- 2026-12-10: ZEMNÍ PLYN $3,98, 1D +9,10 %, 3M +40,59 %. Přehřáté, nenaskakovat, čekat ~$3,3–3,5. (běží)
+- 2026-12-10: ROPA WTI $81,95, YTD +42,72 %, 3M −18,09 %. Chladne. (sledovat)
+- 2026-12-10: Costco výsledky po zavírce ČT – páteční reakce = test spotřebitele. Slabé + horká inflace = stagflační scénář. (sledovat)
+- 2026-12-10: NVIDIA – 10-Q „material weaknesses“ + Huang v Kongresu, headline riziko pro čipy. (klíčové)
+- 2026-12-10: PRAVIDLO – odraz ≠ obrat, nechytat nůž. Potvrdit přežitím přes makro + objemem. (běží, klíčové)
+- 2026-12-10: PRAVIDLO – nepředbíhat forecast ANI směr, po datech čekat na reakci. (běží, klíčové)
+- 2026-12-10: Bankovní stres (United Fidelity, 7. pád letos, CRE) + 20% CLA (Trump) – systémový/risk-off watchlist. (běží)
+- 2026-12-10: DATA KVALITA – feed označený „před otevřením“ obsahoval už výprodej z 10.12. Ověřovat časový stav dat proti zprávám. (běží)
 ## Uzavřeno
-- 2026-12-10: CPI listopad „hlavní riziko týdne" → VYŠLO neutrálně, v souladu s odhadem, bez šoku. Poučení: naceněné číslo = reakce malá, nepředbíhat směr se vyplatilo.
-- 2026-12-09: „Fed hike 25 bp jako jistota" → VYŠLO: 4,00–4,25 %, úleva po faktu.
-- 2026-12-08: „BTC čtvrtý zelený den = obrat" → NEVYŠLO: otočka pod $48k. (Pozn.: i prosincový odraz nad $50k se 10.12. rozpadl.)
-- 2026-12-05: „NFP bias nahoru → výnosy výš" → NEVYŠLO: výnosy klesly, tech padl. Nepředbíhat směr.
-- 2026-12-03: „BTC obrat nad $65k" → NEVYŠLO: nové dno. Nechytat nůž.
-- 2026-11-25: „PCE přežito klidně" → NEVYŠLO: jádro 3,3 %, výprodej.
-- 2026-10-30: „Intel slabý výhled" → VYŠLO: −30 %, spouštěč tech korekce.
+- 2026-12-09: „CPI listopad vyšlo neutrálně“ → NEVYŠLO: zapsán odhad jako fakt, skutečné CPI nad očekáváním, výprodej −2,5 %.
+- 2026-12-09: „Akcie plochý den = oddech, ne obrat“ → VYŠLO: druhý den −2,5 %.
+- 2026-12-09: „Fed hike 25 bp jako jistota“ → VYŠLO: zvýšení + 2 hiky v plánu 2027.
+- 2026-12-08: „BTC čtvrtý zelený den = obrat“ → NEVYŠLO: odraz nad $50k se rozpadl, $47 449.
+- 2026-12-05: „NFP bias nahoru → výnosy výš“ → NEVYŠLO: výnosy klesly. Nepředbíhat směr.
+- 2026-12-03: „BTC obrat nad $65k“ → NEVYŠLO: nové dno. Nechytat nůž.
+- 2026-11-25: „PCE přežito klidně“ → NEVYŠLO: jádro 3,3 %, výprodej.
