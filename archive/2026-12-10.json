@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-10",
+ "date_cz": "10.12.2026",
+ "updated_at": "2026-12-10T07:33+01:00",
+ "sections": [
+  {
+   "key": "cr",
+   "title": "🇨🇿 Česká republika",
+   "items": [
+    {
+     "title": "Indický premiér Módí poprvé v Praze",
+     "text": "Naréndra Módí dnes zahájil dvoudenní návštěvu Česka. Je to první návštěva indického premiéra v historii. Večer ho ve Strakově akademii přivítá premiér Andrej Babiš a pak bude jednání, společné prohlášení a pracovní večeře v Kramářově vile. Hlavní témata jsou obchod, investice, obranný průmysl, kybernetická bezpečnost a technologie. V pátek ráno ho na Hradě přijme prezident Pavel."
+    },
+    {
+     "title": "Havlíček v Soulu: příprava Dukovan běží podle plánu",
+     "text": "Ministr průmyslu Karel Havlíček v Jižní Koreji jednal o termínech dostavby Dukovan a české firmy tam podepsaly dohody o spolupráci. Podle korejské strany má stavba prvního bloku začít v roce 2029 a skončit v roce 2036."
+    },
+    {
+     "title": "Výbor znovu projednává zrušení poplatků pro ČT a ČRo",
+     "text": "Sněmovní výbor pro média a kulturu se znovu zabývá sporným vládním návrhem. Ten ruší koncesionářské poplatky a Českou televizi a Český rozhlas by místo nich financoval ze státního rozpočtu. Podle zpráv může výbor jednání znovu přerušit a počkat na pozměňovací návrh koalice."
+    },
+    {
+     "title": "Parlament schválil zákon o nezávislosti energetického regulátora",
+     "text": "Parlament podle ČTK schválil zákon, který posiluje nezávislost Energetického regulačního úřadu."
+    },
+    {
+     "title": "Praha projednává rozpočet na rok 2027",
+     "text": "Pražští zastupitelé dnes projednávají rozpočet města na příští rok. Počítá se schodkem 8,4 miliardy korun, který se má pokrýt z rezerv."
+    },
+    {
+     "title": "Národní galerie má mít nového ředitele",
+     "text": "Ministr kultury Oto Klempíř má dnes představit Aleše Seiferta jako budoucího ředitele Národní galerie Praha. Prezident Petr Pavel dnes zakončuje dvoudenní návštěvu Pošumaví."
+    }
+   ]
+  },
+  {
+   "key": "svet",
+   "title": "🌍 Svět",
+   "items": [
+    {
+     "title": "Putin na výroční tiskové konferenci, válka pokračuje",
+     "text": "Vladimir Putin dnes pořádá tradiční předvánoční maratonskou tiskovou konferenci, kde odpovídá i na dotazy občanů. Podle AFP odmítá příměří na Ukrajině a tvrdí, že ruská vojska budou pokračovat v dobývání zbytku východní Ukrajiny. Kreml přivítal americký návrh jednat o širší evropské bezpečnosti, Kyjev a jeho evropští spojenci jsou proti."
+    },
+    {
+     "title": "Hútíové zasáhli mrakodrap v Rijádu, USA zpřísnily sankce na íránskou ropu",
+     "text": "Raketa jemenských hútíů ve středu poškodila věž Kingdom Centre v Rijádu a zranila nejméně 13 lidí. Šlo už o druhý zásah mrakodrapu v saúdské metropoli za necelý týden. Washington mezitím rozšířil sankce na íránský obchod s ropou: týkají se 11 osob, 22 subjektů a dvou tankerů. Katar obvinil Írán z útoku na svůj tanker se zkapalněným plynem (LNG)."
+    },
+    {
+     "title": "USA hrozí shutdown, Senát neschválil rozpočtové provizorium",
+     "text": "Financování federální vlády končí v pátek 11. prosince o půlnoci (východoamerického času). Sněmovna reprezentantů schválila provizorium do 19. března 2027 poměrem 344:74, Senát ale svůj širší balík neposunul dál. Část demokratů požaduje omezení financování války s Íránem. Republikáni v Senátu mohou jako záložní řešení zkusit schválit verzi Sněmovny."
+    },
+    {
+     "title": "Izrael: Eisenkot čeká na hlasování o důvěře",
+     "text": "Gadi Eisenkot sestavil vládu, která má nahradit Benjamina Netanjahua, a Kneset má hlasovat o důvěře nejpozději do 14. prosince. Jeho blok má jen 47 křesel, a proto rozhoduje postoj ultraortodoxní strany Sjednocený judaismus Tóry. Ta zatím vyjednává o branné povinnosti ultraortodoxních mužů."
+    },
+    {
+     "title": "EU se dohodla na rychlejším přesunu vojsk",
+     "text": "Rada EU uzavřela s Evropským parlamentem předběžnou dohodu, která zrychlí přesuny vojenských jednotek a techniky napříč Unií. Komise zároveň navrhla zakázat klecové chovy drůbeže s dvanáctiletým přechodným obdobím."
+    }
+   ]
+  },
+  {
+   "key": "ekonomika",
+   "title": "📈 Ekonomika a trhy",
+   "items": [
+    {
+     "title": "Fed zvýšil sazby a ohlásil další zvyšování v roce 2027",
+     "text": "Americký Fed ve středu zvýšil základní sazbu o 0,25 bodu na 4,00–4,25 %. Je to druhé zvýšení v roce 2026 a stalo se navzdory tlaku Donalda Trumpa na snížení. Většina členů výboru počítá v roce 2027 se dvěma až třemi dalšími zvýšeními."
+    },
+    {
+     "title": "Wall Street: dnešní závěrečné kurzy zatím nejsou k dispozici",
+     "text": "Ve středu po rozhodnutí Fedu skončily indexy téměř beze změny: S&P 500 +0,01 % na 7 258,07, Nasdaq +0,16 % na 24 063,38 a Dow Jones −0,01 % na 50 735,17. Během dne přitom S&P 500 ztrácel až 1,4 % a Nasdaq až 1,5 %. Ve čtvrtek ráno futures klesaly a nejvíc ztrácely technologie. Micron ve středu posílil o 11 %."
+    },
+    {
+     "title": "Výsledek listopadové inflace v USA zatím nemám ověřený",
+     "text": "Listopadová inflace (CPI) vychází dnes ve 14:30 SEČ, ale její výsledek ve zdrojích zatím nebyl. Trh čekal meziměsíční pokles o zhruba 0,1 % díky levnějšímu benzinu, meziroční inflaci kolem 3,7 % a jádrovou kolem 2,9 %. Podle Wells Fargo může S&P 500 reagovat pohybem až o 1,2 % oběma směry."
+    },
+    {
+     "title": "Evropa ve středu rostla díky zbrojařům",
+     "text": "Ve středu index STOXX 600 přidal 0,4 % na 656,02 bodu a zbrojařské akcie posílily o 2,7 %. Německý DAX vzrostl asi o 0,8–0,9 % na zhruba 26 000 bodů, francouzský CAC 40 o 0,79 % a britský FTSE 100 o 0,24 %. Podle jednoho člena Rady guvernérů ECB může příští týden zvýšit sazby i ECB."
+    },
+    {
+     "title": "Zlato a bitcoin po rozhodnutí Fedu",
+     "text": "Zlato po rozhodnutí Fedu nejdřív oslabilo, pak ale podle Kitco posílilo téměř o 2 % a stříbro o více než 4 %. Bitcoin se drží kolem 50 000 USD, po nedávném propadu je tedy hluboko pod dřívějšími maximy."
+    }
+   ]
+  }
+ ]
+}
