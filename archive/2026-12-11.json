@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-11",
+ "date_cz": "11.12.2026",
+ "updated_at": "2026-12-11T09:20+01:00",
+ "sections": [
+  {
+   "key": "cr",
+   "title": "🇨🇿 Česká republika",
+   "items": [
+    {
+     "title": "Kyberútok vyřadil služby ministerstva vnitra",
+     "text": "Ve čtvrtek večer ministerstvo vnitra zjistilo kybernetický útok a preventivně vypnulo své systémy. V pátek proto nefungoval Portál občana ani eDoklady a lidé si nemohli vyřídit občanské průkazy ani pasy. Nešly ani weby policie a hasičů, tísňové linky ale fungovaly. Zasedá krizový štáb a s ministerstvem spolupracuje NÚKIB."
+    },
+    {
+     "title": "Útok hlásí i Finanční správa",
+     "text": "Útok na své weby ohlásila také Finanční správa. Úřady zatím neuvedly, jestli spolu oba incidenty souvisejí, ani kdy systémy znovu poběží."
+    },
+    {
+     "title": "Inflace v listopadu 2,4 %",
+     "text": "Podle předběžného odhadu byla inflace v listopadu 2,4 %, tedy nižší, než se čekalo. Ceny služeb a jádrová inflace ale zrychlily."
+    },
+    {
+     "title": "Dvě zdravotní pojišťovny se mají sloučit",
+     "text": "Ministerstvo zdravotnictví chce kvůli úsporám od roku 2028 spojit Zdravotní pojišťovnu ministerstva vnitra s Vojenskou zdravotní pojišťovnou, která by pojišťovnu ministerstva vnitra převzala. Zdravotních pojišťoven by pak bylo šest. Návrh zatím nikdo neschválil."
+    },
+    {
+     "title": "Vojtěch chce od července zakázat prodej kratomu",
+     "text": "Ministr zdravotnictví Vojtěch navrhuje zakázat prodej kratomu od července. Vláda o tom má rozhodnout už v pondělí."
+    },
+    {
+     "title": "Babiš jednal s indickým premiérem Módím",
+     "text": "Premiér Andrej Babiš se sešel s indickým premiérem Naréndrou Módím a mluví o „nové kapitole“ vztahů s Indií. České dráhy od neděle 13. prosince zdraží základní jízdné v průměru o 2,1 %."
+    }
+   ]
+  },
+  {
+   "key": "svet",
+   "title": "🌍 Svět",
+   "items": [
+    {
+     "title": "Eisenkot nahradil Netanjahua v čele Izraele",
+     "text": "Kneset ve čtvrtek schválil menšinovou vládu Gadiho Eisenkota poměrem 58:50, 12 poslanců se zdrželo. Eisenkot a jeho vláda hned složili přísahu. Prezident Trump mu blahopřál a pozval ho do Bílého domu."
+    },
+    {
+     "title": "Putin: žádný termín konce války, posílení Kaliningradu",
+     "text": "Na výroční tiskové konferenci v Moskvě Putin neřekl, kdy by mohla válka na Ukrajině skončit. Podle něj Rusko „brzy“ obsadí celý Donbas. Oznámil také posílení vojenské přítomnosti v Kaliningradu."
+    },
+    {
+     "title": "Ruské útoky na ukrajinská města",
+     "text": "Kyjev zasáhl mohutný ruský raketový útok. Při útoku na Dnipro zemřeli nejméně dva lidé. Polsko a Litva varují před bezpečnostními riziky ze strany Ruska."
+    },
+    {
+     "title": "Drony zaútočily na vrtulník kolumbijského prezidenta",
+     "text": "Při útoku dronů na vrtulník kolumbijského prezidenta zemřel jeden člověk."
+    },
+    {
+     "title": "EU odložila jednání o rozpočtu, ve Francii hrozí pád vlády",
+     "text": "Předseda Evropské rady António Costa odložil jednání o rozpočtu EU na roky 2028–2034 ve výši zhruba 2 bilionů eur na druhou polovinu ledna. Francouzská vláda čelí dvěma návrhům na vyslovení nedůvěry."
+    },
+    {
+     "title": "WHO chce kvůli ebole půlroční příměří v Kongu",
+     "text": "Světová zdravotnická organizace vyzývá k šestiměsíčnímu příměří, aby se v Kongu dala zvládnout epidemie eboly. Kyperští Řekové a Turci se dohodli na otevření dvou nových hraničních přechodů."
+    }
+   ]
+  },
+  {
+   "key": "ekonomika",
+   "title": "📈 Ekonomika a trhy",
+   "items": [
+    {
+     "title": "Wall Street zažila největší propad od listopadu",
+     "text": "Ve čtvrtek klesl Dow Jones o 3,13 % na 49 148,59 bodu, S&P 500 o 2,91 % na 7 046,57 a Nasdaq o 3,03 % na 23 334,34. Za týden je S&P 500 zatím zhruba 3,4 % ve ztrátě. Páteční závěrečné hodnoty zatím nejsou k dispozici, futures ráno dál klesaly."
+    },
+    {
+     "title": "Fed zvýšil sazby a čeká se další zvyšování",
+     "text": "Fed ve středu zvýšil sazby o čtvrt bodu na 4,00–4,25 % a jeho předseda Kevin Warsh naznačil další zvyšování v roce 2027. Inflace v USA byla v listopadu 3,7 %, jádrová 2,9 %. Trh dává asi 80% šanci, že Fed sazby zvýší znovu v lednu. Trump označil politiku Fedu za „šílenou“."
+    },
+    {
+     "title": "Nvidia táhne dolů technologické akcie",
+     "text": "Nvidia ve čtvrtek ztratila více než 5 %. Investory znepokojilo varování v jejích opožděných podáních regulátorovi před riziky financování datových center. Společnost Nscale kvůli financování pozastavila stavbu datového centra v Západní Virginii. V pátek se výprodej přenesl do Asie a tchajwanský index Taiex spadl o 5,1 %."
+    },
+    {
+     "title": "Evropské burzy a Praha ve ztrátě",
+     "text": "Ve čtvrtek ztratil index STOXX 600 asi 1,2 % na 647,9 bodu, německý DAX zhruba 1,45 % na 25 598 a francouzský CAC 40 1,37 %. Pražský index PX klesl o 0,3 % na 2 578,72 bodu, akcie bank oslabily a ČEZ rostl. Koruna oslabila."
+    },
+    {
+     "title": "Bitcoin pod 48 000 USD, zlato pod 3 800 USD",
+     "text": "Bitcoin ve čtvrtek klesl zhruba o 5,5 % na asi 47 600 USD, je tak přibližně 62 % pod rekordem z října 2025. Zlato kleslo pod 3 800 USD za unci, ropa WTI se obchoduje kolem 81,7 USD a Brent kolem 89,5 USD."
+    }
+   ]
+  }
+ ]
+}
