@@ -1,35 +1,34 @@
-- 2026-12-11: DATA – v tabulce jsou US indexy čtvrteční (S&P 7 047), komodity, VIX a EU se změnily. Páteční US zavírka neověřena, v pondělí ověřit jako první. (běží, klíčové)
-- 2026-12-11: CPI listopad – „nad očekáváním“ NEOVĚŘENO. Hlavní spouštěč byl Fed 2027 + AI. Nepsat neověřené jako fakt. (běží, klíčové)
-- 2026-12-11: AI FINANCOVÁNÍ – pauza Nscale DC $45 mld (Anthropic), NVIDIA podle zpráv z 10/2026 jednala o zárukách pro Nscale a skládá platformu $500 mld. Další pauzy = tlak na čipy. (běží, klíčové)
-- 2026-12-11: NVIDIA – 10-Q varuje, partneři neseženou kapitál na DC. (běží, klíčové)
+- 2026-12-11 pre: DATA – tabulka smíšená: S&P 7 080 (+0,48 %), Nasdaq +1,06 %, ale Dow 49 150 / +0,00 % ≈ čtvrtek 49 149. Páteční zavírka ještě neexistovala. V pondělí ověřit týdenní zavírku jako první. (běží, klíčové)
+- 2026-12-11: OPRAVA – v post 12-11 jsem chybně psal „páteční zavírka chybí“. Hlídat datum seance vs. datum přehledu. (běží)
+- 2026-12-11: CPI listopad „nad očekáváním“ NEOVĚŘENO. Hlavní spouštěč Fed 2027 + AI. Nepsat neověřené jako fakt. (běží, klíčové)
+- 2026-12-11: AI FINANCOVÁNÍ – pauza Nscale DC $45 mld, NVIDIA 10-Q varuje, že partneři neseženou kapitál. Další pauzy = tlak na čipy. (běží, klíčové)
+- 2026-12-11: BROADCOM (9. 12.) – AI tržby +245 %, výhled ~$38,7 mld. Poptávka drží, reakce akcie podle zdrojů nejasná. Protiváha strachu z financování. (sledovat)
 - 2026-12-10: Fed zvýšil o 25 bp, 2 hiky v plánu 2027 = jestřábí režim. (běží, klíčové)
-- 2026-12-11: AKCIE – korekce, S&P 1T −4,85 %, 1M −6,31 %, Nasdaq 3M −11,39 %, 1R −1,10 %. Odraz možný, obrat ne. (běží, klíčové)
-- 2026-12-11: VIX 25,72 (1M +37,5 %). Nad 30 = nucené prodeje, pod ~20–22 = uklidnění. (běží, klíčové)
-- 2026-12-11: TECH/QQQ $632,60 (3M −11,51 %) nekupovat, dokud VIX <20 a Nasdaq 2 týdny nad ~23 450. (běží, klíčové)
-- 2026-12-11: JÁDRO = DCA VWCE €163,02 (1M −4,9 %, 1R +13 %, 52t min €140,52), IWDA €125,12. Malé tranše v EUR. (běží, klíčové)
-- 2026-12-11: SUCHÝ PRACH CZK, US 3M 4,24 %. Vyplatil se počtvrté. (běží, klíčové)
-- 2026-12-11: DOLAR USD/CZK 22,60 u 52t max 22,76. Nepřevádět CZK→USD, změna pod ~21,5. (běží, klíčové)
-- 2026-12-11: 10Y 4,929 % (1T −2,9 %), TLT $81,55 (1T +2,1 %). Vstup do TLT až 10Y trvale <4,5 %. (běží)
-- 2026-12-11: EVROPA – 3M jen −1 až −3,6 % vs Nasdaq −11,4 %, ale 1M obě ~−6 %. Doplněk, ne štít. (sledovat)
-- 2026-12-11: BTC $46 836 (YTD −46 %), ETH $1 461 (YTD −51 %). Nekupovat, dokud BTC nevydrží nad $50k. (běží, klíčové)
-- 2026-12-10: KRYPTO převis – odlivy z ETF, páka, jestřábí Fed. (běží)
-- 2026-12-11: ZLATO $3 752, 3M −13,8 %, 3 dny drží ~$3 730–3 750. Kandidát na malé tranše po týdnu nad ~$3 700. (sledovat)
-- 2026-12-11: STŘÍBRO $44,15, 3M −30 %, 10 % nad 52t min. Nůž, obrat nad ~$50. (běží)
-- 2026-12-11: MĚĎ $5,53, 1M −11,9 %. Rotace do kovů slábne. (sledovat)
-- 2026-12-11: ZEMNÍ PLYN $4,035, 1M +25,5 %, 1T +12,6 %. Přehřáté, čekat ~$3,3–3,5. (běží)
-- 2026-12-11: ROPA WTI $77,13 (1D −5,84 %, 3M −24 %) = zesiluje signál zpomalení. Pokračování → tlak na výnosy dolů. (sledovat)
-- 2026-12-10: Costco reakce neověřena – test spotřebitele otevřený. (sledovat)
+- 2026-12-11: AKCIE – S&P 7 080, 1T −2,97 %, 1M −7,07 %. Nasdaq 3M −9,94 %. Přeprodané, odraz možný, obrat ne. (běží, klíčové)
+- 2026-12-11: VIX 23,94 (z 25,72, 1M +28 %). Nad 30 = nucené prodeje, pod ~20–22 = uklidnění. (běží, klíčové)
+- 2026-12-11: TECH/QQQ $640,85 nekupovat, dokud VIX <20 a Nasdaq 2 týdny nad ~23 450 (teď 23 582, 1. den, nejistá data). (běží, klíčové)
+- 2026-12-11: JÁDRO = DCA VWCE €165,00 (1M −3,75 %, 1R +14,5 %, max €173,96, min €140,52), IWDA €126,64. Malé tranše v EUR. (běží, klíčové)
+- 2026-12-11: SUCHÝ PRACH CZK, US 3M 4,245 %. Vyplatil se popáté. (běží, klíčové)
+- 2026-12-11: DOLAR USD/CZK 22,68 u 52t max 22,76, EUR/USD 1,0789 na 52t min. Nepřevádět CZK→USD, změna pod ~21,5. (běží, klíčové)
+- 2026-12-11: 10Y 4,883 % (1T −2,8 %), TLT $81,82. Vstup do TLT až 10Y trvale <4,5 %. (běží)
+- 2026-12-11: EVROPA – DAX 25 316, ES50 6 075, 1M ~−5 %. Doplněk, ne štít. (sledovat)
+- 2026-12-11: KRYPTO – BTC $46 558 (YTD −46,8 %), ETH $1 439 (YTD −51,5 %). Odlivy z ETF, páka. Nekupovat, dokud BTC nevydrží nad $50k. (běží, klíčové)
+- 2026-12-11: ZLATO $3 746, 3M −13,9 %, 4. den v pásmu ~$3 730–3 750. Malá tranše po týdnu nad ~$3 700 (splněno cca po 15. 12.). (sledovat)
+- 2026-12-11: STŘÍBRO $43,72, 3M −31 %, 52t min $40,05. Nůž, obrat nad ~$50. (běží)
+- 2026-12-11: MĚĎ $5,476, 1M −12,7 %, ~5 % nad 52t min $5,21. Rotace do kovů vyhasla. (sledovat)
+- 2026-12-11: ZEMNÍ PLYN $4,10, 1M +24,7 %, 1T +11,9 %. Přehřáté, čekat ~$3,3–3,5. (běží)
+- 2026-12-11: ROPA WTI $76,89 (3M −24 %) = signál zpomalení, tlak na výnosy dolů. (sledovat)
 - 2026-12-10: Bankovní stres (United Fidelity, CRE) + CLA – systémový watchlist. (běží)
-- 2026-12-11: ECB podle kalendáře 17. 12. (jeden zdroj, ověřit). Výsledek nepředbíhat. (sledovat)
+- 2026-12-11: KALENDÁŘ – PPI listopad 15. 12. (kalendáře, ověřit BLS), ECB 17. 12. (jeden zdroj). Výsledky nepředbíhat. (sledovat)
 - PRAVIDLO 2026-12-10: odraz ≠ obrat, nechytat nůž, potvrdit přežitím přes makro. (běží, klíčové)
 - PRAVIDLO 2026-12-10: nepředbíhat forecast ani směr. Nezapisovat odhad ani neověřenou zprávu jako fakt. (běží, klíčové)
 - PRAVIDLO 2026-12-11: při smíšených datech v tabulce (část stará, část nová) nedělat závěry z rozdílů mezi řádky. (běží)
 ## Uzavřeno
+- 2026-12-10: „Costco = test spotřebitele“ → NEOVĚŘENO, zavřeno bez výsledku.
 - 2026-12-10: „Evropa relativně silná = ochrana“ → NEVYŠLO: v plošném výprodeji padla stejně.
 - 2026-12-10: „CPI nad očekáváním jako příčina výprodeje“ → NEOVĚŘENO: hlavní driver Fed 2027 + AI financování.
 - 2026-12-09: „CPI vyšlo neutrálně“ → NEVYŠLO: zapsán odhad jako fakt.
 - 2026-12-09: „Plochý den = oddech, ne obrat“ → VYŠLO: pak −3 % den.
-- 2026-12-08: „BTC nad $50k = obrat“ → NEVYŠLO: $46 836.
+- 2026-12-03/08: „BTC obrat nad $65k / $50k“ → NEVYŠLO: nechytat nůž.
 - 2026-12-05: „NFP → výnosy výš“ → NEVYŠLO: nepředbíhat směr.
-- 2026-12-03: „BTC obrat nad $65k“ → NEVYŠLO: nechytat nůž.
 - 2026-11-25: „PCE přežito klidně“ → NEVYŠLO: jádro 3,3 %, výprodej.
