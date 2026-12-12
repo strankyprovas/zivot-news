@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-12",
+ "date_cz": "12.12.2026",
+ "updated_at": "2026-12-12T09:36+01:00",
+ "sections": [
+  {
+   "key": "cr",
+   "title": "🇨🇿 Česká republika",
+   "items": [
+    {
+     "title": "Kybernetický útok vyřadil vládní portály",
+     "text": "Některé státní webové portály stále nefungují. Podle ministra vnitra Lubomíra Metnara bylo jejich odstavení preventivní. Útokem se zabývá krizový štáb a úřady zatím nevědí, kdo za ním stojí."
+    },
+    {
+     "title": "Rok Babišovy vlády: chvála za penze, kritika za schodek",
+     "text": "Analytici oceňují vládní reformu penzijního spoření, ale kritizují schodek rozpočtu na rok 2027. Ten má činit 386 miliard Kč, letos je to 310 miliard. Politologové za největší plus prvního roku vlády považují vyšší výdaje na obranu."
+    },
+    {
+     "title": "Opozice a Transparency International kritizují kabinet",
+     "text": "Opoziční lídři, mezi nimi Martin Kupka (ODS) a Vít Rakušan (STAN), popisují první rok vlády jako měsíce oslabování státu. Transparency International vládě vyčítá, že se snaží demontovat právní stát."
+    },
+    {
+     "title": "Česko se nezaručí za evropskou půjčku Ukrajině",
+     "text": "Vláda ve svém stanovisku potvrdila, že Česko neposkytne záruku za evropskou půjčku Ukrajině. Zároveň připustila, že to může mít dopad na české firmy."
+    },
+    {
+     "title": "Premiér hodnotí ministry, výsledky oznámí v pondělí",
+     "text": "Andrej Babiš vede hodnoticí schůzky se členy vlády. Jejich závěry chce představit na pondělní tiskové konferenci."
+    },
+    {
+     "title": "Od ledna zdraží voda, na Vánoce hrozí mrazy",
+     "text": "Vodné a stočné od ledna 2027 podraží mimo jiné v Praze, Brně a Pardubicích. Čtyřčlenná rodina na Pardubicku zaplatí ročně skoro o 1 500 Kč víc. Meteorologové zaznamenali rekordně studený listopad a na horách se o víkendu čeká další sníh."
+    }
+   ]
+  },
+  {
+   "key": "svet",
+   "title": "🌍 Svět",
+   "items": [
+    {
+     "title": "Ukrajina a Rusko podporují vánoční příměří",
+     "text": "Podle BBC obě strany dávají najevo podporu příměří na Vánoce a Nový rok, které prosazuje americký prezident Trump. Žádná dohoda ale zatím oznámena nebyla."
+    },
+    {
+     "title": "Ruské útoky na Oděsu a Dnipro, výbuch auta v Kyjevě",
+     "text": "Podle Euronews zabily ruské údery v Oděse a Dnipru dva lidi a deset zranily. Při výbuchu auta v centru Kyjeva podle téhož zdroje zahynuli čtyři lidé, mezi nimi ukrajinský generál."
+    },
+    {
+     "title": "Kypr otevře nové hraniční přechody",
+     "text": "Generální tajemník OSN António Guterres oznámil dohodu o otevření nových přechodů mezi oběma částmi rozděleného ostrova."
+    },
+    {
+     "title": "USA: útok na islámské centrum a hrozba shutdownu",
+     "text": "Při útoku na islámské centrum v Milwaukee, který byl podle zpráv cílený, zemřel jeden člověk a jeden byl zraněn. Senát má schválit zákon o financování, aby se zabránilo uzavření federální vlády."
+    },
+    {
+     "title": "Kolumbie a Thajsko",
+     "text": "Kolumbijský prezident Abelardo de la Espriella oznámil, že při leteckém úderu na tábor disidentů FARC zahynulo 20 lidí. Thajský premiér Anutin Charnvirakul ustál hlasování o nedůvěře."
+    },
+    {
+     "title": "Rekordní migrace na Kanárské ostrovy",
+     "text": "Počet migrantů, kteří se přeplavili na Kanárské ostrovy, dosáhl rekordu. Francouzské námořnictvo zároveň v Atlantiku zabavilo přes sedm tun kokainu."
+    }
+   ]
+  },
+  {
+   "key": "ekonomika",
+   "title": "📈 Ekonomika a trhy",
+   "items": [
+    {
+     "title": "Wall Street: v pátek technologie nahoru, týden ve ztrátě",
+     "text": "Dnes je sobota, takže se neobchoduje. V pátek posílil Nasdaq o 1,09 % na 23 587,96 bodu a S&P 500 o 0,28 % na 7 066,17 bodu. Dow Jones ztratil 0,31 % a skončil na 48 993,88 bodu. Za celý týden klesl Dow asi o 3,5 %, S&P 500 o 3,2 % a Nasdaq o 2,5 %."
+    },
+    {
+     "title": "Fed zvýšil sazby a čeká další zvyšování",
+     "text": "Americká centrální banka ve středu jednomyslně zvýšila sazby o 0,25 bodu na 4,00–4,25 %. Naznačila, že v roce 2027 budou sazby dál růst. Trhy kromě toho znepokojuje inflace nad cílem a financování infrastruktury pro umělou inteligenci."
+    },
+    {
+     "title": "Ropa prudce zlevnila",
+     "text": "Americká ropa WTI v pátek spadla téměř o 5 % pod 78 USD za barel a Brent ztratil přes 4 % na zhruba 86 USD. Ropa je nejlevnější od srpna."
+    },
+    {
+     "title": "Zlato se odrazilo, týden ale bude ztrátový",
+     "text": "Zlato v pátek díky levnější ropě a nižším výnosům dluhopisů posílilo asi o 1 % na přibližně 3 710–3 730 USD za unci. Za celý týden přesto ztrácí téměř 2 %."
+    },
+    {
+     "title": "Bitcoin kolem 47 500 USD",
+     "text": "Bitcoin se v sobotu drží zhruba na 47 500 USD, za 24 hodin přidal asi 1,5 % a za týden přibližně 6,6 %. Na trh dál tlačí zvýšení sazeb Fedem, odliv peněz z ETF a extrémní strach investorů."
+    },
+    {
+     "title": "Schodek českého rozpočtu se prohloubí",
+     "text": "Na rok 2027 vláda plánuje schodek 386 miliard Kč, letos je to 310 miliard. Analytici to označují za největší slabinu její hospodářské politiky."
+    }
+   ]
+  }
+ ]
+}
