@@ -1,38 +1,31 @@
-- 2026-12-12: DATA – páteční US zavírka ověřena: S&P 7 066 (+0,28 %, 1T −3,16 %), Nasdaq 23 588 (+1,09 %), Dow 48 994 (−0,31 %). Ranní 7 080 bylo intradenní. (vyšlo)
-- 2026-12-12: DATA – DAX 25 316, ES50 6 075, VWCE €165,00, IWDA €126,64 stejné jako v pátek ráno; ropa 1D −5,75 % ≈ čtvrteční −5,84 %. Možná zastaralé řádky, ověřit v pondělí. (běží)
-- 2026-12-12: Důvod páteční seance na webu NENALEZEN. Kontext (ne fakt): odraz techu, silný dolar, jestřábí Fed. (běží)
-- 2026-12-11: CPI listopad „nad očekáváním“ NEOVĚŘENO. Hlavní spouštěč Fed 2027 + AI. Nepsat neověřené jako fakt. (běží, klíčové)
-- 2026-12-11: AI FINANCOVÁNÍ – pauza Nscale DC $45 mld, NVIDIA 10-Q varuje před kapitálem partnerů. 12-12 nic nového. (běží, klíčové)
+- 2026-12-12: DATA – DAX 25 316, ES50 6 075, VWCE €165,00, IWDA €126,64 a ropa −5,75 % beze změny od pátečního rána (i v sobotu). Možná zastaralé, ověřit v pondělí 14. 12. (běží)
+- 2026-12-12: Důvod páteční seance NENALEZEN. La Nacion (1 zdroj): čtvrteční propad 10. 12. kvůli „přetrvávající inflaci“. Neověřeno, nepsat jako fakt. (běží)
+- 2026-12-11: CPI listopad „nad očekáváním“ NEOVĚŘENO. Hlavní spouštěč Fed 2027 + AI. (běží, klíčové)
+- 2026-12-11: AI FINANCOVÁNÍ – pauza Nscale DC $45 mld, NVIDIA 10-Q varuje před kapitálem partnerů. Do 12-12 nic nového. (běží, klíčové)
 - 2026-12-11: BROADCOM – AI tržby +245 %, výhled ~$38,7 mld. Protiváha strachu z financování. (sledovat)
 - 2026-12-10: Fed zvýšil o 25 bp, 2 hiky v plánu 2027 = jestřábí režim, silný dolar. (běží, klíčové)
-- 2026-12-12: AKCIE – S&P 1M −7,26 %, 1R +3,5 %. Nasdaq 3M −9,92 % (u hranice korekce). Korekce v rostoucím trendu, odraz ne obrat. (běží, klíčové)
+- 2026-12-12: AKCIE – S&P 7 066 (1T −3,16 %, 1M −7,26 %, 1R +3,5 %), Nasdaq 3M −9,92 % u hranice korekce. Korekce v rostoucím trendu, odraz ne obrat. (běží, klíčové)
 - 2026-12-12: VIX 23,25 (1M +24 %, YTD +55 %). Nad 30 = nucené prodeje, pod ~20–22 = uklidnění. (běží, klíčové)
-- 2026-12-12: TECH/QQQ $640,57 nekupovat, dokud VIX <20 a Nasdaq 2 týdny nad ~23 450. Den 1 potvrzen (23 588 k 11. 12.). (běží, klíčové)
-- 2026-12-12: JÁDRO = DCA VWCE €165,00 (1M −3,75 %, 1R +14,5 %, max €173,96, min €140,52), IWDA €126,64. Malé tranše v EUR. (běží, klíčové)
-- 2026-12-12: SUCHÝ PRACH CZK před PPI/ECB, US 3M 4,245 % jen pro srovnání. (běží, klíčové)
-- 2026-12-12: DOLAR USD/CZK 22,74 (52t max 22,76, 1R +9,8 %), EUR/USD 1,0762 pod dosavadním 52t min. Nepřevádět CZK→USD, změna pod ~21,5. (běží, klíčové)
-- 2026-12-12: 10Y 4,883 %, TLT $81,78 (YTD −6,2 %). Vstup do TLT až 10Y trvale <4,5 %. (běží)
-- 2026-12-12: EVROPA – DAX 25 316, ES50 6 075, v pátek pod tlakem dolaru. Doplněk, ne štít. (sledovat)
-- 2026-12-12: KRYPTO – BTC $47 748 (YTD −45,4 %, 1T +0,7 %), ETH $1 464 (YTD −50,7 %). Nekupovat, dokud BTC aspoň týden nevydrží nad $50k. (běží, klíčové)
-- 2026-12-12: ZLATO $3 744, 3M −14 %, 5. den v pásmu $3 730–3 750. Malá tranše až po 15. 12., pokud drží nad ~$3 700. Riziko: dolar, minimum $3 425. (běží)
-- 2026-12-12: STŘÍBRO $43,29, 3M −31,8 %, ~8 % nad 52t min $40,05. Nůž, obrat nad ~$50. (běží)
+- 2026-12-12: TECH/QQQ $640,57 nekupovat, dokud VIX <20 a Nasdaq 2 týdny nad ~23 450. Den 1 = 11. 12. (23 588), zbývá 9 obchodních dní. (běží, klíčové)
+- 2026-12-12: JÁDRO = DCA VWCE €165,00 (~5 % pod max €173,96, 1R +14,5 %), IWDA €126,64. Malé dávky v EUR. (běží, klíčové)
+- 2026-12-12: SUCHÝ PRACH v CZK před PPI/ECB/BoE. US 3M 4,245 % jen pro srovnání. (běží, klíčové)
+- 2026-12-12: DOLAR USD/CZK 22,74 (52t max 22,76, 3M +8,3 %), EUR/USD 1,0762 pod 52t min. Nepřevádět CZK→USD. Riziko prudkého obratu po ECB, změna názoru pod ~21,5. (běží, klíčové)
+- 2026-12-12: 10Y 4,883 %, TLT $81,78 (YTD −6,2 %). Vstup do TLT až při 10Y trvale <4,5 %. (běží)
+- 2026-12-12: EVROPA – DAX 25 316, ES50 6 075. Doplněk, ne štít. (sledovat)
+- 2026-12-12: KRYPTO – BTC $47 727 (3M −42 %), ETH $1 462. Nekupovat, dokud BTC aspoň týden nevydrží nad $50k. (běží, klíčové)
+- 2026-12-12: ZLATO $3 744, 3M −14 %, pásmo $3 730–3 750. Malá dávka až po 15. 12., pokud drží nad ~$3 700. Riziko: dolar, min $3 425. (běží)
+- 2026-12-12: STŘÍBRO $43,29, 3M −31,8 %, ~8 % nad 52t min $40,05. Padající nůž, obrat nad ~$50. (běží)
 - 2026-12-12: MĚĎ $5,389, 1M −14,1 %, ~3 % nad 52t min $5,21. Rotace do kovů vyhasla. (sledovat)
-- 2026-12-12: ZEMNÍ PLYN $3,971, 1M +23,5 %. Přehřáté, čekat ~$3,3–3,5. (běží)
-- 2026-12-12: ROPA WTI $77,20 (3M −23,9 %). Zdroje: přebytek nabídky, zásoby USA, silný dolar, Hormuz brzdí pokles. Tlak na výnosy dolů. (sledovat)
+- 2026-12-12: ZEMNÍ PLYN $3,971, 1M +23,5 %, 3M +37 %. Přehřáté, čekat ~$3,3–3,5. (běží)
+- 2026-12-12: ROPA WTI $77,20 (3M −23,9 %). Přebytek nabídky, silný dolar. Tlačí inflaci a výnosy dolů. (sledovat)
 - 2026-12-10: Bankovní stres (United Fidelity, CRE) + CLA – systémový watchlist. (běží)
-- 2026-12-12: KALENDÁŘ – PPI listopad 15. 12. (ověřit BLS), ECB 17. 12. (jeden zdroj). Výsledky nepředbíhat. (sledovat)
+- 2026-12-12: KALENDÁŘ (Finviz/Thrive, předběžné): PPI Út 15. 12., maloobchod + PMI St 16. 12., ECB + BoE Čt 17. 12., BoJ + triple witching Pá 18. 12. Výsledky nepředbíhat. (běží, klíčové)
 - PRAVIDLO 2026-12-10: odraz ≠ obrat, nechytat nůž, potvrdit přežitím přes makro. (běží, klíčové)
-- PRAVIDLO 2026-12-10: nepředbíhat forecast ani směr. Nezapisovat odhad ani neověřenou zprávu jako fakt. (běží, klíčové)
-- PRAVIDLO 2026-12-11: při smíšených datech v tabulce nedělat závěry z rozdílů mezi řádky; hlídat datum seance vs. datum přehledu. (běží)
-- PRAVIDLO 2026-12-12: intradenní/ranní čísla nebrat jako zavírku (7 080 ráno → 7 066 zavírka). (běží)
+- PRAVIDLO 2026-12-10: nepředbíhat forecast ani směr. Nezapisovat odhad ani neověřenou zprávu (vč. jednoho zdroje) jako fakt. (běží, klíčové)
+- PRAVIDLO 2026-12-11/12: u smíšených dat nedělat závěry z rozdílů mezi řádky. Hlídat datum seance. Intradenní/ranní čísla nebrat jako zavírku (7 080 → 7 066). (běží)
 ## Uzavřeno
-- 2026-12-11: „V pondělí ověřit páteční zavírku“ → VYŠLO dřív: ověřeno 12. 12., týden S&P −3,16 %.
-- 2026-12-11: „Páteční zavírka chybí“ (post 12-11) → NEVYŠLO: spletený den, poučení = hlídat datum seance.
-- 2026-12-10: „Costco = test spotřebitele“ → NEOVĚŘENO, zavřeno bez výsledku.
+- 2026-12-11/12: „Ověřit páteční zavírku“ → VYŠLO: S&P 7 066, týden −3,16 %. „Páteční zavírka chybí“ → NEVYŠLO: spletený den.
 - 2026-12-10: „Evropa relativně silná = ochrana“ → NEVYŠLO: v plošném výprodeji padla stejně.
-- 2026-12-10: „CPI nad očekáváním jako příčina výprodeje“ → NEOVĚŘENO: driver Fed 2027 + AI financování.
-- 2026-12-09: „CPI vyšlo neutrálně“ → NEVYŠLO: zapsán odhad jako fakt.
-- 2026-12-09: „Plochý den = oddech, ne obrat“ → VYŠLO: pak −3 % den.
-- 2026-12-03/08: „BTC obrat nad $65k / $50k“ → NEVYŠLO: nechytat nůž.
-- 2026-12-05: „NFP → výnosy výš“ → NEVYŠLO: nepředbíhat směr.
-- 2026-11-25: „PCE přežito klidně“ → NEVYŠLO: jádro 3,3 %, výprodej.
+- 2026-12-09/10: „CPI neutrální“ / „CPI jako příčina výprodeje“ → NEVYŠLO/NEOVĚŘENO: zapsán odhad jako fakt. Costco test neověřen.
+- 2026-12-09: „Plochý den = oddech, ne obrat“ → VYŠLO: pak −3% den.
+- 2026-11-25 až 12-08: „PCE přežito klidně“, „NFP → výnosy výš“, „BTC obrat nad $65k/$50k“ → NEVYŠLO: nepředbíhat směr, nechytat nůž.
