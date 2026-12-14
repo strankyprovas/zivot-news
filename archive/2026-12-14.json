@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-14",
+ "date_cz": "14.12.2026",
+ "updated_at": "2026-12-14T07:56+01:00",
+ "sections": [
+  {
+   "key": "cr",
+   "title": "🇨🇿 Česká republika",
+   "items": [
+    {
+     "title": "Vláda řeší kyberútok na vnitro a zákaz kratomu",
+     "text": "Vláda má v pondělí projednat kybernetický útok na ministerstvo vnitra a návrh, aby se kratom od července příštího roku přestal prodávat. Na programu je také legislativní plán na příští rok a změna složení Bezpečnostní rady státu, do které má nově patřit ministr zemědělství."
+    },
+    {
+     "title": "Ministerstvo vnitra obnovuje systémy po útoku",
+     "text": "Útok ministerstvo zjistilo ve čtvrtek 10. prosince a preventivně odpojilo své systémy. Podle ministra Metnara už znovu funguje evidence obyvatel a vydávání občanských průkazů, pasů a řidičských průkazů. Data podle něj pravděpodobně neunikla a kdo za útokem stojí, zatím není známo."
+    },
+    {
+     "title": "Kantar: ANO oslabuje, STAN se přibližuje",
+     "text": "V novém průzkumu agentury Kantar má hnutí ANO 29 % a STAN 24,5 %. Rozdíl mezi nimi se tím zmenšil."
+    },
+    {
+     "title": "Spor o promlčenou dotaci pro Penam",
+     "text": "Podle iROZHLAS měl úřad u stomilionové dotace pro pekárnu Penam podle vlastní metodiky jednat do půl roku od zjištění problému. Agrofert navíc část soudních sporů o dotace vyhrál, takže fond musí o některých žádostech rozhodnout znovu."
+    },
+    {
+     "title": "Čeští florbalisté poprvé mistry světa",
+     "text": "Florbalová reprezentace získala na mistrovství světa historicky první zlato. Ve finále porazila Švédsko."
+    },
+    {
+     "title": "Sníh komplikuje dopravu na horách",
+     "text": "Silnice I/10 z Tanvaldu do Harrachova je zavřená pro nákladní dopravu. Meteorologové dál varují před sněžením."
+    }
+   ]
+  },
+  {
+   "key": "svet",
+   "title": "🌍 Svět",
+   "items": [
+    {
+     "title": "V Miami začíná summit G20",
+     "text": "Summit G20 se koná 14. a 15. prosince v Miami. Trump se v pondělí sejde s tureckým prezidentem Erdoganem a v úterý povečeří s čínským prezidentem Si Ťin-pchingem, se kterým má mluvit hlavně o obchodu. Zelenskyj kritizuje, že Trump na summit pozval Putina."
+    },
+    {
+     "title": "Ukrajina: útoky na energetiku, slib vánočního příměří",
+     "text": "Rusko dál útočí na ukrajinskou energetickou síť a v zemi jsou rozsáhlé výpadky proudu. Od soboty večer Ukrajina sestřelila 80 dronů. Trump tvrdí, že Putin souhlasil se svátečním příměřím, které má doprovodit výměna zajatců."
+    },
+    {
+     "title": "Zemětřesení v Číně si vyžádalo desítky mrtvých",
+     "text": "Severozápadní Čínu zasáhlo zemětřesení o síle 5,8. Zprávy uvádějí 39 až 61 mrtvých, přes 100 zraněných a tisíce poškozených domů."
+    },
+    {
+     "title": "Výbuchy zničily továrnu na výbušniny u Bělehradu",
+     "text": "Při výbuších zahynulo až 14 lidí a podle zpráv bylo přes 1 700 zraněných. Srbsko vyhlásilo státní smutek a zpřísnilo ostrahu vojenských a zbrojních podniků. Zvažuje se i možnost sabotáže."
+    },
+    {
+     "title": "Napětí na Blízkém východě",
+     "text": "Izrael v Gaze dál útočí. Kuvajt hlásí sestřelené drony a podezírá Írán z dalších útoků. Obavy z nových útoků jemenských Húsíů na Saúdskou Arábii zvedají cenu ropy."
+    }
+   ]
+  },
+  {
+   "key": "ekonomika",
+   "title": "📈 Ekonomika a trhy",
+   "items": [
+    {
+     "title": "Wall Street: pondělní uzávěrka zatím není k dispozici",
+     "text": "V pátek uzavřel S&P 500 na 7 066,17 bodu (+0,28 %), Nasdaq na 23 587,96 (+1,09 %) a Dow Jones na 48 993,88 (−0,31 %). Za celý týden ale S&P 500 ztratil přes 3 % a Dow asi 3,5 %. V pondělí ráno futures na S&P 500 rostly asi o 0,5 % a Nasdaq asi o 0,3 %."
+    },
+    {
+     "title": "Fed zvýšil sazby, čekají se ECB, BoE a BoJ",
+     "text": "Americký Fed minulou středu zvýšil sazby na 4,00–4,25 %. Výnos desetiletých dluhopisů USA je kolem 4,90 %. Tento týden rozhodnou o sazbách ECB, Bank of England a Bank of Japan."
+    },
+    {
+     "title": "Evropa po ztrátovém týdnu",
+     "text": "V pátek klesl STOXX 600 o 0,74 % na 643,01 bodu, za týden ztratil 2,07 %. Německý DAX v pátek odepsal 1,31 % na 25 268,49 bodu. Pražský index PX od začátku prosince klesá."
+    },
+    {
+     "title": "Bitcoin pod 48 tisíci dolarů",
+     "text": "Bitcoin se drží kolem 47 900 USD (−0,2 %), poté co minulý týden nevydržel u hranice 50 tisíc."
+    },
+    {
+     "title": "Ropa zdražuje, zlato zlevňuje",
+     "text": "Brent roste o 1,1 % na 85,72 USD za barel kvůli obavám z útoků Húsíů. Minulý týden přitom ropa zlevnila asi o 7 %. Zlato ztrácí 0,67 % na 3 705 USD za unci."
+    },
+    {
+     "title": "Výsledky Oracle a quadruple witching",
+     "text": "Oracle zveřejní výsledky po pondělním zavření trhu. Investoři sledují i výsledky Micronu a americká data o cenách výrobců a maloobchodních tržbách. Na pátek připadá poslední quadruple witching letošního roku, kdy najednou vyprší termínové kontrakty a opce."
+    }
+   ]
+  }
+ ]
+}
