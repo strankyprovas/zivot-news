@@ -1,35 +1,35 @@
 {
- "date": "2026-12-16",
- "date_cz": "16.12.2026",
- "updated_at": "2026-12-16T08:52+01:00",
+ "date": "2026-12-17",
+ "date_cz": "17.12.2026",
+ "updated_at": "2026-12-17T00:20+01:00",
  "sections": [
   {
    "key": "cr",
    "title": "🇨🇿 Česká republika",
    "items": [
     {
-     "title": "Kyberútok na ministerstvo vnitra stále dozvukuje",
-     "text": "Premiér Andrej Babiš označil útok na systémy ministerstva vnitra za zásadní ohrožení státu. Ministr vnitra Lubomír Metnar uvedl, že stát byl krok od paralýzy. Útočníci se podle dostupných informací dostali dovnitř přes aplikaci odborů a starý uživatelský účet. Oprava a stavba nové vnitřní sítě může trvat týdny. Případem se zabývala Bezpečnostní rada státu, její závěry zatím nebyly zveřejněny."
+     "title": "Vláda představila výsledky projektu Kobra 26 proti nelegální práci",
+     "text": "Premiér Andrej Babiš a ministři financí, práce a vnitra dnes od 13:00 představili výsledky společných kroků proti nelegální práci. Projekt má státnímu rozpočtu přinést desítky miliard korun ročně, hlavně na sociálním pojistném, a omezit zneužívání sociálních dávek."
     },
     {
-     "title": "Vláda zakáže prodej kratomu",
-     "text": "Vláda rozhodla, že prodej kratomu bude od července příštího roku zakázán. Podle průzkumu ministerstva zdravotnictví má s kratomem zkušenost 19 % šestnáctiletých."
+     "title": "ČNB dnes rozhoduje o sazbách, analytici změnu nečekají",
+     "text": "Bankovní rada ČNB dnes jedná o úrokových sazbách a analytici očekávají, že sazby zůstanou beze změny. Podle dostupných zdrojů je repo sazba od listopadového zvýšení o 0,25 bodu na 4,00 %. Výsledek jednání se ve výsledcích hledání zatím neobjevil."
     },
     {
-     "title": "Poslanci řeší drink spiking a tresty za týrání",
-     "text": "Sněmovna má schvalovat trestnost tajného přidání omamné látky do nápoje nebo jídla, tzv. drink spiking. Na programu jsou také přísnější tresty za týrání lidí i zvířat, nově by hrozil nejméně rok vězení."
+     "title": "Nejvyšší soud kritizuje plán na změnu odpovědnosti soudců",
+     "text": "Podle Nejvyššího soudu by navrhované změny v kárné odpovědnosti soudců ohrozily nezávislost justice i vyšetřování kauz. Sněmovna mezitím dostala možnost jednat i pozdě večer a v noci."
     },
     {
-     "title": "Otevírá se další úsek dálnice D35",
-     "text": "Silničáři mají 16. prosince otevřít více než šest kilometrů dálnice D35 mezi Sadovou a Plotišti u Hradce Králové."
+     "title": "Senát schvaloval změny v penzích a vyšší poplatek za podzemní vodu",
+     "text": "Senát měl na programu změny v důchodovém systému a zvýšení poplatku za odběr podzemní vody. Ministerstvo zemědělství zároveň odmítá doporučení úřadu OLAF, aby ČR vrátila zhruba 17 milionů eur."
     },
     {
-     "title": "Hyundai má investovat 20 miliard do Nošovic",
-     "text": "Ministerstvo průmyslu oznámilo investici automobilky Hyundai ve výši 820 milionů eur (asi 20 miliard Kč). Závod v Nošovicích je opatrnější a konkrétní modely ani termíny zatím nezveřejnil."
+     "title": "Rok Babišovy vlády: reformy prošly, řada zákonů ale vázne",
+     "text": "Koalice ANO, SPD a Motoristů má ve Sněmovně 108 ze 200 křesel a už ustála dva pokusy o vyslovení nedůvěry. Ministr spravedlnosti Tejc poslal do parlamentu 19 zákonů, většina z nich ale zatím neprošla. Babiš trvá na zrušení poplatků pro ČT a ČRo."
     },
     {
-     "title": "Policisté a další sbory dostanou přidáno",
-     "text": "Vláda schválila zvýšení platů policistům a příslušníkům dalších bezpečnostních sborů."
+     "title": "Mrznoucí mlhy, námraza a silné mrazy",
+     "text": "ČHMÚ varuje před mrznoucími mlhami a námrazou na silnicích, na severovýchodě hrozí místy ledovka. Noční teploty mají místy klesnout až k −16 °C. Prezident Petr Pavel se dnes po videohovoru spojil s vojáky v zahraničních misích."
     }
    ]
   },
@@ -38,28 +38,24 @@
    "title": "🌍 Svět",
    "items": [
     {
-     "title": "Rusko a Ukrajina si vyměnily zajatce",
-     "text": "Obě strany si vyměnily po 500 válečných zajatcích. Jde o první fázi výměny, která má být největší za téměř pět let války. Podle Trumpa Rusko souhlasí se dvěma svátečními příměřími, o Vánocích a na Nový rok, a Ukrajina je podpořila."
+     "title": "Válka s Íránem: Teherán chce prolomit americkou námořní blokádu",
+     "text": "Írán tvrdí, že začal prolamovat blokádu svých jižních přístavů, a vyhrožuje útoky na americké válečné lodě. Válka USA a Izraele s Íránem trvá desátý měsíc. Podle živého zpravodajství Al-Džazíry byl zasažen tanker u přístavu Basra a Húsíové zasáhli elektrárnu v saúdském Džázánu."
     },
     {
-     "title": "Trump po G20: Zelenskyj by měl odstoupit",
-     "text": "Po skončení summitu G20 na Floridě Donald Trump prohlásil, že Putin chce mír, zatímco Zelenskyj ne, a že by měl vypsat volby a odstoupit. Zelenskyj odpověděl, že Rusko dělá vše pro to, aby se mír nepřiblížil."
+     "title": "Summit G20 v Miami skončil Doralskou deklarací bez Brazílie",
+     "text": "Trump na summitu v Miami ohlásil investice a nákupy za 625 miliard dolarů, včetně obchodní dohody s Indií za více než 500 miliard. S Si Ťin-pchingem se sešel už počtvrté letos a podle zpráv mu řekl, že USA jsou ochotné vyvážet do Číny víc čipů. Putin se připojil přes video, Zelenskyj pozvaný nebyl."
     },
     {
-     "title": "G20 přijala deklaraci bez Brazílie",
-     "text": "Summit G20 v Miami schválil závěrečnou deklaraci bez podpisu Brazílie, a porušil tak zvyk rozhodovat konsenzem. Jihoafrická republika, zakládající člen skupiny, byla ze summitu vyloučena."
+     "title": "Ukrajina: rozhovory na běloruské hranici, Merz hlásí připravenost k jednání",
+     "text": "Zástupci Ukrajiny, Ruska a USA jednali na ukrajinsko-běloruské hranici v souvislosti s výměnou zajatců. Kancléř Merz uvedl, že Evropa, USA a Ukrajina jsou připravené na strukturovaná jednání v SAE nebo Švýcarsku. Trump viní Zelenského, že dohodu brzdí, a Moskva příměří dál odmítá."
     },
     {
-     "title": "Soud zastavil trestní stíhání Jamese Comeyho",
-     "text": "Federální soudce v USA zamítl obžalobu bývalého ředitele FBI Jamese Comeyho, že dovolil únik tajných informací novináři. Nová obžaloba je možná, pokud vyjde najevo nové jednání."
+     "title": "EU dokončuje 22. balík sankcí proti Rusku",
+     "text": "Ministři zahraničí EU 14. prosince politicky schválili 22. sankční balík, formální přijetí se podle zpráv čeká v těchto dnech. Balík zahrnuje vízové zákazy pro ruské bojovníky, 71 lodí stínové flotily a dva ruské přístavy. Sankce se nově mají prodlužovat jednou za tři roky místo každého půl roku."
     },
     {
-     "title": "Kolumbie přerušila vztahy s Kubou",
-     "text": "Kuba odsoudila rozhodnutí Kolumbie přerušit diplomatické vztahy jako podřízení se USA. Zároveň oznámila milost pro více než 700 lidí. Zatím není jasné, zda se týká i politických vězňů."
-    },
-    {
-     "title": "Trump slíbil Turecku stíhačky F-35 a F-16",
-     "text": "Prezident Trump řekl tureckému prezidentovi Erdoganovi, že dodávka letounů F-35 a F-16 pro Turecko je připravená. Předtím to konzultoval s ministrem zahraničí Marcem Rubiem."
+     "title": "Jižní Korea: ústavní soud v plném složení k žalobě na předsedu Nejvyššího soudu",
+     "text": "Ústavní soud Jižní Koreje dnes poprvé zasedá v plném devítičlenném složení k ústavní žalobě na předsedu Nejvyššího soudu."
     }
    ]
   },
@@ -68,28 +64,24 @@
    "title": "📈 Ekonomika a trhy",
    "items": [
     {
-     "title": "Wall Street ve ztrátě, Dow a Nasdaq jsou za rok 2026 v minusu",
-     "text": "Středeční závěr nebyl při vyhledávání k dispozici, čísla jsou z úterní seance. Dow Jones klesl o 1,62 % (−786 bodů) na 47 713,51 bodu, pátý pokles v řadě. S&P 500 ztratil 1,30 % na 6 893,46 bodu a Nasdaq 0,87 % na 23 106,43 bodu. Dow (−0,7 %) a Nasdaq (−0,6 %) jsou od začátku roku ve ztrátě, S&P 500 je zatím 0,7 % v plusu."
+     "title": "Wall Street: dnešní závěr zatím není k dispozici, předtím odraz po výprodeji",
+     "text": "Čísla z dnešního obchodování jsem ve výsledcích hledání nenašel. V posledním dostupném obchodním dni Dow Jones přidal 0,43 % na 47 916 bodů, S&P 500 vzrostl o 1,17 % na 6 974 bodů a Nasdaq o 1,48 % na 23 448 bodů. Den předtím Dow ztratil 1,6 % a spolu s Nasdaqem smazal všechny letošní zisky."
     },
     {
-     "title": "Trh sází na zvýšení sazeb Fedem v lednu",
-     "text": "Výrobní ceny bez energií a potravin (jádrový PPI) rostly víc, než se čekalo. Podle jednoho zdroje vzrostla pravděpodobnost, že Fed v lednu zvýší sazby, na 82,7 %. Představitel newyorského Fedu označil inflaci za „příliš vysokou“. Ve středu trh čeká na listopadové maloobchodní tržby v USA, odhad je 0,0 % po předchozích 0,2 %."
+     "title": "ECB a Bank of England dnes rozhodují o sazbách",
+     "text": "Všech 73 ekonomů v anketě agentury Reuters čeká, že ECB zvýší depozitní sazbu o 0,25 bodu na 2,75 %. U Bank of England je rozhodnutí nejisté: 30 z 56 ekonomů čeká, že sazbu ponechá na 4 %, trhy ale spíš sázejí na zvýšení na 4,25 %. Výsledky obou rozhodnutí se ve výsledcích hledání zatím neobjevily."
     },
     {
-     "title": "Pražská burza oslabila, koruna posílila",
-     "text": "Index PX v poslední zjištěné seanci klesl o 0,61 % na 2 538,15 bodu, hlavně kvůli poklesu akcií ČEZ a Erste. Datum seance se nepodařilo jednoznačně ověřit. Koruna posílila na 24,50 Kč/EUR a 22,80 Kč/USD."
+     "title": "Evropské akcie dál padají",
+     "text": "Ve středu nezavřel v plusu žádný z hlavních evropských indexů. DAX ztratil 1,27 % na 24 823 bodů, CAC 40 1,37 %, FTSE 100 1,02 % a STOXX 600 0,89 %. Nejvíc ztrácely automobilky (−2,21 %), jen technologický sektor rostl."
     },
     {
-     "title": "Komodity: zlato kolem 3 700 USD, ropa pod tlakem",
-     "text": "Zlato se ve středu ráno vrátilo k hranici 3 700 USD za unci (zhruba 3 698 USD). Brent stál v úterý ráno 85,07 USD za barel. Podle zpráv ze středy ropa WTI klesla o více než 3 % na čtyřměsíční minimum, čísla se ale mezi zdroji liší."
+     "title": "Nvidia a Fed táhnou trhy dolů",
+     "text": "Fed minulý týden zvýšil sazby o 0,25 bodu a šéf Fedu Kevin Warsh naznačil další zvyšování v příštím roce. Nvidia je letos v minusu zhruba o 34 % kvůli varování v čtvrtletní zprávě: vyšetřování úřadů, žaloby a potíže partnerů s financováním datových center. Dnes zveřejní výsledky Micron a Nike."
     },
     {
-     "title": "Bitcoin dál oslabuje",
-     "text": "Bitcoin je pod tlakem kvůli očekávanému zvýšení sazeb a odlivu peněz z ETF. Zdroje uvádějí cenu zhruba mezi 44 000 a 46 850 USD, aktuální kurz se nepodařilo přesně ověřit."
-    },
-    {
-     "title": "Tesla má podporu EU pro asistované řízení, britský FCA ruší kompenzace",
-     "text": "Státy EU podpořily schválení systému asistovaného řízení Tesly. Francie nakonec souhlasila po testování na svých silnicích. Britský regulátor FCA kvůli chybám v datech zrušil program kompenzací za financování aut ve výši 9,1 miliardy liber."
+     "title": "Bitcoin pod 47 000 USD, zlato pod 3 700 USD, ropa Brent kolem 85 USD",
+     "text": "Bitcoin se kolem 14. prosince obchodoval pod 47 000 dolary a zlato kleslo pod 3 700 dolarů za unci. Brent stál 15. prosince zhruba 85 dolarů za barel, podporuje ho válka s Íránem a blokáda Hormuzského průlivu. Dnešní ceny jsem nenašel."
     }
    ]
   }
