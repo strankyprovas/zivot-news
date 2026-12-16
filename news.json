@@ -1,31 +1,35 @@
 {
- "date": "2026-12-15",
- "date_cz": "15.12.2026",
- "updated_at": "2026-12-15T14:10+01:00",
+ "date": "2026-12-16",
+ "date_cz": "16.12.2026",
+ "updated_at": "2026-12-16T08:52+01:00",
  "sections": [
   {
    "key": "cr",
    "title": "🇨🇿 Česká republika",
    "items": [
     {
-     "title": "Bezpečnostní rada státu jednala o kyberútoku na ministerstvo vnitra",
-     "text": "Rada se sešla za účasti prezidenta Pavla. Premiér Babiš uvedl, že útok byl zásadní hrozbou a že včasné odpojení systémů zabránilo ochromení státu i bankovního sektoru. Ministr Metnar řekl, že původ útoku zatím není jasný a že nelze vyloučit ani Čínu, ani Rusko. Útočník se podle vedení resortu dostal do systémů přes aplikaci policejních odborů."
+     "title": "Kyberútok na ministerstvo vnitra stále dozvukuje",
+     "text": "Premiér Andrej Babiš označil útok na systémy ministerstva vnitra za zásadní ohrožení státu. Ministr vnitra Lubomír Metnar uvedl, že stát byl krok od paralýzy. Útočníci se podle dostupných informací dostali dovnitř přes aplikaci odborů a starý uživatelský účet. Oprava a stavba nové vnitřní sítě může trvat týdny. Případem se zabývala Bezpečnostní rada státu, její závěry zatím nebyly zveřejněny."
     },
     {
-     "title": "Spor o kyberútok mezi vládou a opozicí",
-     "text": "Bývalý ministr vnitra Vít Rakušan (STAN) odmítá, jak vláda útok popisuje. Podle něj o incidentu z loňského července ministerstvo veřejnost informovalo. Ministr Metnar jeho tvrzení označil za zavádějící. Ředitel NÚKIB uvedl, že úřad informační systémy ministerstev neprovozuje."
+     "title": "Vláda zakáže prodej kratomu",
+     "text": "Vláda rozhodla, že prodej kratomu bude od července příštího roku zakázán. Podle průzkumu ministerstva zdravotnictví má s kratomem zkušenost 19 % šestnáctiletých."
     },
     {
-     "title": "Babišova vláda je ve funkci rok",
-     "text": "Kabinet ANO, SPD a Motoristů má za sebou první rok vládnutí. Několik velkých reforem už prosadil, řada zákonů ale ve Sněmovně stále čeká na schválení. Premiér krátce předtím ocenil cestu do Vietnamu, kde byla podepsána memoranda o spolupráci."
+     "title": "Poslanci řeší drink spiking a tresty za týrání",
+     "text": "Sněmovna má schvalovat trestnost tajného přidání omamné látky do nápoje nebo jídla, tzv. drink spiking. Na programu jsou také přísnější tresty za týrání lidí i zvířat, nově by hrozil nejméně rok vězení."
     },
     {
-     "title": "Počet obyvatel Česka klesá",
-     "text": "Za první tři čtvrtletí roku ubylo v Česku 14 100 obyvatel. Země má nyní zhruba 10,9 milionu obyvatel."
+     "title": "Otevírá se další úsek dálnice D35",
+     "text": "Silničáři mají 16. prosince otevřít více než šest kilometrů dálnice D35 mezi Sadovou a Plotišti u Hradce Králové."
     },
     {
-     "title": "Část jižní Prahy bez tepla, v Česku hrozí ledovka",
-     "text": "Kvůli opravě potrubí zůstalo bez dodávek tepla asi 26 500 domácností na jihu Prahy. Meteorologové hlásí až 15 cm nového sněhu a místy ledovku."
+     "title": "Hyundai má investovat 20 miliard do Nošovic",
+     "text": "Ministerstvo průmyslu oznámilo investici automobilky Hyundai ve výši 820 milionů eur (asi 20 miliard Kč). Závod v Nošovicích je opatrnější a konkrétní modely ani termíny zatím nezveřejnil."
+    },
+    {
+     "title": "Policisté a další sbory dostanou přidáno",
+     "text": "Vláda schválila zvýšení platů policistům a příslušníkům dalších bezpečnostních sborů."
     }
    ]
   },
@@ -34,24 +38,28 @@
    "title": "🌍 Svět",
    "items": [
     {
-     "title": "Summit G20 v Doralu končí",
-     "text": "Druhý den summitu na Trumpově resortu u Miami patří dvoustranným jednáním a dokončování obchodních dohod. Trump už dříve podepsal předběžnou obchodní dohodu s Vietnamem. Kvůli nízké shodě se místo společného komuniké čeká spíš jen prohlášení předsednictví. Předsednictví G20 po summitu převezme Velká Británie."
+     "title": "Rusko a Ukrajina si vyměnily zajatce",
+     "text": "Obě strany si vyměnily po 500 válečných zajatcích. Jde o první fázi výměny, která má být největší za téměř pět let války. Podle Trumpa Rusko souhlasí se dvěma svátečními příměřími, o Vánocích a na Nový rok, a Ukrajina je podpořila."
     },
     {
-     "title": "Putin na G20 hájil válku, Rusko vyhlásilo sváteční příměří",
-     "text": "Putin vystoupil na summitu online a tvrdil, že válka proti Ukrajině není invaze. Odsoudili ho za to mimo jiné kanadský premiér Carney. Rusko oznámilo tři 48hodinová příměří na Vánoce a Nový rok a pohrozilo odvetou, pokud Kyjev bude dál bojovat. Trump vánoční příměří podporuje."
+     "title": "Trump po G20: Zelenskyj by měl odstoupit",
+     "text": "Po skončení summitu G20 na Floridě Donald Trump prohlásil, že Putin chce mír, zatímco Zelenskyj ne, a že by měl vypsat volby a odstoupit. Zelenskyj odpověděl, že Rusko dělá vše pro to, aby se mír nepřiblížil."
     },
     {
-     "title": "Boje na Ukrajině pokračují",
-     "text": "I přes řeči o příměří boje neustávají. Při ruském útoku na autobusové nádraží v Charkově zahynulo podle zpráv šest lidí."
+     "title": "G20 přijala deklaraci bez Brazílie",
+     "text": "Summit G20 v Miami schválil závěrečnou deklaraci bez podpisu Brazílie, a porušil tak zvyk rozhodovat konsenzem. Jihoafrická republika, zakládající člen skupiny, byla ze summitu vyloučena."
     },
     {
-     "title": "Válka s Íránem: miny a útoky v Hormuzském průlivu",
-     "text": "Íránská armáda tvrdí, že za jediný den narazilo v průlivu na miny osm tankerů. Velitelství CENTCOM už dřívější íránské údaje zpochybnilo. Teherán nařídil útočit na americké lodě, které se příliš přiblíží, a hlásí útok dronem na leteckou základnu v Kuvajtu. Trump naznačil, že USA mohou přejít do ofenzivy."
+     "title": "Soud zastavil trestní stíhání Jamese Comeyho",
+     "text": "Federální soudce v USA zamítl obžalobu bývalého ředitele FBI Jamese Comeyho, že dovolil únik tajných informací novináři. Nová obžaloba je možná, pokud vyjde najevo nové jednání."
     },
     {
-     "title": "Libanon: protesty Hizballáhu se šíří",
-     "text": "Příznivci Hizballáhu zablokovali přístup k libanonské centrální bance. Protivládní protesty se tak rozšiřují na další státní instituce."
+     "title": "Kolumbie přerušila vztahy s Kubou",
+     "text": "Kuba odsoudila rozhodnutí Kolumbie přerušit diplomatické vztahy jako podřízení se USA. Zároveň oznámila milost pro více než 700 lidí. Zatím není jasné, zda se týká i politických vězňů."
+    },
+    {
+     "title": "Trump slíbil Turecku stíhačky F-35 a F-16",
+     "text": "Prezident Trump řekl tureckému prezidentovi Erdoganovi, že dodávka letounů F-35 a F-16 pro Turecko je připravená. Předtím to konzultoval s ministrem zahraničí Marcem Rubiem."
     }
    ]
   },
@@ -60,28 +68,28 @@
    "title": "📈 Ekonomika a trhy",
    "items": [
     {
-     "title": "Wall Street: pondělní propad, dnes futures v plusu",
-     "text": "V pondělí S&P 500 ztratil 1,15 % na 6 984,58 bodu, Dow Jones 1 % na 48 499,55 bodu a Nasdaq 1,2 % na 23 308,75 bodu. Trh táhly dolů hlavně banky. Před dnešním otevřením rostly futures na S&P 500 asi o 0,7 % a na Dow o 0,6 %. Dnešní závěrečné hodnoty zatím nejsou k dispozici."
+     "title": "Wall Street ve ztrátě, Dow a Nasdaq jsou za rok 2026 v minusu",
+     "text": "Středeční závěr nebyl při vyhledávání k dispozici, čísla jsou z úterní seance. Dow Jones klesl o 1,62 % (−786 bodů) na 47 713,51 bodu, pátý pokles v řadě. S&P 500 ztratil 1,30 % na 6 893,46 bodu a Nasdaq 0,87 % na 23 106,43 bodu. Dow (−0,7 %) a Nasdaq (−0,6 %) jsou od začátku roku ve ztrátě, S&P 500 je zatím 0,7 % v plusu."
     },
     {
-     "title": "Oracle překonal odhady",
-     "text": "Tržby za fiskální 2. čtvrtletí vzrostly o 38 % na 22,09 mld. USD při očekávání 21,32 mld. Upravený zisk na akcii byl 2,04 USD proti odhadu 1,89 USD. Výhled na další čtvrtletí je také nad konsenzem. Akcie před dnešním otevřením rostly asi o 2,9 %, obavy z vysokých investic do AI ale přetrvávají."
+     "title": "Trh sází na zvýšení sazeb Fedem v lednu",
+     "text": "Výrobní ceny bez energií a potravin (jádrový PPI) rostly víc, než se čekalo. Podle jednoho zdroje vzrostla pravděpodobnost, že Fed v lednu zvýší sazby, na 82,7 %. Představitel newyorského Fedu označil inflaci za „příliš vysokou“. Ve středu trh čeká na listopadové maloobchodní tržby v USA, odhad je 0,0 % po předchozích 0,2 %."
     },
     {
-     "title": "Evropské akcie oslabují",
-     "text": "Po otevření byly všechny hlavní evropské indexy v minusu. DAX ztrácel 0,28 % na 25 287 bodů a STOXX 600 0,29 % na 640,3 bodu. Na náladu doléhají obavy z výdajů na AI a čekání na rozhodnutí ECB a Bank of England."
+     "title": "Pražská burza oslabila, koruna posílila",
+     "text": "Index PX v poslední zjištěné seanci klesl o 0,61 % na 2 538,15 bodu, hlavně kvůli poklesu akcií ČEZ a Erste. Datum seance se nepodařilo jednoznačně ověřit. Koruna posílila na 24,50 Kč/EUR a 22,80 Kč/USD."
     },
     {
-     "title": "Bitcoin padá pod 45 000 USD",
-     "text": "Bitcoin klesl asi o 5 % na zhruba 45 000 USD a během dne sáhl až na 43 656 USD. Za 24 hodin bylo likvidováno přes 320 mil. USD v pákových pozicích."
+     "title": "Komodity: zlato kolem 3 700 USD, ropa pod tlakem",
+     "text": "Zlato se ve středu ráno vrátilo k hranici 3 700 USD za unci (zhruba 3 698 USD). Brent stál v úterý ráno 85,07 USD za barel. Podle zpráv ze středy ropa WTI klesla o více než 3 % na čtyřměsíční minimum, čísla se ale mezi zdroji liší."
     },
     {
-     "title": "Zlato stabilní, ropa pod tlakem",
-     "text": "Zlato se drží kolem 3 700 USD za unci, v americkém obchodování ztrácelo asi 0,7 %. Brent se pohybuje kolem 84 USD a WTI kolem 77 USD za barel. Válka s Íránem a útoky na lodě v Hormuzu přitom ceny ropy podpírají."
+     "title": "Bitcoin dál oslabuje",
+     "text": "Bitcoin je pod tlakem kvůli očekávanému zvýšení sazeb a odlivu peněz z ETF. Zdroje uvádějí cenu zhruba mezi 44 000 a 46 850 USD, aktuální kurz se nepodařilo přesně ověřit."
     },
     {
-     "title": "Týden centrálních bank",
-     "text": "Investoři tento týden čekají na rozhodnutí několika centrálních bank, včetně ECB a Bank of England, a na americká data o cenách výrobců (PPI)."
+     "title": "Tesla má podporu EU pro asistované řízení, britský FCA ruší kompenzace",
+     "text": "Státy EU podpořily schválení systému asistovaného řízení Tesly. Francie nakonec souhlasila po testování na svých silnicích. Britský regulátor FCA kvůli chybám v datech zrušil program kompenzací za financování aut ve výši 9,1 miliardy liber."
     }
    ]
   }

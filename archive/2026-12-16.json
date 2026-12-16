@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-16",
+ "date_cz": "16.12.2026",
+ "updated_at": "2026-12-16T08:52+01:00",
+ "sections": [
+  {
+   "key": "cr",
+   "title": "🇨🇿 Česká republika",
+   "items": [
+    {
+     "title": "Kyberútok na ministerstvo vnitra stále dozvukuje",
+     "text": "Premiér Andrej Babiš označil útok na systémy ministerstva vnitra za zásadní ohrožení státu. Ministr vnitra Lubomír Metnar uvedl, že stát byl krok od paralýzy. Útočníci se podle dostupných informací dostali dovnitř přes aplikaci odborů a starý uživatelský účet. Oprava a stavba nové vnitřní sítě může trvat týdny. Případem se zabývala Bezpečnostní rada státu, její závěry zatím nebyly zveřejněny."
+    },
+    {
+     "title": "Vláda zakáže prodej kratomu",
+     "text": "Vláda rozhodla, že prodej kratomu bude od července příštího roku zakázán. Podle průzkumu ministerstva zdravotnictví má s kratomem zkušenost 19 % šestnáctiletých."
+    },
+    {
+     "title": "Poslanci řeší drink spiking a tresty za týrání",
+     "text": "Sněmovna má schvalovat trestnost tajného přidání omamné látky do nápoje nebo jídla, tzv. drink spiking. Na programu jsou také přísnější tresty za týrání lidí i zvířat, nově by hrozil nejméně rok vězení."
+    },
+    {
+     "title": "Otevírá se další úsek dálnice D35",
+     "text": "Silničáři mají 16. prosince otevřít více než šest kilometrů dálnice D35 mezi Sadovou a Plotišti u Hradce Králové."
+    },
+    {
+     "title": "Hyundai má investovat 20 miliard do Nošovic",
+     "text": "Ministerstvo průmyslu oznámilo investici automobilky Hyundai ve výši 820 milionů eur (asi 20 miliard Kč). Závod v Nošovicích je opatrnější a konkrétní modely ani termíny zatím nezveřejnil."
+    },
+    {
+     "title": "Policisté a další sbory dostanou přidáno",
+     "text": "Vláda schválila zvýšení platů policistům a příslušníkům dalších bezpečnostních sborů."
+    }
+   ]
+  },
+  {
+   "key": "svet",
+   "title": "🌍 Svět",
+   "items": [
+    {
+     "title": "Rusko a Ukrajina si vyměnily zajatce",
+     "text": "Obě strany si vyměnily po 500 válečných zajatcích. Jde o první fázi výměny, která má být největší za téměř pět let války. Podle Trumpa Rusko souhlasí se dvěma svátečními příměřími, o Vánocích a na Nový rok, a Ukrajina je podpořila."
+    },
+    {
+     "title": "Trump po G20: Zelenskyj by měl odstoupit",
+     "text": "Po skončení summitu G20 na Floridě Donald Trump prohlásil, že Putin chce mír, zatímco Zelenskyj ne, a že by měl vypsat volby a odstoupit. Zelenskyj odpověděl, že Rusko dělá vše pro to, aby se mír nepřiblížil."
+    },
+    {
+     "title": "G20 přijala deklaraci bez Brazílie",
+     "text": "Summit G20 v Miami schválil závěrečnou deklaraci bez podpisu Brazílie, a porušil tak zvyk rozhodovat konsenzem. Jihoafrická republika, zakládající člen skupiny, byla ze summitu vyloučena."
+    },
+    {
+     "title": "Soud zastavil trestní stíhání Jamese Comeyho",
+     "text": "Federální soudce v USA zamítl obžalobu bývalého ředitele FBI Jamese Comeyho, že dovolil únik tajných informací novináři. Nová obžaloba je možná, pokud vyjde najevo nové jednání."
+    },
+    {
+     "title": "Kolumbie přerušila vztahy s Kubou",
+     "text": "Kuba odsoudila rozhodnutí Kolumbie přerušit diplomatické vztahy jako podřízení se USA. Zároveň oznámila milost pro více než 700 lidí. Zatím není jasné, zda se týká i politických vězňů."
+    },
+    {
+     "title": "Trump slíbil Turecku stíhačky F-35 a F-16",
+     "text": "Prezident Trump řekl tureckému prezidentovi Erdoganovi, že dodávka letounů F-35 a F-16 pro Turecko je připravená. Předtím to konzultoval s ministrem zahraničí Marcem Rubiem."
+    }
+   ]
+  },
+  {
+   "key": "ekonomika",
+   "title": "📈 Ekonomika a trhy",
+   "items": [
+    {
+     "title": "Wall Street ve ztrátě, Dow a Nasdaq jsou za rok 2026 v minusu",
+     "text": "Středeční závěr nebyl při vyhledávání k dispozici, čísla jsou z úterní seance. Dow Jones klesl o 1,62 % (−786 bodů) na 47 713,51 bodu, pátý pokles v řadě. S&P 500 ztratil 1,30 % na 6 893,46 bodu a Nasdaq 0,87 % na 23 106,43 bodu. Dow (−0,7 %) a Nasdaq (−0,6 %) jsou od začátku roku ve ztrátě, S&P 500 je zatím 0,7 % v plusu."
+    },
+    {
+     "title": "Trh sází na zvýšení sazeb Fedem v lednu",
+     "text": "Výrobní ceny bez energií a potravin (jádrový PPI) rostly víc, než se čekalo. Podle jednoho zdroje vzrostla pravděpodobnost, že Fed v lednu zvýší sazby, na 82,7 %. Představitel newyorského Fedu označil inflaci za „příliš vysokou“. Ve středu trh čeká na listopadové maloobchodní tržby v USA, odhad je 0,0 % po předchozích 0,2 %."
+    },
+    {
+     "title": "Pražská burza oslabila, koruna posílila",
+     "text": "Index PX v poslední zjištěné seanci klesl o 0,61 % na 2 538,15 bodu, hlavně kvůli poklesu akcií ČEZ a Erste. Datum seance se nepodařilo jednoznačně ověřit. Koruna posílila na 24,50 Kč/EUR a 22,80 Kč/USD."
+    },
+    {
+     "title": "Komodity: zlato kolem 3 700 USD, ropa pod tlakem",
+     "text": "Zlato se ve středu ráno vrátilo k hranici 3 700 USD za unci (zhruba 3 698 USD). Brent stál v úterý ráno 85,07 USD za barel. Podle zpráv ze středy ropa WTI klesla o více než 3 % na čtyřměsíční minimum, čísla se ale mezi zdroji liší."
+    },
+    {
+     "title": "Bitcoin dál oslabuje",
+     "text": "Bitcoin je pod tlakem kvůli očekávanému zvýšení sazeb a odlivu peněz z ETF. Zdroje uvádějí cenu zhruba mezi 44 000 a 46 850 USD, aktuální kurz se nepodařilo přesně ověřit."
+    },
+    {
+     "title": "Tesla má podporu EU pro asistované řízení, britský FCA ruší kompenzace",
+     "text": "Státy EU podpořily schválení systému asistovaného řízení Tesly. Francie nakonec souhlasila po testování na svých silnicích. Britský regulátor FCA kvůli chybám v datech zrušil program kompenzací za financování aut ve výši 9,1 miliardy liber."
+    }
+   ]
+  }
+ ]
+}
