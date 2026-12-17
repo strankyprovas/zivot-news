@@ -1,35 +1,35 @@
 {
  "date": "2026-12-17",
  "date_cz": "17.12.2026",
- "updated_at": "2026-12-17T00:20+01:00",
+ "updated_at": "2026-12-17T21:58+01:00",
  "sections": [
   {
    "key": "cr",
    "title": "🇨🇿 Česká republika",
    "items": [
     {
-     "title": "Vláda představila výsledky projektu Kobra 26 proti nelegální práci",
-     "text": "Premiér Andrej Babiš a ministři financí, práce a vnitra dnes od 13:00 představili výsledky společných kroků proti nelegální práci. Projekt má státnímu rozpočtu přinést desítky miliard korun ročně, hlavně na sociálním pojistném, a omezit zneužívání sociálních dávek."
+     "title": "Prezident Pavel podepsal rozpočet na rok 2027",
+     "text": "Prezident Petr Pavel ve čtvrtek podepsal státní rozpočet na rok 2027 se schodkem 386 miliard korun. Vetovat ho nechtěl, ale upozornil na rostoucí dluh. Podle něj by víc peněz mělo jít do obrany a školství."
     },
     {
-     "title": "ČNB dnes rozhoduje o sazbách, analytici změnu nečekají",
-     "text": "Bankovní rada ČNB dnes jedná o úrokových sazbách a analytici očekávají, že sazby zůstanou beze změny. Podle dostupných zdrojů je repo sazba od listopadového zvýšení o 0,25 bodu na 4,00 %. Výsledek jednání se ve výsledcích hledání zatím neobjevil."
+     "title": "ČNB ponechala základní sazbu na 4 %",
+     "text": "Bankovní rada ČNB nechala sazby beze změny: dvoutýdenní repo sazba zůstává na 4,00 %, diskontní na 3,00 % a lombardní na 5,00 %. Rozhodnutí odpovídá očekávání analytiků po listopadovém zvýšení. Zdroje se liší v tom, jak rada hlasovala."
     },
     {
-     "title": "Nejvyšší soud kritizuje plán na změnu odpovědnosti soudců",
-     "text": "Podle Nejvyššího soudu by navrhované změny v kárné odpovědnosti soudců ohrozily nezávislost justice i vyšetřování kauz. Sněmovna mezitím dostala možnost jednat i pozdě večer a v noci."
+     "title": "Senát odmítl příspěvek 2000 Kč k penzím",
+     "text": "Senátoři odmítli plošný příspěvek 2000 Kč k důchodům a chtějí peníze rozdělit cíleněji. Projednávali také další změny v penzích a zvýšení poplatku za podzemní vodu."
     },
     {
-     "title": "Senát schvaloval změny v penzích a vyšší poplatek za podzemní vodu",
-     "text": "Senát měl na programu změny v důchodovém systému a zvýšení poplatku za odběr podzemní vody. Ministerstvo zemědělství zároveň odmítá doporučení úřadu OLAF, aby ČR vrátila zhruba 17 milionů eur."
+     "title": "Sněmovna bude moci jednat i v noci",
+     "text": "Na návrh místopředsedkyně ANO Taťány Malé koalice prosadila, že Sněmovna bude moci rozhodovat o zákonech i v noci, a to tři dny po sobě."
     },
     {
-     "title": "Rok Babišovy vlády: reformy prošly, řada zákonů ale vázne",
-     "text": "Koalice ANO, SPD a Motoristů má ve Sněmovně 108 ze 200 křesel a už ustála dva pokusy o vyslovení nedůvěry. Ministr spravedlnosti Tejc poslal do parlamentu 19 zákonů, většina z nich ale zatím neprošla. Babiš trvá na zrušení poplatků pro ČT a ČRo."
+     "title": "Méně českých vojáků na východním křídle NATO",
+     "text": "Počet českých vojáků, kteří brání východní křídlo NATO, se sníží."
     },
     {
-     "title": "Mrznoucí mlhy, námraza a silné mrazy",
-     "text": "ČHMÚ varuje před mrznoucími mlhami a námrazou na silnicích, na severovýchodě hrozí místy ledovka. Noční teploty mají místy klesnout až k −16 °C. Prezident Petr Pavel se dnes po videohovoru spojil s vojáky v zahraničních misích."
+     "title": "Cyril Svoboda vystoupil z KDU-ČSL",
+     "text": "Bývalý předseda lidovců Cyril Svoboda vystoupil ze strany. Podle průzkumu většina lidí není spokojená s tím, jak Tomio Okamura (SPD) vede Poslaneckou sněmovnu."
     }
    ]
   },
@@ -38,24 +38,28 @@
    "title": "🌍 Svět",
    "items": [
     {
-     "title": "Válka s Íránem: Teherán chce prolomit americkou námořní blokádu",
-     "text": "Írán tvrdí, že začal prolamovat blokádu svých jižních přístavů, a vyhrožuje útoky na americké válečné lodě. Válka USA a Izraele s Íránem trvá desátý měsíc. Podle živého zpravodajství Al-Džazíry byl zasažen tanker u přístavu Basra a Húsíové zasáhli elektrárnu v saúdském Džázánu."
+     "title": "EU přijala 22. balík sankcí proti Rusku",
+     "text": "Evropská unie schválila 22. balík sankcí proti Rusku. Summit EU zároveň jmenoval Španěla Pabla Hernándeze de Cose do čela ECB. EU a Indie podepsaly obchodní dohodu."
     },
     {
-     "title": "Summit G20 v Miami skončil Doralskou deklarací bez Brazílie",
-     "text": "Trump na summitu v Miami ohlásil investice a nákupy za 625 miliard dolarů, včetně obchodní dohody s Indií za více než 500 miliard. S Si Ťin-pchingem se sešel už počtvrté letos a podle zpráv mu řekl, že USA jsou ochotné vyvážet do Číny víc čipů. Putin se připojil přes video, Zelenskyj pozvaný nebyl."
+     "title": "Trump vetoval zákon o zveřejnění spisů o Epsteinovi",
+     "text": "Prezident Donald Trump vetoval zákon, který měl jeho administrativu donutit zveřejnit další dokumenty o Jeffreym Epsteinovi. Řekl, že ho bude vetovat znovu, pokud ho Kongres opět schválí."
     },
     {
-     "title": "Ukrajina: rozhovory na běloruské hranici, Merz hlásí připravenost k jednání",
-     "text": "Zástupci Ukrajiny, Ruska a USA jednali na ukrajinsko-běloruské hranici v souvislosti s výměnou zajatců. Kancléř Merz uvedl, že Evropa, USA a Ukrajina jsou připravené na strukturovaná jednání v SAE nebo Švýcarsku. Trump viní Zelenského, že dohodu brzdí, a Moskva příměří dál odmítá."
+     "title": "Izraelská palba zabila mírotvorce OSN v Sýrii",
+     "text": "Izraelský dělostřelecký úder zasáhl stanoviště OSN na jihu Sýrie a zabil nepálské mírotvorce. Podle OSN zemřeli čtyři, dřívější zprávy uváděly tři. Nepál žádá vyšetřování."
     },
     {
-     "title": "EU dokončuje 22. balík sankcí proti Rusku",
-     "text": "Ministři zahraničí EU 14. prosince politicky schválili 22. sankční balík, formální přijetí se podle zpráv čeká v těchto dnech. Balík zahrnuje vízové zákazy pro ruské bojovníky, 71 lodí stínové flotily a dva ruské přístavy. Sankce se nově mají prodlužovat jednou za tři roky místo každého půl roku."
+     "title": "Filipínský Senát sesadil viceprezidentku Saru Duterteovou",
+     "text": "Senát ji při impeachmentu uznal vinnou v jednom bodě obžaloby. Duterteová tím přichází o úřad a doživotně nesmí zastávat veřejnou funkci."
     },
     {
-     "title": "Jižní Korea: ústavní soud v plném složení k žalobě na předsedu Nejvyššího soudu",
-     "text": "Ústavní soud Jižní Koreje dnes poprvé zasedá v plném devítičlenném složení k ústavní žalobě na předsedu Nejvyššího soudu."
+     "title": "Napětí kolem Hormuzu a Kuby",
+     "text": "Írán podle zpráv rozšiřuje útoky na lodě v okolí Hormuzského průlivu. Pentagon prý chce v příštích týdnech přesunout na Guantánamo až stovky vojáků. Kubánští představitelé varují, že to může předznamenávat invazi."
+    },
+    {
+     "title": "Čína chce prodloužit obchodní příměří s USA",
+     "text": "Peking uvedl, že usiluje o prodloužení obchodního příměří s USA, které vyprší v lednu. Americký Senát mezitím jednomyslně schválil přísnější zákaz čínských aut."
     }
    ]
   },
@@ -64,24 +68,28 @@
    "title": "📈 Ekonomika a trhy",
    "items": [
     {
-     "title": "Wall Street: dnešní závěr zatím není k dispozici, předtím odraz po výprodeji",
-     "text": "Čísla z dnešního obchodování jsem ve výsledcích hledání nenašel. V posledním dostupném obchodním dni Dow Jones přidal 0,43 % na 47 916 bodů, S&P 500 vzrostl o 1,17 % na 6 974 bodů a Nasdaq o 1,48 % na 23 448 bodů. Den předtím Dow ztratil 1,6 % a spolu s Nasdaqem smazal všechny letošní zisky."
+     "title": "Wall Street v silném růstu díky čipům",
+     "text": "Během obchodování rostl Nasdaq zhruba o 3,9 %, S&P 500 asi o 2,9 % a Dow Jones o 2 % (přes 950 bodů). Táhly ho akcie výrobců čipů, Nvidia přidala kolem 9 %. Jde o průběžná čísla, konečné uzavírací hodnoty zatím nejsou k dispozici."
     },
     {
-     "title": "ECB a Bank of England dnes rozhodují o sazbách",
-     "text": "Všech 73 ekonomů v anketě agentury Reuters čeká, že ECB zvýší depozitní sazbu o 0,25 bodu na 2,75 %. U Bank of England je rozhodnutí nejisté: 30 z 56 ekonomů čeká, že sazbu ponechá na 4 %, trhy ale spíš sázejí na zvýšení na 4,25 %. Výsledky obou rozhodnutí se ve výsledcích hledání zatím neobjevily."
+     "title": "ECB zvýšila sazby, Bank of England je nechala beze změny",
+     "text": "ECB zvedla sazbu o čtvrt procentního bodu na 2,75 %. Bank of England ponechala sazbu na 4 %."
     },
     {
-     "title": "Evropské akcie dál padají",
-     "text": "Ve středu nezavřel v plusu žádný z hlavních evropských indexů. DAX ztratil 1,27 % na 24 823 bodů, CAC 40 1,37 %, FTSE 100 1,02 % a STOXX 600 0,89 %. Nejvíc ztrácely automobilky (−2,21 %), jen technologický sektor rostl."
+     "title": "Evropské akcie ukončily sérii poklesů",
+     "text": "STOXX 600 uzavřel o zhruba 1,2 % výš na 636,5 bodu a DAX přidal asi 1,4 % na 25 172 bodů. Evropské technologické akcie vzrostly o 3,9 %. Index předtím za pět seancí ztratil téměř 4 %."
     },
     {
-     "title": "Nvidia a Fed táhnou trhy dolů",
-     "text": "Fed minulý týden zvýšil sazby o 0,25 bodu a šéf Fedu Kevin Warsh naznačil další zvyšování v příštím roce. Nvidia je letos v minusu zhruba o 34 % kvůli varování v čtvrtletní zprávě: vyšetřování úřadů, žaloby a potíže partnerů s financováním datových center. Dnes zveřejní výsledky Micron a Nike."
+     "title": "Micron dnes po zavření burzy zveřejní výsledky",
+     "text": "Trh od Micronu čeká tržby kolem 62 mld. USD, tedy víc než čtyřnásobek oproti loňsku. Ve středu akcie vzrostly o 7,9 % po dohodě s Applem o dodávkách paměťových čipů za 8,5 mld. USD."
     },
     {
-     "title": "Bitcoin pod 47 000 USD, zlato pod 3 700 USD, ropa Brent kolem 85 USD",
-     "text": "Bitcoin se kolem 14. prosince obchodoval pod 47 000 dolary a zlato kleslo pod 3 700 dolarů za unci. Brent stál 15. prosince zhruba 85 dolarů za barel, podporuje ho válka s Íránem a blokáda Hormuzského průlivu. Dnešní ceny jsem nenašel."
+     "title": "Zlato a bitcoin",
+     "text": "Zlato ráno rostlo o 0,43 % na zhruba 3 676 USD za unci. Bitcoin se podle jednoho zdroje pohyboval kolem 45 300 USD, po středečních zhruba 43 900 USD, údaje se ale mezi zdroji liší."
+    },
+    {
+     "title": "EU uložila TikToku pokutu 1,91 mld. eur",
+     "text": "Evropští regulátoři potrestali TikTok za návykový design aplikace, který označili za škodlivý."
     }
    ]
   }
