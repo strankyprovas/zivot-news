@@ -1,35 +1,31 @@
 {
- "date": "2026-12-17",
- "date_cz": "17.12.2026",
- "updated_at": "2026-12-17T21:58+01:00",
+ "date": "2026-12-18",
+ "date_cz": "18.12.2026",
+ "updated_at": "2026-12-18T21:56+01:00",
  "sections": [
   {
    "key": "cr",
    "title": "🇨🇿 Česká republika",
    "items": [
     {
-     "title": "Prezident Pavel podepsal rozpočet na rok 2027",
-     "text": "Prezident Petr Pavel ve čtvrtek podepsal státní rozpočet na rok 2027 se schodkem 386 miliard korun. Vetovat ho nechtěl, ale upozornil na rostoucí dluh. Podle něj by víc peněz mělo jít do obrany a školství."
+     "title": "Obnova systémů vnitra po kyberútoku potrvá až měsíce",
+     "text": "Ministr vnitra Lubomír Metnar (ANO) na jednání sněmovního bezpečnostního výboru uvedl, že úplné obnovení vnitřních systémů ministerstva po kybernetickém útoku z minulého týdne potrvá týdny až jednotky měsíců. Některé systémy včetně cizinecké agendy se zprovozňují postupně. Útočníci podle něj nezískali citlivé informace."
     },
     {
-     "title": "ČNB ponechala základní sazbu na 4 %",
-     "text": "Bankovní rada ČNB nechala sazby beze změny: dvoutýdenní repo sazba zůstává na 4,00 %, diskontní na 3,00 % a lombardní na 5,00 %. Rozhodnutí odpovídá očekávání analytiků po listopadovém zvýšení. Zdroje se liší v tom, jak rada hlasovala."
+     "title": "Česko dostane z programu SAFE 2,3 miliardy eur",
+     "text": "Evropská komise schválila další půjčky z obranného programu SAFE. Pro Česko potvrdila 2,3 miliardy eur."
     },
     {
-     "title": "Senát odmítl příspěvek 2000 Kč k penzím",
-     "text": "Senátoři odmítli plošný příspěvek 2000 Kč k důchodům a chtějí peníze rozdělit cíleněji. Projednávali také další změny v penzích a zvýšení poplatku za podzemní vodu."
+     "title": "Babišův asistent je v dozorčí radě státní firmy OTE",
+     "text": "Podle Novinek se poradce premiéra Andreje Babiše Darek Kysela potichu stal členem dozorčí rady státního operátora trhu s elektřinou OTE."
     },
     {
-     "title": "Sněmovna bude moci jednat i v noci",
-     "text": "Na návrh místopředsedkyně ANO Taťány Malé koalice prosadila, že Sněmovna bude moci rozhodovat o zákonech i v noci, a to tři dny po sobě."
+     "title": "15. výročí úmrtí Václava Havla",
+     "text": "Lidé si připomněli 15 let od úmrtí Václava Havla, mimo jiné u jeho chalupy na Hrádečku. Předseda Senátu Miloš Vystrčil ho připomněl v adventním projevu, kde zmínil i útok v Kyjevě a vyzval Čechy k odpovědnosti."
     },
     {
-     "title": "Méně českých vojáků na východním křídle NATO",
-     "text": "Počet českých vojáků, kteří brání východní křídlo NATO, se sníží."
-    },
-    {
-     "title": "Cyril Svoboda vystoupil z KDU-ČSL",
-     "text": "Bývalý předseda lidovců Cyril Svoboda vystoupil ze strany. Podle průzkumu většina lidí není spokojená s tím, jak Tomio Okamura (SPD) vede Poslaneckou sněmovnu."
+     "title": "Babiš se vrací k televizním projevům",
+     "text": "Premiér Andrej Babiš pronese vánoční projev 26. prosince večer."
     }
    ]
   },
@@ -38,28 +34,28 @@
    "title": "🌍 Svět",
    "items": [
     {
-     "title": "EU přijala 22. balík sankcí proti Rusku",
-     "text": "Evropská unie schválila 22. balík sankcí proti Rusku. Summit EU zároveň jmenoval Španěla Pabla Hernándeze de Cose do čela ECB. EU a Indie podepsaly obchodní dohodu."
+     "title": "Írán zasáhl v Hormuzském průlivu rekordních osm lodí",
+     "text": "Írán ve čtvrtek zaútočil na osm plavidel, nejvíce za jeden den od začátku války v únoru. Šest z nich byly tankery, útoky ale míří i na remorkéry, nákladní lodě a lodě překládající ropu na moři."
     },
     {
-     "title": "Trump vetoval zákon o zveřejnění spisů o Epsteinovi",
-     "text": "Prezident Donald Trump vetoval zákon, který měl jeho administrativu donutit zveřejnit další dokumenty o Jeffreym Epsteinovi. Řekl, že ho bude vetovat znovu, pokud ho Kongres opět schválí."
+     "title": "Ukrajina znovu zasáhla Krymský most",
+     "text": "Podle šéfa okupační správy Krymu Sergeje Aksjonova byl most přes Kerčský průliv opět cílem útoku a doprava na něm byla zastavena. Podle zpráv také Rusko naverbovalo nebo podvodem získalo k bojům nejméně 35 Thajců."
     },
     {
-     "title": "Izraelská palba zabila mírotvorce OSN v Sýrii",
-     "text": "Izraelský dělostřelecký úder zasáhl stanoviště OSN na jihu Sýrie a zabil nepálské mírotvorce. Podle OSN zemřeli čtyři, dřívější zprávy uváděly tři. Nepál žádá vyšetřování."
+     "title": "Zemětřesení o síle 7,2 u Hokkaida",
+     "text": "Silné zemětřesení zasáhlo moře u japonského ostrova Hokkaido, varování před tsunami bylo později odvoláno. Později během dne udeřilo zemětřesení o síle 7,1 také v oblasti ruského ostrova Šikotan."
     },
     {
-     "title": "Filipínský Senát sesadil viceprezidentku Saru Duterteovou",
-     "text": "Senát ji při impeachmentu uznal vinnou v jednom bodě obžaloby. Duterteová tím přichází o úřad a doživotně nesmí zastávat veřejnou funkci."
+     "title": "Japonsko se připravuje na dlouhý konflikt",
+     "text": "Tokio oznámilo, že připraví armádu, průmysl i společnost na dlouhodobý konflikt. Zrychluje tím největší vojenské zbrojení od druhé světové války."
     },
     {
-     "title": "Napětí kolem Hormuzu a Kuby",
-     "text": "Írán podle zpráv rozšiřuje útoky na lodě v okolí Hormuzského průlivu. Pentagon prý chce v příštích týdnech přesunout na Guantánamo až stovky vojáků. Kubánští představitelé varují, že to může předznamenávat invazi."
+     "title": "OSN: Guterres se loučí, Rada bezpečnosti schválila odchod UNIFIL",
+     "text": "Končící generální tajemník António Guterres pronesl rozlučkový projev, na jeho nástupci se ale OSN zatím nedokáže shodnout. Rada bezpečnosti přijala rezoluci o tom, jak se mírové jednotky UNIFIL během roku 2027 stáhnou z Libanonu."
     },
     {
-     "title": "Čína chce prodloužit obchodní příměří s USA",
-     "text": "Peking uvedl, že usiluje o prodloužení obchodního příměří s USA, které vyprší v lednu. Americký Senát mezitím jednomyslně schválil přísnější zákaz čínských aut."
+     "title": "Gaza: oběti i během příměří",
+     "text": "Izraelská palba zabila Palestinku v útulku v Džabálíji. Od začátku příměří zprostředkovaného USA před více než rokem zemřelo nejméně 1 788 Palestinců."
     }
    ]
   },
@@ -68,28 +64,28 @@
    "title": "📈 Ekonomika a trhy",
    "items": [
     {
-     "title": "Wall Street v silném růstu díky čipům",
-     "text": "Během obchodování rostl Nasdaq zhruba o 3,9 %, S&P 500 asi o 2,9 % a Dow Jones o 2 % (přes 950 bodů). Táhly ho akcie výrobců čipů, Nvidia přidala kolem 9 %. Jde o průběžná čísla, konečné uzavírací hodnoty zatím nejsou k dispozici."
+     "title": "Wall Street potřetí za sebou roste",
+     "text": "Konečné páteční hodnoty v době uzávěrky nebyly k dispozici. Během obchodování přidával Dow Jones asi 1,4 %, S&P 500 asi 1,3 % a Nasdaq 1,4–1,7 %. Den zvyšuje objemy kvartální expirace derivátů (triple witching). Ve čtvrtek S&P 500 posílil o 3,19 % na 7 196,60 bodu, Nasdaq o 4,14 % na 24 420,18 a Dow o 2,21 % na 48 973,79 bodu."
     },
     {
-     "title": "ECB zvýšila sazby, Bank of England je nechala beze změny",
-     "text": "ECB zvedla sazbu o čtvrt procentního bodu na 2,75 %. Bank of England ponechala sazbu na 4 %."
+     "title": "Evropské akcie zavřely v plusu",
+     "text": "Německý DAX přidal 1,21 % na 25 479 bodů, francouzský CAC 40 0,99 % a britský FTSE 100 0,84 %. Italský FTSE MIB vzrostl o 1,08 % a celoevropský STOXX 600 o 1,22 % na 644,30 bodu."
     },
     {
-     "title": "Evropské akcie ukončily sérii poklesů",
-     "text": "STOXX 600 uzavřel o zhruba 1,2 % výš na 636,5 bodu a DAX přidal asi 1,4 % na 25 172 bodů. Evropské technologické akcie vzrostly o 3,9 %. Index předtím za pět seancí ztratil téměř 4 %."
+     "title": "Micron překonal očekávání",
+     "text": "Výrobce pamětí vykázal tržby 63,6 miliardy dolarů (meziročně +366 %) a upravený zisk 39,93 dolaru na akcii. Na další čtvrtletí čeká rekordních 68 miliard dolarů a schválil zpětný odkup akcií za 36 miliard dolarů. Výhled ale část trhu zklamal a akcie po zveřejnění výsledků oslabovaly."
     },
     {
-     "title": "Micron dnes po zavření burzy zveřejní výsledky",
-     "text": "Trh od Micronu čeká tržby kolem 62 mld. USD, tedy víc než čtyřnásobek oproti loňsku. Ve středu akcie vzrostly o 7,9 % po dohodě s Applem o dodávkách paměťových čipů za 8,5 mld. USD."
+     "title": "ECB zvýšila sazby na 2,75 %",
+     "text": "Evropská centrální banka ve čtvrtek potřetí letos zvýšila depozitní sazbu o 0,25 bodu na 2,75 %. Zvýšila také výhled inflace na rok 2027, další kroky ale předem neslibuje. Christine Lagardeová má z funkce odejít předčasně na začátku února 2027."
     },
     {
-     "title": "Zlato a bitcoin",
-     "text": "Zlato ráno rostlo o 0,43 % na zhruba 3 676 USD za unci. Bitcoin se podle jednoho zdroje pohyboval kolem 45 300 USD, po středečních zhruba 43 900 USD, údaje se ale mezi zdroji liší."
+     "title": "Ropa drahá kvůli Hormuzu, zlato oslabuje",
+     "text": "Brent se obchodoval kolem 89 dolarů a WTI kolem 81 dolarů za barel. Po zprávách o explozích tankerů v Hormuzském průlivu ropa krátce zdražila o více než 3 %. Zlato kleslo zhruba o 1 % k 3 650–3 700 dolarům za unci a míří k druhému týdennímu poklesu po sobě."
     },
     {
-     "title": "EU uložila TikToku pokutu 1,91 mld. eur",
-     "text": "Evropští regulátoři potrestali TikTok za návykový design aplikace, který označili za škodlivý."
+     "title": "Bitcoin kolem 44–46 tisíc dolarů",
+     "text": "Bitcoin se během dne pohyboval zhruba mezi 44 500 a 45 800 dolary. Ráno se obchodoval kolem 44 440 dolarů."
     }
    ]
   }
