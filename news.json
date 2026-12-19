@@ -1,31 +1,35 @@
 {
- "date": "2026-12-18",
- "date_cz": "18.12.2026",
- "updated_at": "2026-12-18T21:56+01:00",
+ "date": "2026-12-19",
+ "date_cz": "19.12.2026",
+ "updated_at": "2026-12-19T21:02+01:00",
  "sections": [
   {
    "key": "cr",
    "title": "🇨🇿 Česká republika",
    "items": [
     {
-     "title": "Obnova systémů vnitra po kyberútoku potrvá až měsíce",
-     "text": "Ministr vnitra Lubomír Metnar (ANO) na jednání sněmovního bezpečnostního výboru uvedl, že úplné obnovení vnitřních systémů ministerstva po kybernetickém útoku z minulého týdne potrvá týdny až jednotky měsíců. Některé systémy včetně cizinecké agendy se zprovozňují postupně. Útočníci podle něj nezískali citlivé informace."
+     "title": "Spor o budoucnost České televize",
+     "text": "Ředitel ČT Hynek Chudárek řekl, že změna financování nemusí být hrozbou a že úpravy už probíral s premiérem Babišem. Vyzval, aby se přestalo hrozit zestátněním ČT. Odbory mu vyčítají, že riziko zlehčuje."
     },
     {
-     "title": "Česko dostane z programu SAFE 2,3 miliardy eur",
-     "text": "Evropská komise schválila další půjčky z obranného programu SAFE. Pro Česko potvrdila 2,3 miliardy eur."
+     "title": "Příspěvek 2 000 Kč pro důchodce se nejspíš zpozdí",
+     "text": "Senát, kde má většinu sněmovní opozice, vrátil důchodovou novelu poslancům. Ti o ní mají znovu hlasovat až po Novém roce, takže mimořádný příspěvek 2 000 Kč v lednu nejspíš nepřijde. Podle některých zdrojů přijde nejdřív v březnu 2027."
     },
     {
-     "title": "Babišův asistent je v dozorčí radě státní firmy OTE",
-     "text": "Podle Novinek se poradce premiéra Andreje Babiše Darek Kysela potichu stal členem dozorčí rady státního operátora trhu s elektřinou OTE."
+     "title": "Vláda v pondělí projedná kybernetický útok na ministerstvo vnitra",
+     "text": "Kvůli kybernetickému útoku muselo ministerstvo vnitra vypnout část svých systémů. Premiér Babiš odmítl tvrzení, že vláda škrtá peníze Národnímu úřadu pro kybernetickou a informační bezpečnost (NÚKIB)."
     },
     {
-     "title": "15. výročí úmrtí Václava Havla",
-     "text": "Lidé si připomněli 15 let od úmrtí Václava Havla, mimo jiné u jeho chalupy na Hrádečku. Předseda Senátu Miloš Vystrčil ho připomněl v adventním projevu, kde zmínil i útok v Kyjevě a vyzval Čechy k odpovědnosti."
+     "title": "Babiš vystoupí s projevem 26. prosince",
+     "text": "Premiér promluví 26. prosince ve 20:00 a projev odvysílají ČT, Nova i Prima. Po roce vlády hodnotí kabinet i koalici jako funkční a výměny ministrů zatím nechystá. Politologové za hlavní slabinu prvního roku považují vysoký rozpočtový schodek."
     },
     {
-     "title": "Babiš se vrací k televizním projevům",
-     "text": "Premiér Andrej Babiš pronese vánoční projev 26. prosince večer."
+     "title": "ODS chystá daňovou reformu",
+     "text": "Opoziční ODS připravuje daňovou reformu, podle které by část zdanění práce nahradila vyšší DPH."
+    },
+    {
+     "title": "Betlémské světlo dorazilo do Prahy",
+     "text": "Skauti přivezli Betlémské světlo vlakem z Brna do Prahy a odtud ho rozvážejí dál po republice."
     }
    ]
   },
@@ -34,28 +38,28 @@
    "title": "🌍 Svět",
    "items": [
     {
-     "title": "Írán zasáhl v Hormuzském průlivu rekordních osm lodí",
-     "text": "Írán ve čtvrtek zaútočil na osm plavidel, nejvíce za jeden den od začátku války v únoru. Šest z nich byly tankery, útoky ale míří i na remorkéry, nákladní lodě a lodě překládající ropu na moři."
+     "title": "Rada bezpečnosti OSN schválila postupné stažení misí UNIFIL z Libanonu",
+     "text": "Rezoluce prošla 13 hlasy, Rusko a Čína se zdržely. Rada zároveň odsoudila izraelský úder na Golanských výšinách, při kterém zahynuli čtyři nepálští mírotvorci. V Bejrútu vypukl během protestu příznivců Hizballáhu požár poblíž sídla vlády."
     },
     {
-     "title": "Ukrajina znovu zasáhla Krymský most",
-     "text": "Podle šéfa okupační správy Krymu Sergeje Aksjonova byl most přes Kerčský průliv opět cílem útoku a doprava na něm byla zastavena. Podle zpráv také Rusko naverbovalo nebo podvodem získalo k bojům nejméně 35 Thajců."
+     "title": "Írán zesílil útoky na tankery v Perském zálivu",
+     "text": "Podle námořních zdrojů agentury Reuters zasáhl Írán během 24 hodin nejméně osm ropných tankerů, nejvíc za jediný den od začátku války v únoru. Útoky se rozšířily i mimo Hormuzský průliv, mimo jiné k irácké Basře a k emirátské Fudžajře. Íránské revoluční gardy hrozí útokem lodím na trasách, které samy nepovolily. Jde o reakci na americkou ropnou blokádu Íránu."
     },
     {
-     "title": "Zemětřesení o síle 7,2 u Hokkaida",
-     "text": "Silné zemětřesení zasáhlo moře u japonského ostrova Hokkaido, varování před tsunami bylo později odvoláno. Později během dne udeřilo zemětřesení o síle 7,1 také v oblasti ruského ostrova Šikotan."
+     "title": "Ukrajina: další kolo jednání po svátcích, Rusko dál útočí",
+     "text": "Podle Zelenského by se další kolo mírových rozhovorů mohlo konat po svátcích v Abú Zabí. Vánoční a novoroční příměří zprostředkované Trumpem se má týkat Černého moře. Při ruském útoku balistickými raketami a drony na střední Ukrajinu zemřel jeden člověk a sedm bylo zraněno."
     },
     {
-     "title": "Japonsko se připravuje na dlouhý konflikt",
-     "text": "Tokio oznámilo, že připraví armádu, průmysl i společnost na dlouhodobý konflikt. Zrychluje tím největší vojenské zbrojení od druhé světové války."
+     "title": "Maďarsko zrušilo veto k přístupovým jednáním Ukrajiny s EU",
+     "text": "Po nástupu vlády Pétera Magyara Budapešť zrušila blokaci posledních dvou vyjednávacích okruhů (zemědělství a životní prostředí). Postupuje tím i přístup Moldavska. Konečný vstup do EU ale vyžaduje jednomyslný souhlas všech členských států."
     },
     {
-     "title": "OSN: Guterres se loučí, Rada bezpečnosti schválila odchod UNIFIL",
-     "text": "Končící generální tajemník António Guterres pronesl rozlučkový projev, na jeho nástupci se ale OSN zatím nedokáže shodnout. Rada bezpečnosti přijala rezoluci o tom, jak se mírové jednotky UNIFIL během roku 2027 stáhnou z Libanonu."
+     "title": "Neštěstí u Lampedusy a sesuv půdy v Peru",
+     "text": "Počet obětí ztroskotání migrantského člunu z Libye na skalách u Lampedusy stoupl na 19. V peruánských Andách zahynulo při sesuvu bahna nejméně 19 lidí."
     },
     {
-     "title": "Gaza: oběti i během příměří",
-     "text": "Izraelská palba zabila Palestinku v útulku v Džabálíji. Od začátku příměří zprostředkovaného USA před více než rokem zemřelo nejméně 1 788 Palestinců."
+     "title": "Trump čeká, že se příští rok setká s Kim Čong-unem",
+     "text": "Americký prezident uvedl, že se s vůdcem KLDR pravděpodobně setká někdy během příštího roku. Dánsko mezitím potvrdilo, že zahájilo technické rozhovory s Tálibánem o návratu afghánských žadatelů o azyl."
     }
    ]
   },
@@ -64,28 +68,28 @@
    "title": "📈 Ekonomika a trhy",
    "items": [
     {
-     "title": "Wall Street potřetí za sebou roste",
-     "text": "Konečné páteční hodnoty v době uzávěrky nebyly k dispozici. Během obchodování přidával Dow Jones asi 1,4 %, S&P 500 asi 1,3 % a Nasdaq 1,4–1,7 %. Den zvyšuje objemy kvartální expirace derivátů (triple witching). Ve čtvrtek S&P 500 posílil o 3,19 % na 7 196,60 bodu, Nasdaq o 4,14 % na 24 420,18 a Dow o 2,21 % na 48 973,79 bodu."
+     "title": "Wall Street posílila třetí den za sebou (páteční uzávěrka)",
+     "text": "S&P 500 stoupl o 1,46 % na 7 301 bodů, Dow Jones o 1,23 % na 49 575 bodů a Nasdaq o 1,92 % na 24 888 bodů. Za týden přidal S&P 500 zhruba 3,3 % a Nasdaq asi 5,5 %. Šlo o nejlepší třídenní sérii od dubna 2025. Pohyb zesílila čtvrtletní rebalancace indexů a rekordní expirace opcí."
     },
     {
-     "title": "Evropské akcie zavřely v plusu",
-     "text": "Německý DAX přidal 1,21 % na 25 479 bodů, francouzský CAC 40 0,99 % a britský FTSE 100 0,84 %. Italský FTSE MIB vzrostl o 1,08 % a celoevropský STOXX 600 o 1,22 % na 644,30 bodu."
+     "title": "Evropské burzy v pátek rostly",
+     "text": "STOXX 600 přidal zhruba 1,1–1,2 % na přibližně 644 bodů, německý DAX asi 1,2 % na zhruba 25 470 bodů a francouzský CAC 40 asi 1 % na 8 154 bodů. Dařilo se hlavně výrobcům čipů."
     },
     {
-     "title": "Micron překonal očekávání",
-     "text": "Výrobce pamětí vykázal tržby 63,6 miliardy dolarů (meziročně +366 %) a upravený zisk 39,93 dolaru na akcii. Na další čtvrtletí čeká rekordních 68 miliard dolarů a schválil zpětný odkup akcií za 36 miliard dolarů. Výhled ale část trhu zklamal a akcie po zveřejnění výsledků oslabovaly."
+     "title": "Micron spadl o 6 % i přes rekordní výsledky",
+     "text": "Akcie Micronu zakončily na 806,37 USD (−6,2 %), během dne ztrácely až kolem 10 %. Firma vykázala rekordní čtvrtletní tržby 63,6 mld. USD a na další čtvrtletí čeká 68 mld. USD. Investory ale znepokojily obavy z vrcholu cyklu a slabší poptávky po pamětech NAND. Goldman akcie povýšil na „koupit“, Wells Fargo je naopak snížil."
     },
     {
-     "title": "ECB zvýšila sazby na 2,75 %",
-     "text": "Evropská centrální banka ve čtvrtek potřetí letos zvýšila depozitní sazbu o 0,25 bodu na 2,75 %. Zvýšila také výhled inflace na rok 2027, další kroky ale předem neslibuje. Christine Lagardeová má z funkce odejít předčasně na začátku února 2027."
+     "title": "Centrální banky dál zvyšují sazby",
+     "text": "ECB zvýšila sazby o 0,25 bodu a depozitní sazba je nově 2,75 %. Jako důvod uvedla přetrvávající energetický šok a inflaci na rok 2027 nově odhaduje na 3,1 %. Japonská centrální banka zvedla sazbu na 1,5 %, nejvýš za 31 let, a signalizuje další zvyšování."
     },
     {
-     "title": "Ropa drahá kvůli Hormuzu, zlato oslabuje",
-     "text": "Brent se obchodoval kolem 89 dolarů a WTI kolem 81 dolarů za barel. Po zprávách o explozích tankerů v Hormuzském průlivu ropa krátce zdražila o více než 3 %. Zlato kleslo zhruba o 1 % k 3 650–3 700 dolarům za unci a míří k druhému týdennímu poklesu po sobě."
+     "title": "Bitcoin dnes vyskočil asi o 7 %",
+     "text": "Bitcoin se v sobotu obchodoval kolem 47 200 USD, za 24 hodin si připsal zhruba 7 %. Index strachu a chamtivosti je ale stále na 12 bodech, tedy v pásmu „extrémního strachu“."
     },
     {
-     "title": "Bitcoin kolem 44–46 tisíc dolarů",
-     "text": "Bitcoin se během dne pohyboval zhruba mezi 44 500 a 45 800 dolary. Ráno se obchodoval kolem 44 440 dolarů."
+     "title": "Zlato oslabilo, ropa kolem 88–90 USD",
+     "text": "Zlato v pátek kleslo zhruba o 1–1,6 % na přibližně 3 656–3 675 USD za unci, protože posílil dolar a investoři přesouvali peníze do akcií. Ropa Brent se drží kolem 88–90 USD za barel, zdroje se ale neshodují ve směru pátečního pohybu. Na ceny tlačí íránské útoky na tankery."
     }
    ]
   }
