@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-20",
+ "date_cz": "20.12.2026",
+ "updated_at": "2026-12-20T21:29+01:00",
+ "sections": [
+  {
+   "key": "cr",
+   "title": "🇨🇿 Česká republika",
+   "items": [
+    {
+     "title": "Babiš v pondělí předloží koalici návrh na zrušení poplatků ČT a ČRo",
+     "text": "Premiér Andrej Babiš v neděli řekl, že má hotový pozměňovací návrh k novele, která ruší televizní a rozhlasové poplatky. V pondělí ho ukáže koaličním partnerům a koalice by o něm mohla jednat 4. ledna. Podle Babiše by veřejnoprávní média nedostávala ani poplatky, ani peníze přímo ze státního rozpočtu. Podrobnosti ale zatím nezveřejnil a kritici upozorňují, že vláda by mohla média ovlivňovat přes výši příspěvku."
+    },
+    {
+     "title": "Rekordně teplá čtvrtá adventní neděle, hrozí povodně",
+     "text": "Na zhruba třech desítkách déle měřících stanic padly teplotní rekordy. Meteorologové rozšířili výstrahu před větrem s nárazy až 90 km/h. Horské toky na Šumpersku a Vsetínsku by mohly dosáhnout povodňových stupňů."
+    },
+    {
+     "title": "Zkrachoval další dodavatel energií",
+     "text": "Další dodavatel energií zkrachoval a nemá z čeho vrátit přeplatky tisícům domácností. Domácnosti si navíc příští rok za energie a teplo podle odhadů připlatí stovky až tisíce korun ročně."
+    },
+    {
+     "title": "Ústavní soud by mohl o prezidentově kompetenční žalobě rozhodnout v lednu",
+     "text": "Předseda Ústavního soudu Josef Baxa uvedl, že soud by mohl o kompetenční žalobě prezidenta rozhodnout v lednu."
+    },
+    {
+     "title": "Soud změnil výsledky voleb v pěti pražských městských částech",
+     "text": "Podle serveru Echo24 soud změnil výsledky komunálních voleb v pěti městských částech Prahy."
+    },
+    {
+     "title": "Zemřel komentátor Petr Nováček",
+     "text": "Ve věku 80 let zemřel dlouholetý komentátor Českého rozhlasu Petr Nováček."
+    }
+   ]
+  },
+  {
+   "key": "svet",
+   "title": "🌍 Svět",
+   "items": [
+    {
+     "title": "Válka na Ukrajině: další útok na Krymský most, oběti ruských úderů",
+     "text": "Ukrajina při rozsáhlém dronovém útoku znovu zasáhla Krymský most. Ruské ministerstvo obrany tvrdí, že zachytilo 341 dronů. Ruské údery na střední Ukrajinu si vyžádaly mrtvé a při požáru vojenské nemocnice ve Volgogradu podle zpráv zemřelo sedm lidí."
+    },
+    {
+     "title": "Libanon: Hizballáh demonstruje proti odzbrojení",
+     "text": "Příznivci Hizballáhu uspořádali v Bejrútu další velké shromáždění proti tomu, že ho chce vláda odzbrojit. Po skončení akce podle zpráv zemřeli dva lidé po střelbě neznámých útočníků. Protesty trvají už několik týdnů a Hizballáh odmítá složit zbraně, dokud izraelská vojska zůstávají v Libanonu."
+    },
+    {
+     "title": "Izrael: nepokoje v Tel Avivu",
+     "text": "Krajní pravice v Tel Avivu protestovala proti Eisenkotovi. Při nepokojích bylo podle zpráv zraněno 29 policistů. Pokračuje také násilí v Gaze a zásahy na Západním břehu."
+    },
+    {
+     "title": "Evropa: protesty ve Francii a v Albánii",
+     "text": "Francie kvůli celostátním protestům nasadila 70 000 policistů. V Tiraně demonstranti zaútočili na ústředí vládní strany. Podle zprávy americké rozvědky je s výbuchem ve srbské továrně na výbušniny, který si vyžádal oběti, spojováno Rusko."
+    },
+    {
+     "title": "Napětí mezi Indií a Pákistánem, ebola v Kongu",
+     "text": "Indie a Pákistán si navzájem předvolaly velvyslance kvůli zabití na hranici. Šéf WHO navštívil východ Konga, kde řádí ebola. Koalice vedená Saúdskou Arábií v Jemenu zaútočila na cíle Húsíů v přístavu Ras Isa."
+    }
+   ]
+  },
+  {
+   "key": "ekonomika",
+   "title": "📈 Ekonomika a trhy",
+   "items": [
+    {
+     "title": "Wall Street v pátek posílila potřetí za sebou (dnes je neděle, burzy zavřené)",
+     "text": "V pátek 18. 12. S&P 500 posílil o 1,46 % na 7 301,33 bodu, Dow Jones o 1,23 % na 49 574,63 bodu a Nasdaq o 1,92 % na 24 888,18 bodu. Za týden Nasdaq přidal asi 5,5 %, S&P 500 3,3 % a Dow 1,2 %. Index nervozity VIX klesl o 14,7 % na 17,39."
+    },
+    {
+     "title": "Odraz trhů po úterním propadu",
+     "text": "S&P 500 v úterý zavřel na 6 893 bodech, nejníže od dubna. Do pátku pak od tohoto dna posílil o 5,9 %. Růst podpořila rekordní expirace opcí a silné technologické akcie."
+    },
+    {
+     "title": "Anthropic má tržní hodnotu přes 2 biliony dolarů",
+     "text": "Akcie Anthropicu (ANT) v pátek posílily o 12,78 % před zařazením do indexu Nasdaq-100. Tržní hodnota firmy překonala 2 biliony dolarů."
+    },
+    {
+     "title": "Fed tento měsíc zvedl sazby, ropa zdražuje",
+     "text": "Fed 9. prosince jednomyslně zvýšil sazby o 0,25 bodu na pásmo 4,00–4,25 % a naznačil další zvýšení v roce 2027. Ropa Brent za týden zdražila o 6,2 % na 90,01 USD za barel, i když v úterý se dočasně propadla k 82,61 USD."
+    },
+    {
+     "title": "Bitcoin pod tlakem, z ETF odtékají peníze",
+     "text": "Bitcoin se na konci týdne obchodoval zhruba za 45 600–46 800 USD. Analytici vidí podporu kolem 45 000 USD a odpor u 50 000–51 000 USD. Ze spotových bitcoinových ETF v prosinci zatím odteklo asi 800 milionů USD, zatímco v listopadu do nich přiteklo rekordních 6,2 miliardy."
+    },
+    {
+     "title": "Tento týden: PCE a vánočně kratší obchodování",
+     "text": "V kalendáři je údaj o příjmech a výdajích domácností včetně inflace PCE. Analytici čekají na amerických trzích kolísavý týden bez výrazného směru, s podporou S&P 500 kolem 7 250 bodů."
+    }
+   ]
+  }
+ ]
+}

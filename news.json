@@ -1,35 +1,35 @@
 {
- "date": "2026-12-19",
- "date_cz": "19.12.2026",
- "updated_at": "2026-12-19T21:02+01:00",
+ "date": "2026-12-20",
+ "date_cz": "20.12.2026",
+ "updated_at": "2026-12-20T21:29+01:00",
  "sections": [
   {
    "key": "cr",
    "title": "🇨🇿 Česká republika",
    "items": [
     {
-     "title": "Spor o budoucnost České televize",
-     "text": "Ředitel ČT Hynek Chudárek řekl, že změna financování nemusí být hrozbou a že úpravy už probíral s premiérem Babišem. Vyzval, aby se přestalo hrozit zestátněním ČT. Odbory mu vyčítají, že riziko zlehčuje."
+     "title": "Babiš v pondělí předloží koalici návrh na zrušení poplatků ČT a ČRo",
+     "text": "Premiér Andrej Babiš v neděli řekl, že má hotový pozměňovací návrh k novele, která ruší televizní a rozhlasové poplatky. V pondělí ho ukáže koaličním partnerům a koalice by o něm mohla jednat 4. ledna. Podle Babiše by veřejnoprávní média nedostávala ani poplatky, ani peníze přímo ze státního rozpočtu. Podrobnosti ale zatím nezveřejnil a kritici upozorňují, že vláda by mohla média ovlivňovat přes výši příspěvku."
     },
     {
-     "title": "Příspěvek 2 000 Kč pro důchodce se nejspíš zpozdí",
-     "text": "Senát, kde má většinu sněmovní opozice, vrátil důchodovou novelu poslancům. Ti o ní mají znovu hlasovat až po Novém roce, takže mimořádný příspěvek 2 000 Kč v lednu nejspíš nepřijde. Podle některých zdrojů přijde nejdřív v březnu 2027."
+     "title": "Rekordně teplá čtvrtá adventní neděle, hrozí povodně",
+     "text": "Na zhruba třech desítkách déle měřících stanic padly teplotní rekordy. Meteorologové rozšířili výstrahu před větrem s nárazy až 90 km/h. Horské toky na Šumpersku a Vsetínsku by mohly dosáhnout povodňových stupňů."
     },
     {
-     "title": "Vláda v pondělí projedná kybernetický útok na ministerstvo vnitra",
-     "text": "Kvůli kybernetickému útoku muselo ministerstvo vnitra vypnout část svých systémů. Premiér Babiš odmítl tvrzení, že vláda škrtá peníze Národnímu úřadu pro kybernetickou a informační bezpečnost (NÚKIB)."
+     "title": "Zkrachoval další dodavatel energií",
+     "text": "Další dodavatel energií zkrachoval a nemá z čeho vrátit přeplatky tisícům domácností. Domácnosti si navíc příští rok za energie a teplo podle odhadů připlatí stovky až tisíce korun ročně."
     },
     {
-     "title": "Babiš vystoupí s projevem 26. prosince",
-     "text": "Premiér promluví 26. prosince ve 20:00 a projev odvysílají ČT, Nova i Prima. Po roce vlády hodnotí kabinet i koalici jako funkční a výměny ministrů zatím nechystá. Politologové za hlavní slabinu prvního roku považují vysoký rozpočtový schodek."
+     "title": "Ústavní soud by mohl o prezidentově kompetenční žalobě rozhodnout v lednu",
+     "text": "Předseda Ústavního soudu Josef Baxa uvedl, že soud by mohl o kompetenční žalobě prezidenta rozhodnout v lednu."
     },
     {
-     "title": "ODS chystá daňovou reformu",
-     "text": "Opoziční ODS připravuje daňovou reformu, podle které by část zdanění práce nahradila vyšší DPH."
+     "title": "Soud změnil výsledky voleb v pěti pražských městských částech",
+     "text": "Podle serveru Echo24 soud změnil výsledky komunálních voleb v pěti městských částech Prahy."
     },
     {
-     "title": "Betlémské světlo dorazilo do Prahy",
-     "text": "Skauti přivezli Betlémské světlo vlakem z Brna do Prahy a odtud ho rozvážejí dál po republice."
+     "title": "Zemřel komentátor Petr Nováček",
+     "text": "Ve věku 80 let zemřel dlouholetý komentátor Českého rozhlasu Petr Nováček."
     }
    ]
   },
@@ -38,28 +38,24 @@
    "title": "🌍 Svět",
    "items": [
     {
-     "title": "Rada bezpečnosti OSN schválila postupné stažení misí UNIFIL z Libanonu",
-     "text": "Rezoluce prošla 13 hlasy, Rusko a Čína se zdržely. Rada zároveň odsoudila izraelský úder na Golanských výšinách, při kterém zahynuli čtyři nepálští mírotvorci. V Bejrútu vypukl během protestu příznivců Hizballáhu požár poblíž sídla vlády."
+     "title": "Válka na Ukrajině: další útok na Krymský most, oběti ruských úderů",
+     "text": "Ukrajina při rozsáhlém dronovém útoku znovu zasáhla Krymský most. Ruské ministerstvo obrany tvrdí, že zachytilo 341 dronů. Ruské údery na střední Ukrajinu si vyžádaly mrtvé a při požáru vojenské nemocnice ve Volgogradu podle zpráv zemřelo sedm lidí."
     },
     {
-     "title": "Írán zesílil útoky na tankery v Perském zálivu",
-     "text": "Podle námořních zdrojů agentury Reuters zasáhl Írán během 24 hodin nejméně osm ropných tankerů, nejvíc za jediný den od začátku války v únoru. Útoky se rozšířily i mimo Hormuzský průliv, mimo jiné k irácké Basře a k emirátské Fudžajře. Íránské revoluční gardy hrozí útokem lodím na trasách, které samy nepovolily. Jde o reakci na americkou ropnou blokádu Íránu."
+     "title": "Libanon: Hizballáh demonstruje proti odzbrojení",
+     "text": "Příznivci Hizballáhu uspořádali v Bejrútu další velké shromáždění proti tomu, že ho chce vláda odzbrojit. Po skončení akce podle zpráv zemřeli dva lidé po střelbě neznámých útočníků. Protesty trvají už několik týdnů a Hizballáh odmítá složit zbraně, dokud izraelská vojska zůstávají v Libanonu."
     },
     {
-     "title": "Ukrajina: další kolo jednání po svátcích, Rusko dál útočí",
-     "text": "Podle Zelenského by se další kolo mírových rozhovorů mohlo konat po svátcích v Abú Zabí. Vánoční a novoroční příměří zprostředkované Trumpem se má týkat Černého moře. Při ruském útoku balistickými raketami a drony na střední Ukrajinu zemřel jeden člověk a sedm bylo zraněno."
+     "title": "Izrael: nepokoje v Tel Avivu",
+     "text": "Krajní pravice v Tel Avivu protestovala proti Eisenkotovi. Při nepokojích bylo podle zpráv zraněno 29 policistů. Pokračuje také násilí v Gaze a zásahy na Západním břehu."
     },
     {
-     "title": "Maďarsko zrušilo veto k přístupovým jednáním Ukrajiny s EU",
-     "text": "Po nástupu vlády Pétera Magyara Budapešť zrušila blokaci posledních dvou vyjednávacích okruhů (zemědělství a životní prostředí). Postupuje tím i přístup Moldavska. Konečný vstup do EU ale vyžaduje jednomyslný souhlas všech členských států."
+     "title": "Evropa: protesty ve Francii a v Albánii",
+     "text": "Francie kvůli celostátním protestům nasadila 70 000 policistů. V Tiraně demonstranti zaútočili na ústředí vládní strany. Podle zprávy americké rozvědky je s výbuchem ve srbské továrně na výbušniny, který si vyžádal oběti, spojováno Rusko."
     },
     {
-     "title": "Neštěstí u Lampedusy a sesuv půdy v Peru",
-     "text": "Počet obětí ztroskotání migrantského člunu z Libye na skalách u Lampedusy stoupl na 19. V peruánských Andách zahynulo při sesuvu bahna nejméně 19 lidí."
-    },
-    {
-     "title": "Trump čeká, že se příští rok setká s Kim Čong-unem",
-     "text": "Americký prezident uvedl, že se s vůdcem KLDR pravděpodobně setká někdy během příštího roku. Dánsko mezitím potvrdilo, že zahájilo technické rozhovory s Tálibánem o návratu afghánských žadatelů o azyl."
+     "title": "Napětí mezi Indií a Pákistánem, ebola v Kongu",
+     "text": "Indie a Pákistán si navzájem předvolaly velvyslance kvůli zabití na hranici. Šéf WHO navštívil východ Konga, kde řádí ebola. Koalice vedená Saúdskou Arábií v Jemenu zaútočila na cíle Húsíů v přístavu Ras Isa."
     }
    ]
   },
@@ -68,28 +64,28 @@
    "title": "📈 Ekonomika a trhy",
    "items": [
     {
-     "title": "Wall Street posílila třetí den za sebou (páteční uzávěrka)",
-     "text": "S&P 500 stoupl o 1,46 % na 7 301 bodů, Dow Jones o 1,23 % na 49 575 bodů a Nasdaq o 1,92 % na 24 888 bodů. Za týden přidal S&P 500 zhruba 3,3 % a Nasdaq asi 5,5 %. Šlo o nejlepší třídenní sérii od dubna 2025. Pohyb zesílila čtvrtletní rebalancace indexů a rekordní expirace opcí."
+     "title": "Wall Street v pátek posílila potřetí za sebou (dnes je neděle, burzy zavřené)",
+     "text": "V pátek 18. 12. S&P 500 posílil o 1,46 % na 7 301,33 bodu, Dow Jones o 1,23 % na 49 574,63 bodu a Nasdaq o 1,92 % na 24 888,18 bodu. Za týden Nasdaq přidal asi 5,5 %, S&P 500 3,3 % a Dow 1,2 %. Index nervozity VIX klesl o 14,7 % na 17,39."
     },
     {
-     "title": "Evropské burzy v pátek rostly",
-     "text": "STOXX 600 přidal zhruba 1,1–1,2 % na přibližně 644 bodů, německý DAX asi 1,2 % na zhruba 25 470 bodů a francouzský CAC 40 asi 1 % na 8 154 bodů. Dařilo se hlavně výrobcům čipů."
+     "title": "Odraz trhů po úterním propadu",
+     "text": "S&P 500 v úterý zavřel na 6 893 bodech, nejníže od dubna. Do pátku pak od tohoto dna posílil o 5,9 %. Růst podpořila rekordní expirace opcí a silné technologické akcie."
     },
     {
-     "title": "Micron spadl o 6 % i přes rekordní výsledky",
-     "text": "Akcie Micronu zakončily na 806,37 USD (−6,2 %), během dne ztrácely až kolem 10 %. Firma vykázala rekordní čtvrtletní tržby 63,6 mld. USD a na další čtvrtletí čeká 68 mld. USD. Investory ale znepokojily obavy z vrcholu cyklu a slabší poptávky po pamětech NAND. Goldman akcie povýšil na „koupit“, Wells Fargo je naopak snížil."
+     "title": "Anthropic má tržní hodnotu přes 2 biliony dolarů",
+     "text": "Akcie Anthropicu (ANT) v pátek posílily o 12,78 % před zařazením do indexu Nasdaq-100. Tržní hodnota firmy překonala 2 biliony dolarů."
     },
     {
-     "title": "Centrální banky dál zvyšují sazby",
-     "text": "ECB zvýšila sazby o 0,25 bodu a depozitní sazba je nově 2,75 %. Jako důvod uvedla přetrvávající energetický šok a inflaci na rok 2027 nově odhaduje na 3,1 %. Japonská centrální banka zvedla sazbu na 1,5 %, nejvýš za 31 let, a signalizuje další zvyšování."
+     "title": "Fed tento měsíc zvedl sazby, ropa zdražuje",
+     "text": "Fed 9. prosince jednomyslně zvýšil sazby o 0,25 bodu na pásmo 4,00–4,25 % a naznačil další zvýšení v roce 2027. Ropa Brent za týden zdražila o 6,2 % na 90,01 USD za barel, i když v úterý se dočasně propadla k 82,61 USD."
     },
     {
-     "title": "Bitcoin dnes vyskočil asi o 7 %",
-     "text": "Bitcoin se v sobotu obchodoval kolem 47 200 USD, za 24 hodin si připsal zhruba 7 %. Index strachu a chamtivosti je ale stále na 12 bodech, tedy v pásmu „extrémního strachu“."
+     "title": "Bitcoin pod tlakem, z ETF odtékají peníze",
+     "text": "Bitcoin se na konci týdne obchodoval zhruba za 45 600–46 800 USD. Analytici vidí podporu kolem 45 000 USD a odpor u 50 000–51 000 USD. Ze spotových bitcoinových ETF v prosinci zatím odteklo asi 800 milionů USD, zatímco v listopadu do nich přiteklo rekordních 6,2 miliardy."
     },
     {
-     "title": "Zlato oslabilo, ropa kolem 88–90 USD",
-     "text": "Zlato v pátek kleslo zhruba o 1–1,6 % na přibližně 3 656–3 675 USD za unci, protože posílil dolar a investoři přesouvali peníze do akcií. Ropa Brent se drží kolem 88–90 USD za barel, zdroje se ale neshodují ve směru pátečního pohybu. Na ceny tlačí íránské útoky na tankery."
+     "title": "Tento týden: PCE a vánočně kratší obchodování",
+     "text": "V kalendáři je údaj o příjmech a výdajích domácností včetně inflace PCE. Analytici čekají na amerických trzích kolísavý týden bez výrazného směru, s podporou S&P 500 kolem 7 250 bodů."
     }
    ]
   }
