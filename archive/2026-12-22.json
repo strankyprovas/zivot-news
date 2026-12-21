@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-22",
+ "date_cz": "22.12.2026",
+ "updated_at": "2026-12-22T00:28+01:00",
+ "sections": [
+  {
+   "key": "cr",
+   "title": "🇨🇿 Česká republika",
+   "items": [
+    {
+     "title": "Vláda odvolala šéfa NÚKIB Lukáše Kintra",
+     "text": "Kabinet v pondělí odvolal ředitele kybernetického úřadu, dočasně ho povede náměstek Tomáš Krejčí. Premiér Babiš uvedl, že vláda není spokojená s fungováním úřadu, který kritizoval už po kyberútoku na ministerstvo vnitra. Kintr s odůvodněním nesouhlasí a podle opozice vláda hledá obětního beránka."
+    },
+    {
+     "title": "Armáda pomůže s následky kyberútoku",
+     "text": "Vláda schválila nařízení, které umožní nasadit vojáky při odvracení kybernetického útoku na informační systémy veřejné správy. Obnova po rozsáhlém útoku na ministerstvo vnitra má trvat měsíce."
+    },
+    {
+     "title": "Babiš ukázal koalici návrh financování ČT a ČRo",
+     "text": "Česká televize a Český rozhlas mají místo poplatků dostávat pevnou roční částku. Ta by se zvýšila o 6 %, jakmile součet ročních inflací překročí 6 %. Premiér chce návrh předložit ve druhém čtení a obavy z ohrožení demokracie označil za nesmysl."
+    },
+    {
+     "title": "Regulace cen pohonných hmot skončí s koncem roku",
+     "text": "Vláda od ledna ukončí opatření proti vysokým cenám paliv. Podle ministryně financí Schillerové se situace na trzích stabilizuje, snížení spotřební daně stálo rozpočet asi 7 miliard Kč. V úterý maximální ceny vzrostou: nafta na 40,60 Kč a benzin na 38,97 Kč za litr."
+    },
+    {
+     "title": "Zelenskyj odvolal velvyslance v Česku",
+     "text": "Ukrajinský prezident odvolal Vasyla Zvaryče, který byl velvyslancem v Praze od června 2024, a také velvyslance v Polsku Vasyla Bodnara. Už v srpnu avizoval, že se oba stanou náměstky ministra zahraničí. Nástupce v Praze zatím není znám."
+    },
+    {
+     "title": "Dva mrtví při požáru domu v Palkovicích",
+     "text": "Při ranním požáru rodinného domu na Frýdecko-Místecku zemřeli dvaaosmdesátiletá žena a jednašedesátiletý muž. Příčina požáru se vyšetřuje."
+    }
+   ]
+  },
+  {
+   "key": "svet",
+   "title": "🌍 Svět",
+   "items": [
+    {
+     "title": "Hormuzský průliv: zasaženy další dvě lodě",
+     "text": "Loď na sypký náklad a ropný tanker v průlivu zasáhly neznámé projektily a obě začaly hořet, uvedla britská agentura UKMTO. Íránské revoluční gardy tvrdí, že brzy prolomí americkou námořní blokádu. Podle ministra zahraničí USA Rubia není konec války blíž."
+    },
+    {
+     "title": "Húsíové zaútočili na saúdský přístav Džázán",
+     "text": "Při nedělním zásahu mola zemřel jeden pracovník a dva lidé byli zraněni, provoz přístavu podle úřadů pokračuje. Húsíové hrozí útoky na všechny saúdské přístavy v Rudém moři v odvetě za úder koalice na přístav Ras Isa."
+    },
+    {
+     "title": "Eisenkot se v úterý poprvé sejde s Trumpem",
+     "text": "Izraelský premiér Gadi Eisenkot má v úterý v 17:00 místního času jednat s Donaldem Trumpem na Floridě. Hlavním tématem má být Írán. Doma čelí Eisenkot protivládním demonstracím, které v Tel Avivu přerostly v násilí."
+    },
+    {
+     "title": "Ukrajina schválila nové údery na Rusko, blíží se příměří",
+     "text": "Prezident Zelenskyj v pondělí schválil další dálkové operace proti ruským cílům. Ve čtvrtek 24. prosince má začít první ze tří 48hodinových svátečních příměří. Kyjev navrhoval nepřerušený klid zbraní až do 8. ledna, podle Zelenského ale z Moskvy nepřišel pozitivní signál."
+    },
+    {
+     "title": "V Srbsku zatkli expremiéra Vučeviče",
+     "text": "Policie zadržela bývalého premiéra Miloše Vučeviče a dalších osm lidí. Podezření zahrnuje zneužití pravomoci, praní peněz a daňové úniky, případ se týká peněz města Novi Sad. Exprezident Vučić mluví o politické perzekuci."
+    },
+    {
+     "title": "Kongres USA zpřísnil vývoz čipů do Číny",
+     "text": "Sněmovna reprezentantů schválila zákon o kontrole vývozu pokročilých čipů poměrem 331:0, Senát ho podpořil už v neděli. Zákon mimo jiné vyžaduje ověřování polohy čipů a dává Kongresu možnost blokovat vývozní licence. Bílý dům zatím neřekl, zda ho Trump podepíše."
+    }
+   ]
+  },
+  {
+   "key": "ekonomika",
+   "title": "📈 Ekonomika a trhy",
+   "items": [
+    {
+     "title": "Wall Street rostla čtvrtý den v řadě",
+     "text": "V pondělí 21. 12. S&P 500 posílil o 0,66 % na 7 349,16 bodu, Dow Jones o 0,45 % na 49 799,83 bodu a Nasdaq Composite o 0,52 % na 25 017,28 bodu. Růst táhly velké technologické firmy, hlavně Alphabet."
+    },
+    {
+     "title": "Evropa v zisku, DAX přidal 1,26 %",
+     "text": "Německý DAX zavřel na 25 786,97 bodu, dařilo se hlavně automobilkám. EuroStoxx 50 posílil o 0,65 % na 6 160,26 bodu a italský FTSE MIB o 1,13 %. Pražský index PX ráno rostl o 0,44 % na 2 574,96 bodu, jeho závěrečnou hodnotu se nepodařilo dohledat."
+    },
+    {
+     "title": "Změny v Nasdaq-100: GM vyskočila, Anthropic klesl",
+     "text": "Do indexu vstoupily Anthropic, GM, Hilton, Kimberly-Clark a Medline. Akcie GM posílily o 7,4 % na 91,42 USD. Anthropic během dne ztrácel téměř 12 %, podle jedné ze zpráv ale ztrátu zmírnil na 4,24 % (148,50 USD)."
+    },
+    {
+     "title": "Výrobci čipových zařízení pod tlakem",
+     "text": "Akcie KLA, Applied Materials a Lam Research během dne ztrácely kolem 5 % před hlasováním Sněmovny o omezení prodeje do Číny. Zákon byl následně schválen a míří k prezidentovi."
+    },
+    {
+     "title": "Ropa zdražila, zlato kleslo, výnosy nad 5 %",
+     "text": "Ropa Brent kvůli napětí kolem Íránu přidala asi 0,8 % na zhruba 90,71 USD za barel. Zlato oslabilo přibližně o 1 % k 3 618 USD za unci. Výnos desetiletých amerických dluhopisů poprvé za dva týdny překročil 5 %."
+    },
+    {
+     "title": "Bitcoin spadl pod 45 000 USD",
+     "text": "Bitcoin v pondělí odpoledne ztrácel asi 3 % a obchodoval se kolem 44 950 USD, ether klesal o 3,7 % na zhruba 1 474 USD. Trh tíží slabá poptávka a odliv peněz z ETF. Ve středu investoři čekají na americkou inflaci PCE a HDP za 3. čtvrtletí."
+    }
+   ]
+  }
+ ]
+}
