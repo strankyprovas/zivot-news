@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-23",
+ "date_cz": "23.12.2026",
+ "updated_at": "2026-12-23T22:50+01:00",
+ "sections": [
+  {
+   "key": "cr",
+   "title": "🇨🇿 Česká republika",
+   "items": [
+    {
+     "title": "Zůna: Armáda je schopna nasazení i se současnými kapacitami",
+     "text": "Ministr obrany Jaromír Zůna v rozhovoru s ČTK odmítl tvrzení prezidenta Petra Pavla, že armáda není bojeschopná. Premiér Andrej Babiš už podle něj dostal návrh odpovědi na dopis šéfa NATO Marka Rutteho, obsah ale ministr komentovat nechtěl."
+    },
+    {
+     "title": "Kybernetické síly armády povede Ivan Mahr",
+     "text": "Mahr má od 1. ledna nahradit Radka Haratka v čele velitelství informačních a kybernetických sil. Rozkaz o jeho ustanovení podepsal ministr Zůna v pondělí."
+    },
+    {
+     "title": "V nemocnicích je asi 1000 pacientů s chřipkou a covidem",
+     "text": "V úterý bylo hospitalizováno přes 400 lidí s chřipkou a 570 s covidem. Některé nemocnice omezily návštěvy. Šíření nemocí má pokračovat i během vánočních a novoročních svátků."
+    },
+    {
+     "title": "Na Štědrý den platí výstraha před silným větrem",
+     "text": "Výstraha ČHMÚ se týká Chomutovska, Kadaňska a Podbořanska, a to ve čtvrtek od 3:00 do poledne. Nárazy mají dosahovat asi 70 km/h, na hřebenech Krušných hor až 90 km/h."
+    },
+    {
+     "title": "Obchody mohou mít na Štědrý den otevřeno do 12:00",
+     "text": "Následující dva sváteční dny zůstanou zavřené."
+    }
+   ]
+  },
+  {
+   "key": "svet",
+   "title": "🌍 Svět",
+   "items": [
+    {
+     "title": "Mezi Ruskem a Ukrajinou začalo 48hodinové příměří",
+     "text": "Klid zbraní zprostředkovaný USA platí od středy 22:01 SEČ. Moskva tvrdí, že ho dodržuje, Volodymyr Zelenskyj uvedl, že Ukrajina na případné porušení odpoví. Další dvě 48hodinová příměří jsou plánována na přelom roku a na pravoslavné Vánoce."
+    },
+    {
+     "title": "Ruské údery před příměřím zabily 19 lidí",
+     "text": "Rusko krátce před klidem zbraní zaútočilo mimo jiné na Kyjev a Záporoží, počet 19 obětí vychází z údajů ukrajinských úřadů. V Kyjevě zůstalo podle ČT24 bez elektřiny přes 360 tisíc domácností."
+    },
+    {
+     "title": "Trump po schůzce s Eisenkotem: Žádný okamžitý plán útoku na Írán",
+     "text": "Americký prezident přijal v úterý na Floridě nového izraelského premiéra Gadiho Eisenkota. Jednali o Íránu, Sýrii, Gaze a Libanonu. Eisenkot označil za prioritu zabránit Íránu v získání jaderné zbraně."
+    },
+    {
+     "title": "NYT: USA zrychlují plánování možných úderů na Kubu",
+     "text": "Cílem by podle deníku mohly být kubánské drony, zbraně a protivzdušná obrana. Pentagon chce poslat stovky vojáků na cvičení na základnu Guantánamo a do jejího okolí. Trump zatím konečné rozhodnutí neučinil."
+    },
+    {
+     "title": "Stoupenci Hizballáhu blokovali silnice v Bejrútu",
+     "text": "Blokády omezily i přístup na letiště, armáda později silnice znovu otevřela. V centru města shořel vánoční strom, organizátoři protestů podíl na žhářství odmítli."
+    },
+    {
+     "title": "Zemřel Clint Eastwood",
+     "text": "Oscarový herec a režisér zemřel v úterý 22. prosince ve věku 96 let na svém ranči v kalifornském Carmelu. Podle mluvčí rodiny šlo o přirozenou smrt."
+    }
+   ]
+  },
+  {
+   "key": "ekonomika",
+   "title": "📈 Ekonomika a trhy",
+   "items": [
+    {
+     "title": "Wall Street rostla, Dow Jones je zpět nad 50 000 body",
+     "text": "S&P 500 posílil o 0,82 % na 7 378,44 bodu, Nasdaq Composite o 1,14 % na 25 028,96 bodu a Dow Jones o 0,65 % na 50 106,46 bodu. Nvidia přidala 4,4 % na 140,81 USD a smazala většinu úterní ztráty."
+    },
+    {
+     "title": "USA a Čína prodloužily obchodní příměří o šest měsíců",
+     "text": "Dohoda má nově platit do 10. července 2027, oznámil americký ministr financí Scott Bessent krátce před koncem obchodování. Trump zároveň zatím neřekl, zda podepíše zákon omezující vývoz pokročilých AI čipů do Číny."
+    },
+    {
+     "title": "Evropské akcie rostly pátý den v řadě",
+     "text": "Index STOXX 600 stoupl o 1,00 % na 657,07 bodu, německý DAX o 1,41 % na 26 305,62 bodu a britský FTSE 100 o 0,97 % na 10 907,42 bodu. Dařilo se bankám a zbrojařům, zaostávaly energetické firmy."
+    },
+    {
+     "title": "Pražská burza mírně posílila, koruna oslabila",
+     "text": "Index PX přidal 0,20 % na 2 609,31 bodu, pomohly mu hlavně akcie CSG a VIG. Koruna oslabila o čtyři haléře na 24,48 Kč/EUR a o 12 haléřů na 22,94 Kč/USD."
+    },
+    {
+     "title": "Ropa zlevnila, bitcoin se držel kolem 47 tisíc dolarů",
+     "text": "Brent se podle denního přehledu trhů obchodoval za 90,65 USD a americká WTI za 81,40 USD za barel, americká ropa klesla zhruba o 3,8 %. Zlato stálo přibližně 3 615 USD za unci a bitcoin 47 145 USD."
+    },
+    {
+     "title": "Důvěra v českou ekonomiku v prosinci vzrostla",
+     "text": "Souhrnný indikátor ČSÚ stoupl o 1,9 bodu na 102,1 díky lepší náladě podnikatelů. Důvěra spotřebitelů klesla o 0,8 bodu na 103,7 a zvýšila se inflační očekávání domácností."
+    }
+   ]
+  }
+ ]
+}

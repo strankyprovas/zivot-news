@@ -1,35 +1,31 @@
 {
- "date": "2026-12-22",
- "date_cz": "22.12.2026",
- "updated_at": "2026-12-22T22:49+01:00",
+ "date": "2026-12-23",
+ "date_cz": "23.12.2026",
+ "updated_at": "2026-12-23T22:50+01:00",
  "sections": [
   {
    "key": "cr",
    "title": "🇨🇿 Česká republika",
    "items": [
     {
-     "title": "Juchelka odvolal šéfa Úřadu práce",
-     "text": "Ministr práce Aleš Juchelka (ANO) odvolal generálního ředitele Úřadu práce Romana Chlopčíka, který úřad vedl od února. Resort změnu spojuje se zaváděním superdávky, jejíž výplatu provázejí potíže a zpoždění. Úřad dočasně povede šéfka středočeské pobočky Martina Beránková."
+     "title": "Zůna: Armáda je schopna nasazení i se současnými kapacitami",
+     "text": "Ministr obrany Jaromír Zůna v rozhovoru s ČTK odmítl tvrzení prezidenta Petra Pavla, že armáda není bojeschopná. Premiér Andrej Babiš už podle něj dostal návrh odpovědi na dopis šéfa NATO Marka Rutteho, obsah ale ministr komentovat nechtěl."
     },
     {
-     "title": "Babiš žádá odklad dražeb povolenek ETS2",
-     "text": "Premiér v dopise předsedkyni Evropské komise Ursule von der Leyenové žádá odložení prvních dražeb emisních povolenek ETS2, plánovaných na leden. O budoucnosti systému se má podle něj rozhodnout až po projednání aktualizované studie dopadů. Varuje před růstem cen energií, paliv a zboží."
+     "title": "Kybernetické síly armády povede Ivan Mahr",
+     "text": "Mahr má od 1. ledna nahradit Radka Haratka v čele velitelství informačních a kybernetických sil. Rozkaz o jeho ustanovení podepsal ministr Zůna v pondělí."
     },
     {
-     "title": "Výdaje na obranu zatím na 1,55 % HDP",
-     "text": "Podle údajů ministerstva financí k 20. prosinci šlo letos na obranu 138,6 miliardy korun, tedy 1,55 % HDP. Ministr obrany Jaromír Zůna přesto věří, že se dvouprocentní cíl podaří splnit."
+     "title": "V nemocnicích je asi 1000 pacientů s chřipkou a covidem",
+     "text": "V úterý bylo hospitalizováno přes 400 lidí s chřipkou a 570 s covidem. Některé nemocnice omezily návštěvy. Šíření nemocí má pokračovat i během vánočních a novoročních svátků."
     },
     {
-     "title": "Dozvuky odvolání šéfa NÚKIB",
-     "text": "Vláda v pondělí odvolala ředitele kyberúřadu Lukáše Kintra, dočasně ho nahradí Tomáš Krejčí. Kintr s důvody nesouhlasí a uvádí, že na nedostatečně oddělené sítě vnitra ministry upozorňoval. Opozice krok kritizuje. Vláda zároveň schválila nasazení až 70 vojáků k odstraňování následků kyberútoku na ministerstvo vnitra."
+     "title": "Na Štědrý den platí výstraha před silným větrem",
+     "text": "Výstraha ČHMÚ se týká Chomutovska, Kadaňska a Podbořanska, a to ve čtvrtek od 3:00 do poledne. Nárazy mají dosahovat asi 70 km/h, na hřebenech Krušných hor až 90 km/h."
     },
     {
-     "title": "Paliva od středy zdraží, regulace skončí s rokem",
-     "text": "Cenový strop pro středu 23. prosince je 39,09 Kč za litr benzinu (+12 haléřů) a 40,76 Kč za litr nafty (+16 haléřů). Vláda rozhodla, že regulace cen i snížená spotřební daň z nafty skončí 31. prosince."
-    },
-    {
-     "title": "Otevřel se nový úsek dálnice D35",
-     "text": "Řidiči mohou od úterý využívat nový úsek D35 mezi Džbánovem a Litomyšlí na Svitavsku. Měří 7,6 kilometru."
+     "title": "Obchody mohou mít na Štědrý den otevřeno do 12:00",
+     "text": "Následující dva sváteční dny zůstanou zavřené."
     }
    ]
   },
@@ -38,24 +34,28 @@
    "title": "🌍 Svět",
    "items": [
     {
-     "title": "Írán oznámil útok na americký Patriot v Kuvajtu",
-     "text": "Íránské revoluční gardy uvedly, že odpálily rakety na americký systém Patriot na základně Alí Sálim v Kuvajtu. Označily to za odvetu za údajný americký útok u Džásku na jihu Íránu. Kuvajt útoky odsoudil a hlásil zásahy protivzdušné obrany, výsledek úderu nebyl nezávisle potvrzen."
+     "title": "Mezi Ruskem a Ukrajinou začalo 48hodinové příměří",
+     "text": "Klid zbraní zprostředkovaný USA platí od středy 22:01 SEČ. Moskva tvrdí, že ho dodržuje, Volodymyr Zelenskyj uvedl, že Ukrajina na případné porušení odpoví. Další dvě 48hodinová příměří jsou plánována na přelom roku a na pravoslavné Vánoce."
     },
     {
-     "title": "Írán viní USA z dronového úderu v Iráku",
-     "text": "Pondělní úder na vozidlo v jihoirácké provincii Zíkár zabil tři Íránce a jednoho Iráčana, podle iráckých činitelů velitele milice Katáib Hizballáh. USA se k útoku oficiálně nepřihlásily, nejmenovaní američtí činitelé ho však podle serveru Axios potvrdili. Irácký premiér nařídil vyšetřování."
+     "title": "Ruské údery před příměřím zabily 19 lidí",
+     "text": "Rusko krátce před klidem zbraní zaútočilo mimo jiné na Kyjev a Záporoží, počet 19 obětí vychází z údajů ukrajinských úřadů. V Kyjevě zůstalo podle ČT24 bez elektřiny přes 360 tisíc domácností."
     },
     {
-     "title": "Ruské útoky na Záporoží si vyžádaly mrtvé",
-     "text": "Při ruském útoku na Záporoží zemřelo podle místních záchranářů nejméně šest lidí a další byli zraněni, včetně dítěte. Údaje o počtu obětí se během dne měnily."
+     "title": "Trump po schůzce s Eisenkotem: Žádný okamžitý plán útoku na Írán",
+     "text": "Americký prezident přijal v úterý na Floridě nového izraelského premiéra Gadiho Eisenkota. Jednali o Íránu, Sýrii, Gaze a Libanonu. Eisenkot označil za prioritu zabránit Íránu v získání jaderné zbraně."
     },
     {
-     "title": "Trump přijímá nového izraelského premiéra",
-     "text": "Na úterý bylo naplánováno první osobní setkání Donalda Trumpa s izraelským premiérem Gadim Eisenkotem v Mar-a-Lago na Floridě. Hlavními tématy měly být Írán, Gaza a Sýrie. Výsledky jednání nebyly v době uzávěrky k dispozici."
+     "title": "NYT: USA zrychlují plánování možných úderů na Kubu",
+     "text": "Cílem by podle deníku mohly být kubánské drony, zbraně a protivzdušná obrana. Pentagon chce poslat stovky vojáků na cvičení na základnu Guantánamo a do jejího okolí. Trump zatím konečné rozhodnutí neučinil."
     },
     {
-     "title": "Výbuchy v srbské muniční továrně: už 20 obětí",
-     "text": "Počet obětí explozí z 12. prosince v továrně Prva Iskra v Bariči u Bělehradu stoupl na 20. S vyšetřováním pomáhá tým Eurojustu. EU je znepokojena zprávami o možném ruském podílu, Moskva je odmítá a příčina zatím není oficiálně potvrzena."
+     "title": "Stoupenci Hizballáhu blokovali silnice v Bejrútu",
+     "text": "Blokády omezily i přístup na letiště, armáda později silnice znovu otevřela. V centru města shořel vánoční strom, organizátoři protestů podíl na žhářství odmítli."
+    },
+    {
+     "title": "Zemřel Clint Eastwood",
+     "text": "Oscarový herec a režisér zemřel v úterý 22. prosince ve věku 96 let na svém ranči v kalifornském Carmelu. Podle mluvčí rodiny šlo o přirozenou smrt."
     }
    ]
   },
@@ -64,28 +64,28 @@
    "title": "📈 Ekonomika a trhy",
    "items": [
     {
-     "title": "Wall Street klesla, táhly ji dolů čipy",
-     "text": "S&P 500 ztratil 0,42 % na 7 318,07 bodu a Nasdaq 1,08 % na 24 745,98 bodu, oběma skončila čtyřdenní série růstu. Dow Jones klesl jen o 0,04 % na 49 781,23 bodu. Výnos desetiletých amerických dluhopisů se držel kolem 5 %."
+     "title": "Wall Street rostla, Dow Jones je zpět nad 50 000 body",
+     "text": "S&P 500 posílil o 0,82 % na 7 378,44 bodu, Nasdaq Composite o 1,14 % na 25 028,96 bodu a Dow Jones o 0,65 % na 50 106,46 bodu. Nvidia přidala 4,4 % na 140,81 USD a smazala většinu úterní ztráty."
     },
     {
-     "title": "Kongres zpřísnil vývoz AI čipů, Nvidia oslabila",
-     "text": "Sněmovna v pondělí poměrem 331:0 schválila omezení vývozu pokročilých AI čipů do Číny, předloha míří k Trumpovi. Čína hrozí protiopatřeními. Agentura S&P navíc snížila rating Nvidie, jejíž akcie během obchodování ztrácely přes 4 %. AMD odepisovala kolem 6 %."
+     "title": "USA a Čína prodloužily obchodní příměří o šest měsíců",
+     "text": "Dohoda má nově platit do 10. července 2027, oznámil americký ministr financí Scott Bessent krátce před koncem obchodování. Trump zároveň zatím neřekl, zda podepíše zákon omezující vývoz pokročilých AI čipů do Číny."
     },
     {
-     "title": "Evropské burzy rostly čtvrtý den v řadě",
-     "text": "Index STOXX 600 přidal 0,53 % na 650,54 bodu, německý DAX zhruba 0,6 %, britský FTSE 100 0,45 % a francouzský CAC 40 0,55 %. Pokles čipových firem vyvážily banky a automobilky."
+     "title": "Evropské akcie rostly pátý den v řadě",
+     "text": "Index STOXX 600 stoupl o 1,00 % na 657,07 bodu, německý DAX o 1,41 % na 26 305,62 bodu a britský FTSE 100 o 0,97 % na 10 907,42 bodu. Dařilo se bankám a zbrojařům, zaostávaly energetické firmy."
     },
     {
-     "title": "Pražská burza posílila popáté za sebou",
-     "text": "Index PX vzrostl o 0,57 % na 2 604,07 bodu. Výrazně rostly akcie Doosan Škoda Power, naopak ztrácely Moneta a Primoco UAV."
+     "title": "Pražská burza mírně posílila, koruna oslabila",
+     "text": "Index PX přidal 0,20 % na 2 609,31 bodu, pomohly mu hlavně akcie CSG a VIG. Koruna oslabila o čtyři haléře na 24,48 Kč/EUR a o 12 haléřů na 22,94 Kč/USD."
     },
     {
-     "title": "Ropa zdražila kvůli útokům na Blízkém východě",
-     "text": "Brent se obchodoval zhruba za 93 až 94 dolarů za barel a americká WTI za 84 až 85 dolarů. Ceny zvedly zprávy o útocích na tankery u Hormuzského průlivu a na saúdskou energetickou infrastrukturu."
+     "title": "Ropa zlevnila, bitcoin se držel kolem 47 tisíc dolarů",
+     "text": "Brent se podle denního přehledu trhů obchodoval za 90,65 USD a americká WTI za 81,40 USD za barel, americká ropa klesla zhruba o 3,8 %. Zlato stálo přibližně 3 615 USD za unci a bitcoin 47 145 USD."
     },
     {
-     "title": "Bitcoin kolem 45 300 dolarů, zlato slabší",
-     "text": "Bitcoin se během úterý držel přibližně mezi 45 000 a 45 500 dolary. Zlato během dne ztrácelo 1,1 % na zhruba 3 595 dolarů za unci, nejníže od 25. listopadu."
+     "title": "Důvěra v českou ekonomiku v prosinci vzrostla",
+     "text": "Souhrnný indikátor ČSÚ stoupl o 1,9 bodu na 102,1 díky lepší náladě podnikatelů. Důvěra spotřebitelů klesla o 0,8 bodu na 103,7 a zvýšila se inflační očekávání domácností."
     }
    ]
   }
