@@ -1,31 +1,35 @@
 {
- "date": "2026-12-24",
- "date_cz": "24.12.2026",
- "updated_at": "2026-12-24T22:51+01:00",
+ "date": "2026-12-25",
+ "date_cz": "25.12.2026",
+ "updated_at": "2026-12-25T22:50+01:00",
  "sections": [
   {
    "key": "cr",
    "title": "🇨🇿 Česká republika",
    "items": [
     {
-     "title": "Salmonela v kuřecích řízcích z Penny",
-     "text": "Státní veterinární správa nařídila stáhnout kuřecí prsní řízky z Polska prodávané v Penny kvůli salmonele. Jde o šarži 249 s datem spotřeby 24. 12. 2026, do Česka dorazilo téměř 16 tun. Lidé nemají maso jíst a mohou ho vrátit v prodejně."
+     "title": "Tragický požár v Mořině na Berounsku",
+     "text": "V pátek brzy ráno zachvátil oheň polovinu dvojdomku v Mořině. Hasiči uvnitř našli mrtvého muže, který v domě bydlel. Podle policie mohlo jít o nedbalost nebo technickou závadu, vyšetřování pokračuje."
     },
     {
-     "title": "Vážné nehody na Štědrý den",
-     "text": "Při srážce dvou aut u Rohozné na Chrudimsku se zranili čtyři lidé. U Slaného skončily po střetu dvou aut v nemocnici tři osoby. Na Šumpersku byla po čelním střetu letecky transportována sedmdesátiletá řidička."
+     "title": "Prezident Pavel letos omilostnil čtyři lidi",
+     "text": "Celkem už prezident Petr Pavel prominul 23 trestů. Mezi důvody jeho rozhodnutí patřily zdravotní a sociální okolnosti."
     },
     {
-     "title": "Hasiči zasahovali u požárů",
-     "text": "V Luhačovicích hořel rodinný dům, zlínští hasiči měli během čtvrtka 18 zásahů. V Praze na Vinohradech hasili večer požár adventního věnce."
+     "title": "Novoroční ohňostroje z krajských měst mizí",
+     "text": "Podle Seznam Zpráv chystají z krajských měst novoroční ohňostroj už jen Ústí nad Labem a Zlín. Nově od něj upustila i Jihlava. Ostatní krajská města ho zrušila už dříve."
     },
     {
-     "title": "Vánoce na blátě, sníh jen na horách",
-     "text": "Předpověď na Štědrý den počítala ve většině Česka s deštěm a teplotami zhruba 4 až 9 °C. Nový sníh se čekal hlavně na horách, podle ranní předpovědi 5 až 15 cm."
+     "title": "Větrníky v Javoří překračovaly noční hlukové limity",
+     "text": "Kontroly zjistily, že tři větrné elektrárny v Javoří, části obce Maletín, při provozu bez omezení překračují noční limity hluku. Provozovatel je přepnul do tiššího nočního režimu, obyvatelé si ale dál stěžují na vibrace a hučení."
     },
     {
-     "title": "Dukovany mají souhlas Bruselu (22. 12.)",
-     "text": "Z posledních dnů: Evropská komise schválila státní podporu pro dva nové jaderné bloky v Dukovanech. Zahrnuje zvýhodněnou státní půjčku na stavbu, smlouvu zajišťující stabilní příjmy po dobu 40 let a sdílení rizik."
+     "title": "Laser na žižkovské věži je vypnutý",
+     "text": "Kritizovaný laserový paprsek na žižkovské televizní věži v Praze nesvítí. O jeho budoucnosti se bude teprve jednat."
+    },
+    {
+     "title": "Půlnoční mše u sv. Víta s novými varhanami",
+     "text": "Do katedrály svatého Víta přišly na půlnoční mši stovky lidí. Bohoslužbu vedl arcibiskup Stanislav Přibyl a poprvé při ní zazněly nové varhany, které jsou v chrámu od června."
     }
    ]
   },
@@ -34,28 +38,24 @@
    "title": "🌍 Svět",
    "items": [
     {
-     "title": "Vánoční příměří na Ukrajině provází obvinění z porušování",
-     "text": "Začalo Spojenými státy zprostředkované vánoční příměří, Kyjev i Moskva se ale hned první den obvinily z jeho porušení. Těsně před začátkem zabily ruské údery na Ukrajině nejméně 17 až 20 lidí, údaje médií se liší."
+     "title": "Vánoční příměří na Ukrajině většinou drží",
+     "text": "Kyjev i Moskva hlásí porušování 48hodinového příměří, podle obou stran je ale převážně dodržováno a velké vzdušné útoky ustaly. Zelenskyj chce klid zbraní prodloužit do pravoslavných Vánoc 7. ledna, podle Kremlu se však o prodloužení nejednalo. Připravuje se také výměna zajatců, po 700 na každé straně."
     },
     {
-     "title": "Atentát na pohřbu v Pákistánu",
-     "text": "Sebevražedný útočník zabil na pohřbu v oblasti Bara na severozápadě Pákistánu nejméně 27 lidí, další desítky byly zraněny."
+     "title": "Írán hlásí hořící tankery u Hormuzu, USA to popírají",
+     "text": "Íránské námořnictvo v pátek oznámilo, že další dva tankery najely východně od Hormuzského průlivu na miny a začaly hořet. Celkem jich má být za dva dny 12. Americká armáda to popírá a tvrzení nejsou nezávisle potvrzená."
     },
     {
-     "title": "Útok na tanker u Ománu",
-     "text": "Projektil zasáhl u pobřeží Ománu tanker Al Tarf. Podle Indie jsou tři její námořníci zranění a dva nezvěstní. Omán později uvedl, že zásah utrpěl remorkér připojený k tankeru."
+     "title": "Papež Lev XIV. varoval před riziky umělé inteligence",
+     "text": "Ve vánočním poselství vyzval svět, aby se „probudil“ vůči rizikům umělé inteligence i utrpení ve válkách, mimo jiné na Ukrajině a v Gaze. Technologický pokrok je podle něj přínosný jen tehdy, zůstává-li jeho měřítkem člověk."
     },
     {
-     "title": "Sesuv v Peru má už 64 obětí",
-     "text": "Počet obětí sesuvu půdy v regionu Puno na jihu Peru stoupl podle regionálních úřadů nejméně na 64. Dřívější zprávy uváděly asi 60 nezvěstných. Neštěstí je spojováno s dešti v důsledku jevu El Niño."
+     "title": "Záplavy v Kinshase mají nejméně 115 obětí",
+     "text": "Několikadenní záplavy v hlavním městě Demokratické republiky Kongo zabily nejméně 115 lidí a dalších 12 se pohřešuje. Zasáhly přes 5 600 domácností a poškodily nejméně 10 zdravotnických zařízení. Bilance je předběžná."
     },
     {
-     "title": "USA a Čína prodloužily obchodní příměří",
-     "text": "Washington a Peking prodloužily obchodní příměří o šest měsíců, do 10. července 2027. Trump zároveň ve čtvrtek naznačil, že podepíše zákon zpřísňující vývoz pokročilých AI čipů. Peking zvažuje odvetu."
-    },
-    {
-     "title": "Zemřel Clint Eastwood",
-     "text": "Americký herec a režisér, držitel čtyř Oscarů, zemřel ve věku 96 let ve svém domě v Carmelu. Oznámila to mluvčí rodiny, příčina smrti nebyla zveřejněna."
+     "title": "Čína hrozí odvetou za americký zákon o AI čipech",
+     "text": "Peking obvinil USA ze zneužívání obchodu jako zbraně a slíbil „rozhodná protiopatření“. Trump uvedl, že zákon omezující přístup Číny k pokročilým čipům nebude vetovat a podepíše ho. Podpis zatím potvrzen nebyl."
     }
    ]
   },
@@ -64,28 +64,28 @@
    "title": "📈 Ekonomika a trhy",
    "items": [
     {
-     "title": "Wall Street na Štědrý den rostla",
-     "text": "Ve zkráceném obchodování přidal Dow Jones 0,86 % na 50 539 bodů, S&P 500 0,71 % na 7 431 bodů a Nasdaq 0,63 % na 25 187 bodů. Za celý týden S&P 500 získal 1,78 %. V pátek jsou americké trhy zavřené, obchodovat se bude opět v pondělí 28. prosince."
+     "title": "Wall Street má svátek, ve čtvrtek rostla",
+     "text": "Americké burzy jsou v pátek zavřené a otevřou až v pondělí 28. prosince. Ve čtvrtek S&P 500 přidal 0,71 % na 7 430,93 bodu, Dow Jones 0,86 % na 50 539,15 bodu a Nasdaq 0,63 % na 25 187,15 bodu. Index polovodičových firem PHLX naopak klesl o 0,90 %."
     },
     {
-     "title": "Evropské akcie: německá burza měla zavřeno",
-     "text": "Na Štědrý den se v Německu neobchodovalo a Londýn měl zkrácenou seanci, její závěr se nepodařilo ověřit. Ve středu 23. 12. index STOXX 600 stoupl o 1,00 %, DAX o 1,41 %, CAC 40 o 1,07 % a FTSE 100 o 0,97 %."
+     "title": "Akcie v Tokiu a Šanghaji klesly",
+     "text": "Japonský Nikkei 225 v pátek ztratil 0,61 % na 60 245,04 bodu. Index Shanghai Composite odepsal zhruba 0,7 % na 3 557,74 bodu. Prodloužení obchodního příměří mezi USA a Čínou zastínily chystané restrikce na čipy. Hongkong a Soul měly zavřeno."
     },
     {
-     "title": "Pražská burza za týden posílila",
-     "text": "Index PX ve zkráceném svátečním týdnu vzrostl o 1,78 % a uzavřel ho na 2 609,31 bodu."
+     "title": "Bitcoin krátce překonal 50 000 USD",
+     "text": "Bitcoin se v pátek dostal nad 50 000 USD poprvé zhruba od 10. prosince, později ale podle části zdrojů klesl k 49 450 USD. Na burze Deribit vypršely opce za přibližně 9,6 miliardy USD s vypořádací cenou 49 697 USD."
     },
     {
-     "title": "Ropa se po středečním propadu stabilizovala",
-     "text": "Brent podle dostupné zprávy uzavřel na 90,80 USD za barel (+0,17 %) a WTI na 80,93 USD (−0,44 %). Ve středu Brent klesl o 3,25 USD na 90,65 USD."
+     "title": "SpaceX možná nakoupí čipy Nvidie za 250 miliard USD",
+     "text": "Podle deníku New York Times by SpaceX mohla v roce 2027 koupit AI čipy Nvidie zhruba za 250 miliard USD. Ani jedna firma to nepotvrdila. Akcie Nvidie ve čtvrtek stouply o 0,72 % na 141,83 USD."
     },
     {
-     "title": "Bitcoin se vrátil k 50 000 USD",
-     "text": "Bitcoin se po středečním poklesu pod 47 000 USD zotavil a během dne se pohyboval zhruba mezi 48 000 a 50 000 USD. Na 25. prosince připadá expirace bitcoinových opcí v objemu asi 9 miliard USD."
+     "title": "Zlato nad 3 600 USD, ropa pod tlakem",
+     "text": "Podle pátečního přehledu Mitrade rostlo zlato druhý den v řadě a obchodovalo se kolem 3 637 USD za unci. Americká ropa WTI se držela nad 80 USD za barel. Ceny ropy tlačilo dolů zmírnění obav z eskalace na Blízkém východě."
     },
     {
-     "title": "Zlato mírně rostlo",
-     "text": "Zlato začalo den kolem 3 624 USD za unci a v průběhu obchodování se dostalo přibližně na 3 658 USD. Závěrečnou cenu se nepodařilo ověřit."
+     "title": "ČNB nechala sazby na 4 % (17. 12.)",
+     "text": "Z posledních dnů: bankovní rada na posledním letošním zasedání jednomyslně ponechala základní sazbu na 4,00 %, po listopadovém zvýšení o čtvrt procentního bodu. Inflace byla v listopadu 2,4 %, rizika ale ČNB dál považuje za proinflační. Koruna se pohybovala kolem 24,50 Kč za euro."
     }
    ]
   }

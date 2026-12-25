@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-25",
+ "date_cz": "25.12.2026",
+ "updated_at": "2026-12-25T22:50+01:00",
+ "sections": [
+  {
+   "key": "cr",
+   "title": "🇨🇿 Česká republika",
+   "items": [
+    {
+     "title": "Tragický požár v Mořině na Berounsku",
+     "text": "V pátek brzy ráno zachvátil oheň polovinu dvojdomku v Mořině. Hasiči uvnitř našli mrtvého muže, který v domě bydlel. Podle policie mohlo jít o nedbalost nebo technickou závadu, vyšetřování pokračuje."
+    },
+    {
+     "title": "Prezident Pavel letos omilostnil čtyři lidi",
+     "text": "Celkem už prezident Petr Pavel prominul 23 trestů. Mezi důvody jeho rozhodnutí patřily zdravotní a sociální okolnosti."
+    },
+    {
+     "title": "Novoroční ohňostroje z krajských měst mizí",
+     "text": "Podle Seznam Zpráv chystají z krajských měst novoroční ohňostroj už jen Ústí nad Labem a Zlín. Nově od něj upustila i Jihlava. Ostatní krajská města ho zrušila už dříve."
+    },
+    {
+     "title": "Větrníky v Javoří překračovaly noční hlukové limity",
+     "text": "Kontroly zjistily, že tři větrné elektrárny v Javoří, části obce Maletín, při provozu bez omezení překračují noční limity hluku. Provozovatel je přepnul do tiššího nočního režimu, obyvatelé si ale dál stěžují na vibrace a hučení."
+    },
+    {
+     "title": "Laser na žižkovské věži je vypnutý",
+     "text": "Kritizovaný laserový paprsek na žižkovské televizní věži v Praze nesvítí. O jeho budoucnosti se bude teprve jednat."
+    },
+    {
+     "title": "Půlnoční mše u sv. Víta s novými varhanami",
+     "text": "Do katedrály svatého Víta přišly na půlnoční mši stovky lidí. Bohoslužbu vedl arcibiskup Stanislav Přibyl a poprvé při ní zazněly nové varhany, které jsou v chrámu od června."
+    }
+   ]
+  },
+  {
+   "key": "svet",
+   "title": "🌍 Svět",
+   "items": [
+    {
+     "title": "Vánoční příměří na Ukrajině většinou drží",
+     "text": "Kyjev i Moskva hlásí porušování 48hodinového příměří, podle obou stran je ale převážně dodržováno a velké vzdušné útoky ustaly. Zelenskyj chce klid zbraní prodloužit do pravoslavných Vánoc 7. ledna, podle Kremlu se však o prodloužení nejednalo. Připravuje se také výměna zajatců, po 700 na každé straně."
+    },
+    {
+     "title": "Írán hlásí hořící tankery u Hormuzu, USA to popírají",
+     "text": "Íránské námořnictvo v pátek oznámilo, že další dva tankery najely východně od Hormuzského průlivu na miny a začaly hořet. Celkem jich má být za dva dny 12. Americká armáda to popírá a tvrzení nejsou nezávisle potvrzená."
+    },
+    {
+     "title": "Papež Lev XIV. varoval před riziky umělé inteligence",
+     "text": "Ve vánočním poselství vyzval svět, aby se „probudil“ vůči rizikům umělé inteligence i utrpení ve válkách, mimo jiné na Ukrajině a v Gaze. Technologický pokrok je podle něj přínosný jen tehdy, zůstává-li jeho měřítkem člověk."
+    },
+    {
+     "title": "Záplavy v Kinshase mají nejméně 115 obětí",
+     "text": "Několikadenní záplavy v hlavním městě Demokratické republiky Kongo zabily nejméně 115 lidí a dalších 12 se pohřešuje. Zasáhly přes 5 600 domácností a poškodily nejméně 10 zdravotnických zařízení. Bilance je předběžná."
+    },
+    {
+     "title": "Čína hrozí odvetou za americký zákon o AI čipech",
+     "text": "Peking obvinil USA ze zneužívání obchodu jako zbraně a slíbil „rozhodná protiopatření“. Trump uvedl, že zákon omezující přístup Číny k pokročilým čipům nebude vetovat a podepíše ho. Podpis zatím potvrzen nebyl."
+    }
+   ]
+  },
+  {
+   "key": "ekonomika",
+   "title": "📈 Ekonomika a trhy",
+   "items": [
+    {
+     "title": "Wall Street má svátek, ve čtvrtek rostla",
+     "text": "Americké burzy jsou v pátek zavřené a otevřou až v pondělí 28. prosince. Ve čtvrtek S&P 500 přidal 0,71 % na 7 430,93 bodu, Dow Jones 0,86 % na 50 539,15 bodu a Nasdaq 0,63 % na 25 187,15 bodu. Index polovodičových firem PHLX naopak klesl o 0,90 %."
+    },
+    {
+     "title": "Akcie v Tokiu a Šanghaji klesly",
+     "text": "Japonský Nikkei 225 v pátek ztratil 0,61 % na 60 245,04 bodu. Index Shanghai Composite odepsal zhruba 0,7 % na 3 557,74 bodu. Prodloužení obchodního příměří mezi USA a Čínou zastínily chystané restrikce na čipy. Hongkong a Soul měly zavřeno."
+    },
+    {
+     "title": "Bitcoin krátce překonal 50 000 USD",
+     "text": "Bitcoin se v pátek dostal nad 50 000 USD poprvé zhruba od 10. prosince, později ale podle části zdrojů klesl k 49 450 USD. Na burze Deribit vypršely opce za přibližně 9,6 miliardy USD s vypořádací cenou 49 697 USD."
+    },
+    {
+     "title": "SpaceX možná nakoupí čipy Nvidie za 250 miliard USD",
+     "text": "Podle deníku New York Times by SpaceX mohla v roce 2027 koupit AI čipy Nvidie zhruba za 250 miliard USD. Ani jedna firma to nepotvrdila. Akcie Nvidie ve čtvrtek stouply o 0,72 % na 141,83 USD."
+    },
+    {
+     "title": "Zlato nad 3 600 USD, ropa pod tlakem",
+     "text": "Podle pátečního přehledu Mitrade rostlo zlato druhý den v řadě a obchodovalo se kolem 3 637 USD za unci. Americká ropa WTI se držela nad 80 USD za barel. Ceny ropy tlačilo dolů zmírnění obav z eskalace na Blízkém východě."
+    },
+    {
+     "title": "ČNB nechala sazby na 4 % (17. 12.)",
+     "text": "Z posledních dnů: bankovní rada na posledním letošním zasedání jednomyslně ponechala základní sazbu na 4,00 %, po listopadovém zvýšení o čtvrt procentního bodu. Inflace byla v listopadu 2,4 %, rizika ale ČNB dál považuje za proinflační. Koruna se pohybovala kolem 24,50 Kč za euro."
+    }
+   ]
+  }
+ ]
+}
