@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-26",
+ "date_cz": "26.12.2026",
+ "updated_at": "2026-12-26T21:39+01:00",
+ "sections": [
+  {
+   "key": "cr",
+   "title": "🇨🇿 Česká republika",
+   "items": [
+    {
+     "title": "Útok nožem v Žatci: obvinění z pokusu o vraždu",
+     "text": "Policie obvinila 37letého muže, který měl v pátek kolem druhé hodiny ráno v Žatci pobodat muže a ženu. Oba skončili v nemocnici, motiv zatím není znám. Muži hrozí až 20 let vězení nebo výjimečný trest. Policie odmítla spekulace, že jde o cizince."
+    },
+    {
+     "title": "Hledaný podvodník přijel na Vánoce za rodiči, policie ho zadržela",
+     "text": "Kriminalisté muže zadrželi v pátek v bytě jeho rodičů v Praze 9 po návratu z Polska. Přes falešný web napodobující Portál občana měl lidi připravit asi o 600 000 Kč. Je obviněn z podvodu a praní špinavých peněz, hrozí mu až šest let vězení."
+    },
+    {
+     "title": "Vražda ve Starém Plzenci na Štědrý den",
+     "text": "Z posledních dnů: policie obvinila z vraždy muže, který měl na Štědrý den ve Starém Plzenci bodnout nožem jiného muže. Napadený zranění podlehl. Test na drogy byl u obviněného pozitivní."
+    },
+    {
+     "title": "Otužilci se v Praze ponořili do Vltavy",
+     "text": "V sobotu se u Slovanského ostrova konal 80. ročník Memoriálu Alfreda Nikodéma. Zúčastnilo se ho přes 300 otužilců, voda měla necelých 5 °C."
+    },
+    {
+     "title": "Hokejová dvacítka zahájila mistrovství světa s Norskem",
+     "text": "Čeští junioři nastoupili v sobotu v 19:00 v Edmontonu k úvodnímu zápasu MS do 20 let. Podle průběžného zpravodajství ve třetí třetině jasně vedli, konečný výsledek se ale nepodařilo ověřit."
+    }
+   ]
+  },
+  {
+   "key": "svet",
+   "title": "🌍 Svět",
+   "items": [
+    {
+     "title": "Rusko po konci vánočního příměří udeřilo na Kyjev",
+     "text": "Ruské rakety krátce po vypršení příměří zasáhly kyjevskou elektrárnu. Podle Zelenského jsou tři městské části zcela bez vody a přes 3 000 bytových domů bez tepla. Ukrajinské úřady hlásí při útocích na zemi nejméně čtyři mrtvé a 22 zraněných. Kyjev tvrdí, že Rusko použilo i severokorejské balistické rakety."
+    },
+    {
+     "title": "Trosky húsíjské rakety zabily v Rijádu dvě ženy",
+     "text": "Saúdská protivzdušná obrana sestřelila nad Rijádem střelu s plochou dráhou letu. Trosky zabily Egypťanku a Syřanku a zranily 24 lidí. Předcházely tomu páteční saúdské údery na jemenský ropný přístav Rás Ísa, které si podle húsíjských médií vyžádaly nejméně jednoho mrtvého a 10 zraněných."
+    },
+    {
+     "title": "U Kuby byla spatřena americká válečná loď",
+     "text": "Agentura Reuters ověřila video z 24. prosince, na kterém je loď USS Hershel „Woody“ Williams asi 12 km od kubánského pobřeží. Trump uvedl, že o případné vojenské operaci rozhodne v příštích týdnech. Účel plavby americká armáda nevysvětlila."
+    },
+    {
+     "title": "Ebola v Kongu má už přes 7 000 obětí",
+     "text": "Podle sobotních údajů ministerstva zdravotnictví zemřelo v Demokratické republice Kongo 7 021 lidí z 13 946 potvrzených případů. Jde o druhou nejsmrtelnější epidemii eboly v historii. Na druh viru Bundibugyo neexistuje schválená vakcína a zásah komplikuje násilí na východě země."
+    },
+    {
+     "title": "Boko Haram zabil v Čadu 56 vojáků",
+     "text": "Ozbrojenci ve čtvrtek přepadli vojenskou hlídku v oblasti Čadského jezera. Podle armády zemřelo 56 vojáků a 145 jich bylo zraněno. Na straně útočníků mělo padnout přes 200 lidí."
+    },
+    {
+     "title": "Írán hlásí další dva tankery na minách v Hormuzu",
+     "text": "Námořnictvo íránských revolučních gard v sobotu oznámilo, že v západní části průlivu najely na miny a začaly hořet dva ropné tankery. Nezávislé potvrzení chybí. Americký ministr financí Bessent už dříve označil podobná íránská tvrzení za lež."
+    }
+   ]
+  },
+  {
+   "key": "ekonomika",
+   "title": "📈 Ekonomika a trhy",
+   "items": [
+    {
+     "title": "Burzy mají zavřeno, Wall Street má za sebou růstový týden",
+     "text": "V sobotu se na hlavních burzách neobchoduje, americké trhy otevřou v pondělí 28. prosince. Při posledním obchodování 24. prosince S&P 500 přidal 0,71 % na 7 430,93 bodu, Dow Jones 0,86 % na 50 539,15 bodu a Nasdaq 0,63 % na 25 187,15 bodu. Za týden Dow vzrostl zhruba o 1,9 %, S&P 500 o 1,8 % a Nasdaq o 1,2 %."
+    },
+    {
+     "title": "Bitcoin klesl zpět k 49 000 USD",
+     "text": "Bitcoin se v sobotu obchodoval zhruba mezi 48 900 a 49 300 USD, odpoledne byl za 24 hodin asi o 1 % níž. Ustoupil tak z pátečního maxima 50 681 USD na burze Coinbase. Za sedm dní přidává 4,7 %, od začátku prosince ale ztrácí kolem 17 %."
+    },
+    {
+     "title": "Ropa Brent zůstává nad 90 USD",
+     "text": "Při posledním obchodování 24. prosince Brent uzavřel na 90,80 USD za barel (+0,17 %) a americká WTI na 80,93 USD (−0,44 %). Trh dál sleduje napětí kolem Hormuzského průlivu."
+    },
+    {
+     "title": "Zlato se drží u 3 637 USD za unci",
+     "text": "Zlato se ve svátečně slabém obchodování téměř nezměnilo a drží se kolem 3 637 USD za unci. Podle analýzy výkonnosti aktiv za rok 2026 letos ztratilo asi 15 %, zatímco ropa s růstem kolem 41,6 % patřila k nejvýnosnějším."
+    },
+    {
+     "title": "Zákon o AI čipech čeká na Trumpův podpis",
+     "text": "Trump uvedl, že zákon omezující vývoz pokročilých AI čipů podepíše, přestože podle něj může způsobit řadu problémů. Podpis zatím potvrzen není. Norma by se dotkla i čipů Nvidia Blackwell a Čína pro případ jejího přijetí slíbila rozhodná protiopatření."
+    }
+   ]
+  }
+ ]
+}

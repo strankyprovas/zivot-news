@@ -1,35 +1,31 @@
 {
- "date": "2026-12-25",
- "date_cz": "25.12.2026",
- "updated_at": "2026-12-25T22:50+01:00",
+ "date": "2026-12-26",
+ "date_cz": "26.12.2026",
+ "updated_at": "2026-12-26T21:39+01:00",
  "sections": [
   {
    "key": "cr",
    "title": "🇨🇿 Česká republika",
    "items": [
     {
-     "title": "Tragický požár v Mořině na Berounsku",
-     "text": "V pátek brzy ráno zachvátil oheň polovinu dvojdomku v Mořině. Hasiči uvnitř našli mrtvého muže, který v domě bydlel. Podle policie mohlo jít o nedbalost nebo technickou závadu, vyšetřování pokračuje."
+     "title": "Útok nožem v Žatci: obvinění z pokusu o vraždu",
+     "text": "Policie obvinila 37letého muže, který měl v pátek kolem druhé hodiny ráno v Žatci pobodat muže a ženu. Oba skončili v nemocnici, motiv zatím není znám. Muži hrozí až 20 let vězení nebo výjimečný trest. Policie odmítla spekulace, že jde o cizince."
     },
     {
-     "title": "Prezident Pavel letos omilostnil čtyři lidi",
-     "text": "Celkem už prezident Petr Pavel prominul 23 trestů. Mezi důvody jeho rozhodnutí patřily zdravotní a sociální okolnosti."
+     "title": "Hledaný podvodník přijel na Vánoce za rodiči, policie ho zadržela",
+     "text": "Kriminalisté muže zadrželi v pátek v bytě jeho rodičů v Praze 9 po návratu z Polska. Přes falešný web napodobující Portál občana měl lidi připravit asi o 600 000 Kč. Je obviněn z podvodu a praní špinavých peněz, hrozí mu až šest let vězení."
     },
     {
-     "title": "Novoroční ohňostroje z krajských měst mizí",
-     "text": "Podle Seznam Zpráv chystají z krajských měst novoroční ohňostroj už jen Ústí nad Labem a Zlín. Nově od něj upustila i Jihlava. Ostatní krajská města ho zrušila už dříve."
+     "title": "Vražda ve Starém Plzenci na Štědrý den",
+     "text": "Z posledních dnů: policie obvinila z vraždy muže, který měl na Štědrý den ve Starém Plzenci bodnout nožem jiného muže. Napadený zranění podlehl. Test na drogy byl u obviněného pozitivní."
     },
     {
-     "title": "Větrníky v Javoří překračovaly noční hlukové limity",
-     "text": "Kontroly zjistily, že tři větrné elektrárny v Javoří, části obce Maletín, při provozu bez omezení překračují noční limity hluku. Provozovatel je přepnul do tiššího nočního režimu, obyvatelé si ale dál stěžují na vibrace a hučení."
+     "title": "Otužilci se v Praze ponořili do Vltavy",
+     "text": "V sobotu se u Slovanského ostrova konal 80. ročník Memoriálu Alfreda Nikodéma. Zúčastnilo se ho přes 300 otužilců, voda měla necelých 5 °C."
     },
     {
-     "title": "Laser na žižkovské věži je vypnutý",
-     "text": "Kritizovaný laserový paprsek na žižkovské televizní věži v Praze nesvítí. O jeho budoucnosti se bude teprve jednat."
-    },
-    {
-     "title": "Půlnoční mše u sv. Víta s novými varhanami",
-     "text": "Do katedrály svatého Víta přišly na půlnoční mši stovky lidí. Bohoslužbu vedl arcibiskup Stanislav Přibyl a poprvé při ní zazněly nové varhany, které jsou v chrámu od června."
+     "title": "Hokejová dvacítka zahájila mistrovství světa s Norskem",
+     "text": "Čeští junioři nastoupili v sobotu v 19:00 v Edmontonu k úvodnímu zápasu MS do 20 let. Podle průběžného zpravodajství ve třetí třetině jasně vedli, konečný výsledek se ale nepodařilo ověřit."
     }
    ]
   },
@@ -38,24 +34,28 @@
    "title": "🌍 Svět",
    "items": [
     {
-     "title": "Vánoční příměří na Ukrajině většinou drží",
-     "text": "Kyjev i Moskva hlásí porušování 48hodinového příměří, podle obou stran je ale převážně dodržováno a velké vzdušné útoky ustaly. Zelenskyj chce klid zbraní prodloužit do pravoslavných Vánoc 7. ledna, podle Kremlu se však o prodloužení nejednalo. Připravuje se také výměna zajatců, po 700 na každé straně."
+     "title": "Rusko po konci vánočního příměří udeřilo na Kyjev",
+     "text": "Ruské rakety krátce po vypršení příměří zasáhly kyjevskou elektrárnu. Podle Zelenského jsou tři městské části zcela bez vody a přes 3 000 bytových domů bez tepla. Ukrajinské úřady hlásí při útocích na zemi nejméně čtyři mrtvé a 22 zraněných. Kyjev tvrdí, že Rusko použilo i severokorejské balistické rakety."
     },
     {
-     "title": "Írán hlásí hořící tankery u Hormuzu, USA to popírají",
-     "text": "Íránské námořnictvo v pátek oznámilo, že další dva tankery najely východně od Hormuzského průlivu na miny a začaly hořet. Celkem jich má být za dva dny 12. Americká armáda to popírá a tvrzení nejsou nezávisle potvrzená."
+     "title": "Trosky húsíjské rakety zabily v Rijádu dvě ženy",
+     "text": "Saúdská protivzdušná obrana sestřelila nad Rijádem střelu s plochou dráhou letu. Trosky zabily Egypťanku a Syřanku a zranily 24 lidí. Předcházely tomu páteční saúdské údery na jemenský ropný přístav Rás Ísa, které si podle húsíjských médií vyžádaly nejméně jednoho mrtvého a 10 zraněných."
     },
     {
-     "title": "Papež Lev XIV. varoval před riziky umělé inteligence",
-     "text": "Ve vánočním poselství vyzval svět, aby se „probudil“ vůči rizikům umělé inteligence i utrpení ve válkách, mimo jiné na Ukrajině a v Gaze. Technologický pokrok je podle něj přínosný jen tehdy, zůstává-li jeho měřítkem člověk."
+     "title": "U Kuby byla spatřena americká válečná loď",
+     "text": "Agentura Reuters ověřila video z 24. prosince, na kterém je loď USS Hershel „Woody“ Williams asi 12 km od kubánského pobřeží. Trump uvedl, že o případné vojenské operaci rozhodne v příštích týdnech. Účel plavby americká armáda nevysvětlila."
     },
     {
-     "title": "Záplavy v Kinshase mají nejméně 115 obětí",
-     "text": "Několikadenní záplavy v hlavním městě Demokratické republiky Kongo zabily nejméně 115 lidí a dalších 12 se pohřešuje. Zasáhly přes 5 600 domácností a poškodily nejméně 10 zdravotnických zařízení. Bilance je předběžná."
+     "title": "Ebola v Kongu má už přes 7 000 obětí",
+     "text": "Podle sobotních údajů ministerstva zdravotnictví zemřelo v Demokratické republice Kongo 7 021 lidí z 13 946 potvrzených případů. Jde o druhou nejsmrtelnější epidemii eboly v historii. Na druh viru Bundibugyo neexistuje schválená vakcína a zásah komplikuje násilí na východě země."
     },
     {
-     "title": "Čína hrozí odvetou za americký zákon o AI čipech",
-     "text": "Peking obvinil USA ze zneužívání obchodu jako zbraně a slíbil „rozhodná protiopatření“. Trump uvedl, že zákon omezující přístup Číny k pokročilým čipům nebude vetovat a podepíše ho. Podpis zatím potvrzen nebyl."
+     "title": "Boko Haram zabil v Čadu 56 vojáků",
+     "text": "Ozbrojenci ve čtvrtek přepadli vojenskou hlídku v oblasti Čadského jezera. Podle armády zemřelo 56 vojáků a 145 jich bylo zraněno. Na straně útočníků mělo padnout přes 200 lidí."
+    },
+    {
+     "title": "Írán hlásí další dva tankery na minách v Hormuzu",
+     "text": "Námořnictvo íránských revolučních gard v sobotu oznámilo, že v západní části průlivu najely na miny a začaly hořet dva ropné tankery. Nezávislé potvrzení chybí. Americký ministr financí Bessent už dříve označil podobná íránská tvrzení za lež."
     }
    ]
   },
@@ -64,28 +64,24 @@
    "title": "📈 Ekonomika a trhy",
    "items": [
     {
-     "title": "Wall Street má svátek, ve čtvrtek rostla",
-     "text": "Americké burzy jsou v pátek zavřené a otevřou až v pondělí 28. prosince. Ve čtvrtek S&P 500 přidal 0,71 % na 7 430,93 bodu, Dow Jones 0,86 % na 50 539,15 bodu a Nasdaq 0,63 % na 25 187,15 bodu. Index polovodičových firem PHLX naopak klesl o 0,90 %."
+     "title": "Burzy mají zavřeno, Wall Street má za sebou růstový týden",
+     "text": "V sobotu se na hlavních burzách neobchoduje, americké trhy otevřou v pondělí 28. prosince. Při posledním obchodování 24. prosince S&P 500 přidal 0,71 % na 7 430,93 bodu, Dow Jones 0,86 % na 50 539,15 bodu a Nasdaq 0,63 % na 25 187,15 bodu. Za týden Dow vzrostl zhruba o 1,9 %, S&P 500 o 1,8 % a Nasdaq o 1,2 %."
     },
     {
-     "title": "Akcie v Tokiu a Šanghaji klesly",
-     "text": "Japonský Nikkei 225 v pátek ztratil 0,61 % na 60 245,04 bodu. Index Shanghai Composite odepsal zhruba 0,7 % na 3 557,74 bodu. Prodloužení obchodního příměří mezi USA a Čínou zastínily chystané restrikce na čipy. Hongkong a Soul měly zavřeno."
+     "title": "Bitcoin klesl zpět k 49 000 USD",
+     "text": "Bitcoin se v sobotu obchodoval zhruba mezi 48 900 a 49 300 USD, odpoledne byl za 24 hodin asi o 1 % níž. Ustoupil tak z pátečního maxima 50 681 USD na burze Coinbase. Za sedm dní přidává 4,7 %, od začátku prosince ale ztrácí kolem 17 %."
     },
     {
-     "title": "Bitcoin krátce překonal 50 000 USD",
-     "text": "Bitcoin se v pátek dostal nad 50 000 USD poprvé zhruba od 10. prosince, později ale podle části zdrojů klesl k 49 450 USD. Na burze Deribit vypršely opce za přibližně 9,6 miliardy USD s vypořádací cenou 49 697 USD."
+     "title": "Ropa Brent zůstává nad 90 USD",
+     "text": "Při posledním obchodování 24. prosince Brent uzavřel na 90,80 USD za barel (+0,17 %) a americká WTI na 80,93 USD (−0,44 %). Trh dál sleduje napětí kolem Hormuzského průlivu."
     },
     {
-     "title": "SpaceX možná nakoupí čipy Nvidie za 250 miliard USD",
-     "text": "Podle deníku New York Times by SpaceX mohla v roce 2027 koupit AI čipy Nvidie zhruba za 250 miliard USD. Ani jedna firma to nepotvrdila. Akcie Nvidie ve čtvrtek stouply o 0,72 % na 141,83 USD."
+     "title": "Zlato se drží u 3 637 USD za unci",
+     "text": "Zlato se ve svátečně slabém obchodování téměř nezměnilo a drží se kolem 3 637 USD za unci. Podle analýzy výkonnosti aktiv za rok 2026 letos ztratilo asi 15 %, zatímco ropa s růstem kolem 41,6 % patřila k nejvýnosnějším."
     },
     {
-     "title": "Zlato nad 3 600 USD, ropa pod tlakem",
-     "text": "Podle pátečního přehledu Mitrade rostlo zlato druhý den v řadě a obchodovalo se kolem 3 637 USD za unci. Americká ropa WTI se držela nad 80 USD za barel. Ceny ropy tlačilo dolů zmírnění obav z eskalace na Blízkém východě."
-    },
-    {
-     "title": "ČNB nechala sazby na 4 % (17. 12.)",
-     "text": "Z posledních dnů: bankovní rada na posledním letošním zasedání jednomyslně ponechala základní sazbu na 4,00 %, po listopadovém zvýšení o čtvrt procentního bodu. Inflace byla v listopadu 2,4 %, rizika ale ČNB dál považuje za proinflační. Koruna se pohybovala kolem 24,50 Kč za euro."
+     "title": "Zákon o AI čipech čeká na Trumpův podpis",
+     "text": "Trump uvedl, že zákon omezující vývoz pokročilých AI čipů podepíše, přestože podle něj může způsobit řadu problémů. Podpis zatím potvrzen není. Norma by se dotkla i čipů Nvidia Blackwell a Čína pro případ jejího přijetí slíbila rozhodná protiopatření."
     }
    ]
   }
