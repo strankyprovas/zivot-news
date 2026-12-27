@@ -1,31 +1,31 @@
 {
- "date": "2026-12-26",
- "date_cz": "26.12.2026",
- "updated_at": "2026-12-26T21:39+01:00",
+ "date": "2026-12-27",
+ "date_cz": "27.12.2026",
+ "updated_at": "2026-12-27T22:16+01:00",
  "sections": [
   {
    "key": "cr",
    "title": "🇨🇿 Česká republika",
    "items": [
     {
-     "title": "Útok nožem v Žatci: obvinění z pokusu o vraždu",
-     "text": "Policie obvinila 37letého muže, který měl v pátek kolem druhé hodiny ráno v Žatci pobodat muže a ženu. Oba skončili v nemocnici, motiv zatím není znám. Muži hrozí až 20 let vězení nebo výjimečný trest. Policie odmítla spekulace, že jde o cizince."
+     "title": "Opozice kritizuje Babišův vánoční projev",
+     "text": "Premiér Andrej Babiš v sobotním projevu mluvil o „solidárním balíčku“, kterým mají přispět ti, kdo vydělávají na krizích. Vláda ho chce představit v lednu, zvažují se sektorové daně pro banky, energetiky a zbrojovky. Opozice projevu vytýká chybějící sebereflexi, Zdeněk Hřib (Piráti) ho přirovnal k projevům Milouše Jakeše."
     },
     {
-     "title": "Hledaný podvodník přijel na Vánoce za rodiči, policie ho zadržela",
-     "text": "Kriminalisté muže zadrželi v pátek v bytě jeho rodičů v Praze 9 po návratu z Polska. Přes falešný web napodobující Portál občana měl lidi připravit asi o 600 000 Kč. Je obviněn z podvodu a praní špinavých peněz, hrozí mu až šest let vězení."
+     "title": "Výstraha: na severu napadne až 15 cm sněhu",
+     "text": "ČHMÚ varuje před sněžením v pohraničí Libereckého a Královéhradeckého kraje od pondělí 5:00. Napadnout může až 15 cm, na hřebenech Krkonoš až 25 cm. Řidiči mají počítat se zhoršenou sjízdností a dohledností."
     },
     {
-     "title": "Vražda ve Starém Plzenci na Štědrý den",
-     "text": "Z posledních dnů: policie obvinila z vraždy muže, který měl na Štědrý den ve Starém Plzenci bodnout nožem jiného muže. Napadený zranění podlehl. Test na drogy byl u obviněného pozitivní."
+     "title": "Hasiči měli klidnější Vánoce než loni",
+     "text": "Od 24. do 26. prosince hasiči podle předběžných údajů řešili 1092 událostí, loni to bylo 1172. Požárů bylo 125, nejméně za tři roky, jeden člověk při nich zemřel."
     },
     {
-     "title": "Otužilci se v Praze ponořili do Vltavy",
-     "text": "V sobotu se u Slovanského ostrova konal 80. ročník Memoriálu Alfreda Nikodéma. Zúčastnilo se ho přes 300 otužilců, voda měla necelých 5 °C."
+     "title": "Útok nožem v Žatci: podezřelý je ve vazbě",
+     "text": "Soud poslal do vazby 37letého muže, který podle policie v pátek v Žatci zranil nožem muže a ženu. Za pokus o vraždu mu hrozí až 18 let vězení."
     },
     {
-     "title": "Hokejová dvacítka zahájila mistrovství světa s Norskem",
-     "text": "Čeští junioři nastoupili v sobotu v 19:00 v Edmontonu k úvodnímu zápasu MS do 20 let. Podle průběžného zpravodajství ve třetí třetině jasně vedli, konečný výsledek se ale nepodařilo ověřit."
+     "title": "Obvinění z vraždy ve Starém Plzenci",
+     "text": "Policie obvinila z vraždy 34letého muže, který měl na Štědrý den po hádce smrtelně pobodat jiného muže."
     }
    ]
   },
@@ -34,28 +34,28 @@
    "title": "🌍 Svět",
    "items": [
     {
+     "title": "Izrael zabil vojenského velitele Hizballáhu",
+     "text": "Hizballáh v neděli potvrdil smrt velitele známého jako Abú Ísá při izraelském úderu jižně od Bejrútu a varoval před „nebezpečnými následky“. Izrael poté podnikl další údery v údolí Bikáa na východě Libanonu. Íránský režim úder odsoudil."
+    },
+    {
      "title": "Rusko po konci vánočního příměří udeřilo na Kyjev",
-     "text": "Ruské rakety krátce po vypršení příměří zasáhly kyjevskou elektrárnu. Podle Zelenského jsou tři městské části zcela bez vody a přes 3 000 bytových domů bez tepla. Ukrajinské úřady hlásí při útocích na zemi nejméně čtyři mrtvé a 22 zraněných. Kyjev tvrdí, že Rusko použilo i severokorejské balistické rakety."
+     "text": "Balistické rakety zasáhly Kyjev zhruba hodinu po vypršení 48hodinového příměří. Zemřel jeden člověk, 13 bylo zraněno a velké části města zůstaly bez vody. Moskva odmítla ukrajinský návrh prodloužit klid zbraní do 8. ledna."
     },
     {
-     "title": "Trosky húsíjské rakety zabily v Rijádu dvě ženy",
-     "text": "Saúdská protivzdušná obrana sestřelila nad Rijádem střelu s plochou dráhou letu. Trosky zabily Egypťanku a Syřanku a zranily 24 lidí. Předcházely tomu páteční saúdské údery na jemenský ropný přístav Rás Ísa, které si podle húsíjských médií vyžádaly nejméně jednoho mrtvého a 10 zraněných."
+     "title": "Fico podle opozice odletěl za Putinem",
+     "text": "Slovenský premiér Robert Fico v neděli podle šéfa opozice Michala Šimečky odletěl do Moskvy na jednání s Vladimirem Putinem, které se čeká v pondělí. Slovenská vláda ani Kreml to do nedělního večera nepotvrdily."
     },
     {
-     "title": "U Kuby byla spatřena americká válečná loď",
-     "text": "Agentura Reuters ověřila video z 24. prosince, na kterém je loď USS Hershel „Woody“ Williams asi 12 km od kubánského pobřeží. Trump uvedl, že o případné vojenské operaci rozhodne v příštích týdnech. Účel plavby americká armáda nevysvětlila."
+     "title": "Srbské prezidentské volby ovládl kandidát studentů",
+     "text": "Radomir Saičić, kandidát studentského hnutí, podle předběžných výsledků drtivě vyhrál. Nezávislá organizace CRTA mu přisoudila 83,7 % hlasů, Ivica Dačić získal zhruba 9 %. Oficiální výsledky zatím nejsou k dispozici."
     },
     {
-     "title": "Ebola v Kongu má už přes 7 000 obětí",
-     "text": "Podle sobotních údajů ministerstva zdravotnictví zemřelo v Demokratické republice Kongo 7 021 lidí z 13 946 potvrzených případů. Jde o druhou nejsmrtelnější epidemii eboly v historii. Na druh viru Bundibugyo neexistuje schválená vakcína a zásah komplikuje násilí na východě země."
+     "title": "Trosky húsíjské střely zabily v Rijádu dvě ženy",
+     "text": "Při sobotním sestřelení střely s plochou dráhou letu nad oblastí Rijádu zahynuly dvě ženy a 24 lidí utrpělo zranění. Saúdská Arábie z útoku viní jemenské Húsíe."
     },
     {
-     "title": "Boko Haram zabil v Čadu 56 vojáků",
-     "text": "Ozbrojenci ve čtvrtek přepadli vojenskou hlídku v oblasti Čadského jezera. Podle armády zemřelo 56 vojáků a 145 jich bylo zraněno. Na straně útočníků mělo padnout přes 200 lidí."
-    },
-    {
-     "title": "Írán hlásí další dva tankery na minách v Hormuzu",
-     "text": "Námořnictvo íránských revolučních gard v sobotu oznámilo, že v západní části průlivu najely na miny a začaly hořet dva ropné tankery. Nezávislé potvrzení chybí. Americký ministr financí Bessent už dříve označil podobná íránská tvrzení za lež."
+     "title": "Záplavy v Kinshase mají nejméně 115 obětí",
+     "text": "Čtyři dny přívalových dešťů zaplavily metropoli Demokratické republiky Kongo. Úřady hlásí nejméně 115 mrtvých, 12 nezvěstných a přes 5600 zasažených domácností."
     }
    ]
   },
@@ -64,24 +64,28 @@
    "title": "📈 Ekonomika a trhy",
    "items": [
     {
-     "title": "Burzy mají zavřeno, Wall Street má za sebou růstový týden",
-     "text": "V sobotu se na hlavních burzách neobchoduje, americké trhy otevřou v pondělí 28. prosince. Při posledním obchodování 24. prosince S&P 500 přidal 0,71 % na 7 430,93 bodu, Dow Jones 0,86 % na 50 539,15 bodu a Nasdaq 0,63 % na 25 187,15 bodu. Za týden Dow vzrostl zhruba o 1,9 %, S&P 500 o 1,8 % a Nasdaq o 1,2 %."
+     "title": "Wall Street: růst před svátky",
+     "text": "V neděli se na burzách neobchodovalo, poslední závěr je ze čtvrtka 24. prosince. S&P 500 přidal 0,7 % na 7 430,93 bodu (za týden +1,8 %), Nasdaq 0,63 % na 25 187,15 a Dow Jones 0,86 % na 50 539,15. Obchodování pokračuje v pondělí."
     },
     {
-     "title": "Bitcoin klesl zpět k 49 000 USD",
-     "text": "Bitcoin se v sobotu obchodoval zhruba mezi 48 900 a 49 300 USD, odpoledne byl za 24 hodin asi o 1 % níž. Ustoupil tak z pátečního maxima 50 681 USD na burze Coinbase. Za sedm dní přidává 4,7 %, od začátku prosince ale ztrácí kolem 17 %."
+     "title": "Čína dokončila šetření obchodních bariér USA",
+     "text": "Čínské ministerstvo obchodu v neděli oznámilo ukončení dvou šetření amerických obchodních praktik, závěry ale nezveřejnilo. Donald Trump přitom avizoval podpis zákona omezujícího vývoz nejpokročilejších AI čipů do Číny. Peking podle agentury Reuters zvažuje jako odvetu širší omezení vývozu vzácných zemin."
     },
     {
-     "title": "Ropa Brent zůstává nad 90 USD",
-     "text": "Při posledním obchodování 24. prosince Brent uzavřel na 90,80 USD za barel (+0,17 %) a americká WTI na 80,93 USD (−0,44 %). Trh dál sleduje napětí kolem Hormuzského průlivu."
+     "title": "Bitcoin těsně pod 50 000 dolarů",
+     "text": "Bitcoin se v neděli pohyboval zhruba mezi 49 300 a 49 850 dolary, za týden přidal přibližně 6 až 7 %. Od historického maxima kolem 126 200 dolarů je stále hluboko."
     },
     {
-     "title": "Zlato se drží u 3 637 USD za unci",
-     "text": "Zlato se ve svátečně slabém obchodování téměř nezměnilo a drží se kolem 3 637 USD za unci. Podle analýzy výkonnosti aktiv za rok 2026 letos ztratilo asi 15 %, zatímco ropa s růstem kolem 41,6 % patřila k nejvýnosnějším."
+     "title": "Zlato stagnuje, ropa Brent kolem 88 až 91 dolarů",
+     "text": "Spotové zlato zakončilo pátek na 3 637 dolarech za unci (+0,01 %). Únorový kontrakt na ropu Brent skončil 24. prosince na 90,80 dolaru za barel, březnový na 88,22 dolaru."
     },
     {
-     "title": "Zákon o AI čipech čeká na Trumpův podpis",
-     "text": "Trump uvedl, že zákon omezující vývoz pokročilých AI čipů podepíše, přestože podle něj může způsobit řadu problémů. Podpis zatím potvrzen není. Norma by se dotkla i čipů Nvidia Blackwell a Čína pro případ jejího přijetí slíbila rozhodná protiopatření."
+     "title": "Trhy čekají na zápis z jednání Fedu",
+     "text": "Ve středu 30. prosince vyjde zápis z posledního zasedání Fedu, ve čtvrtek týdenní žádosti o podporu v nezaměstnanosti. Trhy počítají s možným dalším zvýšením sazeb v lednu."
+    },
+    {
+     "title": "Pražská burza ve svátečním týdnu posílila",
+     "text": "Index PX za zkrácený týden vzrostl o 1,78 % na 2 609,31 bodu, ve středu 23. prosince přidal 0,20 %. Základní sazba ČNB zůstává po rozhodnutí ze 17. prosince na 4,00 %."
     }
    ]
   }
