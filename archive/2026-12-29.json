@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-29",
+ "date_cz": "29.12.2026",
+ "updated_at": "2026-12-29T01:51+01:00",
+ "sections": [
+  {
+   "key": "cr",
+   "title": "🇨🇿 Česká republika",
+   "items": [
+    {
+     "title": "Opozice i Okamura kritizují úder USA na Kubu",
+     "text": "Opoziční politici považují pondělní americký útok za porušení mezinárodního práva, odsoudil ho i předseda Sněmovny Tomio Okamura (SPD). Ministr zahraničí Petr Macinka vidí v případné změně režimu na Kubě šanci pro Česko. Premiér Babiš ani prezident Pavel se podle pondělních zpráv k úderu nevyjádřili."
+    },
+    {
+     "title": "Příspěvek 2000 Kč ani vyšší penze nad 80 let v lednu nepřijdou",
+     "text": "Mimořádný příspěvek k důchodu a zvýšení penzí podle věku se do lednových výplat nepromítnou, protože není dokončen legislativní proces. Penze od ledna vzrostou v průměru o 304 Kč měsíčně."
+    },
+    {
+     "title": "Kupka se kvůli promlčené dotaci obrací na NKÚ",
+     "text": "Předseda ODS Martin Kupka v pondělí avizoval podnět k Nejvyššímu kontrolnímu úřadu kvůli zemědělským dotacím pro Agrofert. Reaguje na zjištění iROZHLASu o promlčení vymáhání stomilionové dotace pro pekárnu patřící pod Penam."
+    },
+    {
+     "title": "Policie uzavřela vyšetřování havárie studentského autobusu",
+     "text": "U nehody ve Starých Hamrech v Beskydech, při které se zranilo 30 lidí, policie navrhla obžalovat dva muže a jednu firmu. Informovala o tom v pondělí."
+    }
+   ]
+  },
+  {
+   "key": "svet",
+   "title": "🌍 Svět",
+   "items": [
+    {
+     "title": "Rada bezpečnosti OSN svolána kvůli úderu USA na Kubu",
+     "text": "Mimořádné zasedání bylo svoláno na dnešních 16:00 SEČ na žádost Ruska a Číny, o jednání požádala i Kuba. Generální tajemník OSN António Guterres označil údery za porušení mezinárodního práva. Výsledek jednání zatím nebyl v dostupných zdrojích k dispozici."
+    },
+    {
+     "title": "Kuba přerušila diplomatické vztahy s USA",
+     "text": "Havana tak reagovala na pondělní americký úder na vojenské zařízení a loděnici v Havaně. Podle Donalda Trumpa byl cílem kubánský dronový a raketový program. Trump pohrozil mnohem silnějším útokem, pokud Kuba podnikne odvetu."
+    },
+    {
+     "title": "Ruské údery na Ukrajinu zabíjely, Kyjev byl bez proudu",
+     "text": "Pondělní útoky si podle agentury AP vyžádaly čtyři oběti, tři v Záporoží a jednu v Žytomyrské oblasti, a způsobily výpadky elektřiny v Kyjevě. Ukrajina varuje před dalším masivním útokem ještě před plánovaným novoročním příměřím."
+    },
+    {
+     "title": "Napětí v Hormuzském průlivu trvá",
+     "text": "Americké velitelství CENTCOM oznámilo, že 28. prosince zničilo íránský námořní dron podezřelý z pokusu klást v průlivu miny. Teherán odmítá přímé rozhovory s Washingtonem, dokud nebudou splněny jeho podmínky."
+    },
+    {
+     "title": "Tchaj-wan odmítl Trumpův výrok, že je součástí Číny",
+     "text": "Tchajwanské ministerstvo zahraničí označilo Trumpovu zmínku na síti Truth Social za chybnou. Čínské ministerstvo zahraničí naopak vyzvalo USA, aby dodržovaly princip jedné Číny."
+    },
+    {
+     "title": "Hasínaová se nedostala zpět do Bangladéše",
+     "text": "Svržená premiérka šajch Hasínaová se v pondělí pokusila vrátit z indického exilu, na hranici se ale otočila. Tvrdí, že jí byl vstup odepřen, a slibuje další pokus. V Bangladéši jí hrozí trest smrti, který dostala v nepřítomnosti."
+    }
+   ]
+  },
+  {
+   "key": "ekonomika",
+   "title": "📈 Ekonomika a trhy",
+   "items": [
+    {
+     "title": "Wall Street v pondělí mírně oslabila",
+     "text": "S&P 500 klesl o 0,16 % na 7 418,97 bodu, Nasdaq o 0,38 % na 25 090,63 a Dow Jones o 0,11 % na 50 481,92. Na trhy doléhal úder na Kubu a obavy z omezení vývozu čipů. Závěrečné hodnoty z úterý 29. 12. zatím nebyly dostupné."
+    },
+    {
+     "title": "Evropské akcie rostly sedmý den v řadě",
+     "text": "STOXX 600 v pondělí přidal 0,44 % na 661,52 bodu, nejvíce za sedm týdnů. Německý DAX stoupl o 0,57 % na 26 454,58 a francouzský CAC 40 o 0,23 % na 8 401,16. Úterní závěr zatím nebyl k dispozici."
+    },
+    {
+     "title": "Pražská burza po svátcích posílila, koruna oslabila",
+     "text": "Index PX v pondělí stoupl o 0,55 % na 2 623,69 bodu. Nejvíce se dařilo CSG (+2,84 % na 213,30 Kč) a ČEZ (+1,73 % na 1 296 Kč). Koruna oslabila vůči euru i dolaru."
+    },
+    {
+     "title": "USA zpřísní vývoz AI čipů do Číny",
+     "text": "Trump zákon o kontrole vývozu nepodepíše, ale nechá ho vstoupit v platnost bez podpisu, podle médií k 1. lednu. Norma má zabránit prodeji pokročilých čipů, jako je Nvidia Blackwell, do Číny. Peking pohrozil odvetou."
+    },
+    {
+     "title": "Ropa po krátkém výkyvu klesla",
+     "text": "Brent v pondělí uzavřel na 90,15 USD za barel (−0,7 %) a WTI na 79,89 USD (−1,3 %). Cena po úderu na Kubu nejprve vyskočila, zisky ale smazala. Trh dál sleduje útoky na tankery u Hormuzu a vyhlídky jednání USA s Íránem."
+    },
+    {
+     "title": "Zlato i bitcoin pod tlakem",
+     "text": "Spotové zlato kleslo o 1,4 % na zhruba 3 590 USD za unci kvůli silnějšímu dolaru a očekávání dalšího zvyšování sazeb Fedu. Bitcoin se 29. prosince pohyboval kolem 48 400–48 600 USD, tedy pod hranicí 50 000 USD."
+    }
+   ]
+  }
+ ]
+}
