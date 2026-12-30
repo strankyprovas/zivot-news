@@ -1,31 +1,31 @@
 {
- "date": "2026-12-29",
- "date_cz": "29.12.2026",
- "updated_at": "2026-12-29T23:35+01:00",
+ "date": "2026-12-30",
+ "date_cz": "30.12.2026",
+ "updated_at": "2026-12-30T23:40+01:00",
  "sections": [
   {
    "key": "cr",
    "title": "🇨🇿 Česká republika",
    "items": [
     {
-     "title": "Střelba na nádraží v Havířově",
-     "text": "Muž v úterý brzy ráno na nádraží v Havířově po rodinné rozepři postřelil příbuznou a poté spáchal sebevraždu. Žena skončila s vážným zraněním v nemocnici, informace o jejím aktuálním stavu se liší. Podle policie šlo o vztahový konflikt a dalším lidem nebezpečí nehrozí."
+     "title": "Ústavní soud vyhlásí verdikt ve sporu Pavla s vládou 6. ledna",
+     "text": "Ústavní soud ve středu 6. ledna 2027 oznámí, jak rozhodl o kompetenční žalobě prezidenta Petra Pavla. Spor s vládou Andreje Babiše se týká účasti na summitech NATO. V červnu soud vydal předběžné opatření, které konečné rozhodnutí nepředjímá."
     },
     {
-     "title": "Pavel k úderu USA na Kubu: jde o mezinárodní právo",
-     "text": "Prezident Petr Pavel uvedl, že osud zemí velikosti Česka závisí na dodržování mezinárodního práva, které je nutné hájit za všech okolností. Opozice i předseda SPD Tomio Okamura americký úder kritizují. Ministr zahraničí Petr Macinka v pondělí řekl, že případná změna režimu na Kubě by mohla být příležitostí i pro Česko."
+     "title": "Pavel a Babiš se sejdou na novoročním obědě 5. ledna",
+     "text": "Hrad oznámil, že tradiční novoroční oběd prezidenta s premiérem se uskuteční v úterý 5. ledna ve 12:00 na Pražském hradě. Setkání tak proběhne den před verdiktem Ústavního soudu."
     },
     {
-     "title": "Vlna kyberútoků na banky a firmy",
-     "text": "J&T Banka po útocích omezila internetové a mobilní bankovnictví zhruba 120 tisícům klientů a potvrdila neoprávněný přístup k části osobních údajů. Fio banka hlásí podvodné platby asi u třiceti klientů za zhruba 12,2 milionu korun, škodu podle svých slov uhradila. Únik zákaznických dat oznámily také Zásilkovna a GoOut."
+     "title": "Liberecký dopravní policista zpronevěřil přes milion korun z pokut",
+     "text": "Bývalý vedoucí pracovník liberecké dopravní policie si podle vyšetřovatelů několik let nechával peníze z pokut vybraných podřízenými. K činu se přiznal a hrozí mu až osm let vězení. U policie už nepracuje, případ vede GIBS."
     },
     {
-     "title": "Obvinění z vraždy ve valdické věznici",
-     "text": "Policie obvinila 31letého vězně z Valdic na Jičínsku z vraždy 53letého spoluvězně. Obviněný si už odpykává sedmnáctiletý trest za dřívější vraždu."
+     "title": "Od ledna vzroste minimální mzda, důchody i rodičovský příspěvek",
+     "text": "Minimální mzda se od 1. ledna 2027 zvýší z 22 400 na 24 900 Kč hrubého měsíčně. Průměrný starobní důchod má vzrůst zhruba o 304 Kč. Rodičovský příspěvek se zvýší na 400 000 Kč."
     },
     {
-     "title": "Co se změní v roce 2027",
-     "text": "Od ledna se vrací elektronická evidence tržeb jako EET 2.0, podle iROZHLASu nejprve v pilotním režimu. Minimální mzda vzroste na 24 900 Kč a průměrný starobní důchod má dosáhnout 22 196 Kč měsíčně. Vracejí se také slevy na studenty."
+     "title": "Zdravotní pojišťovny začnou hradit 112 nových výkonů",
+     "text": "Od ledna 2027 přibude 112 nových hrazených zdravotních výkonů, 256 stávajících se upraví a 19 zastaralých se vyřadí. Podle ministra zdravotnictví Adama Vojtěcha jde hlavně o to, aby lidé nemuseli za péčí zbytečně cestovat."
     }
    ]
   },
@@ -34,28 +34,28 @@
    "title": "🌍 Svět",
    "items": [
     {
-     "title": "Rada bezpečnosti OSN jednala o úderu USA na Kubu",
-     "text": "Mimořádné zasedání svolané na žádost Ruska a Číny skončilo bez přijetí jakéhokoli kroku. Řada členů pondělní americký úder na Havanu označila za porušení mezinárodního práva, velvyslanec USA Mike Waltz ho hájil jako přesný zásah. Generální tajemník António Guterres vyzval k maximální zdrženlivosti."
+     "title": "Mezi Ruskem a Ukrajinou začalo novoroční příměří",
+     "text": "Ve středu pozdě večer začalo 48hodinové příměří, které má trvat do konce Nového roku. Další je plánováno na pravoslavné Vánoce 6. a 7. ledna. Obě strany si ve středu vyměnily po 350 zajatcích."
     },
     {
-     "title": "Kuba přerušila diplomatické styky s USA",
-     "text": "Havana přerušila zbývající vztahy s Washingtonem a nařídila americkým diplomatům odjezd. Donald Trump pohrozil „zničujícím a drtivým útokem“, pokud Kuba podnikne odvetu. Úder kritizovaly i Francie a Británie."
+     "title": "Příměří předcházely smrtící útoky",
+     "text": "Rusko podle prezidenta Zelenského vypálilo asi 55 raket a téměř 350 dronů a bez proudu zůstalo přes 420 000 domácností. Při útoku na Boryspil v Kyjevské oblasti zemřel jeden člověk. V ruské Kurské oblasti si ukrajinský dronový útok vyžádal podle různých zdrojů 10 až nejméně 15 obětí."
     },
     {
-     "title": "Rusko a Ukrajina si vymění 1 400 zajatců",
-     "text": "Každá strana má 30. a 31. prosince propustit 700 válečných zajatců. Podle AP se tím dokončí největší výměna za celou válku, s celkem více než 3 400 lidmi. Podle Reuters mají strany také na 48 hodin přerušit boje na Nový rok a znovu o pravoslavných Vánocích."
+     "title": "USA po úderech na Havanu mluví o jednáních, Kuba je popírá",
+     "text": "Prezident Trump tvrdí, že ministr zahraničí Rubio vede s Kubou velmi dobré rozhovory, kubánská vláda ale jakákoli jednání odmítá. USA v pondělí zasáhly vojenské objekty u havanského přístavu a zdůvodnily to hrozbou kubánských dronů a raket. Generální tajemník OSN Guterres údery odsoudil jako porušení mezinárodního práva."
     },
     {
-     "title": "Úder na jemenský přístav Mocha",
-     "text": "Úder na přístavní město u Rudého moře zabil podle ministerstva zdravotnictví ovládaného Húsíi nejméně 28 lidí, jiné zdroje uvádějí 15 až 35 obětí. Húsíové viní Saúdskou Arábii. Bilance není nezávisle ověřena."
+     "title": "Írán hlásí výbuchy na dvou tankerech u Hormuzského průlivu",
+     "text": "Námořnictvo íránských revolučních gard oznámilo, že dva tankery po explozích začaly hořet. Podle něj pašovaly ropu nepovolenými trasami. Nezávislé potvrzení chybí a americké velení podobná íránská tvrzení často zpochybňuje."
     },
     {
-     "title": "Napětí v Hormuzském průlivu trvá",
-     "text": "Íránská státní média uvedla, že tři ropné tankery najely při proplouvání průlivem na námořní miny. Při dronovém útoku na jinou loď zahynul indický námořník. USA oznámily zničení íránského námořního dronu, který měl klást miny."
+     "title": "Hrozí širší válka mezi Súdánem a Etiopií",
+     "text": "Boje na súdánsko-etiopské hranici sílí a OSN varuje před regionálním konfliktem. Súdán viní Etiopii, že z jejího území útočí drony milice RSF, Etiopie to odmítá. Podle OSN boje v oblasti Gedaref ohrožují přes 55 000 uprchlíků a 150 000 vysídlených lidí."
     },
     {
-     "title": "Španělský král navrhl Feijóa na premiéra",
-     "text": "Felipe VI. navrhl lídra lidovců Alberta Núñeze Feijóa jako kandidáta na předsedu vlády. S podporou stran Vox a UPN má mít 186 hlasů, tedy o deset více než absolutní většinu. Termín hlasování zatím není stanoven, Feijóo navrhuje týden od 11. ledna."
+     "title": "Leverkusen: zřícení domu má osm obětí",
+     "text": "Hasiči ve středu v poledne ukončili prohledávání trosek domu, který se zřítil v pondělí. Podle ČT24 zemřelo osm lidí včetně sedmileté dívky a nikdo další se nepohřešuje. Vyšetřovatelé podezírají 56letého obyvatele domu, že výbuch způsobil úmyslně."
     }
    ]
   },
@@ -64,28 +64,28 @@
    "title": "📈 Ekonomika a trhy",
    "items": [
     {
-     "title": "Wall Street zavřela v mínusu",
-     "text": "Index S&P 500 klesl o 0,3 % na 7 393,40 bodu, Nasdaq o 0,6 % na 24 936,33 bodu a Dow Jones o 0,1 % na 50 455,94 bodu. Russell 2000 odepsal 0,2 %. Trh stáhly dolů hlavně velké technologické firmy."
+     "title": "Wall Street klesla třetí den v řadě",
+     "text": "Index S&P 500 ztratil 0,84 % na 7 331,44 bodu, Dow Jones 0,98 % na 49 962,51 bodu a Nasdaq 0,83 % na 24 729,82 bodu. Russell 2000 odepsal 1,5 %."
     },
     {
-     "title": "Čipové akcie pod tlakem, Micron ztratil asi 4,5 %",
-     "text": "Pokles polovodičového sektoru vedl Micron, Nvidia oslabila přibližně o 1,2 % a Alphabet o 1,6 %. Náladu zhoršují obavy z přísnějších amerických pravidel pro vývoz čipů a opatrnější výhled Micronu."
+     "title": "Fed počítá s dalším zvyšováním sazeb",
+     "text": "Podle zápisu z prosincového zasedání považují téměř všichni členové další růst sazeb za pravděpodobně vhodný a několik z nich připouští i kroky větší než 0,25 procentního bodu. Fed v prosinci zvýšil sazby na 4–4,25 %. Výnos desetiletých amerických dluhopisů se před zveřejněním zápisu pohyboval kolem 5,08 %."
     },
     {
-     "title": "Výnosy amerických dluhopisů nad 5 %",
-     "text": "Výnos desetiletých státních dluhopisů USA stoupl na 5,06 % z pondělních 5,03 %, během dne se dostal až na 5,10 %, nejvýše za téměř čtyři týdny. Obavy ze sazeb zesílila slabá poptávka v aukci sedmiletých dluhopisů za 44 miliard dolarů."
+     "title": "Evropa mírně rostla, pražská burza končí rok ve ztrátě",
+     "text": "Index STOXX 600 přidal 0,13 % na 662,90 bodu a londýnský FTSE 100 vzrostl o 0,03 % na 10 948,63 bodu. Pražský index PX v poslední seanci roku stagnoval na 2 628 bodech a za celý rok 2026 odepsal přes 2 %."
     },
     {
-     "title": "Evropa mírně rostla, Praha poosmé v řadě",
-     "text": "Panevropský STOXX 600 přidal zhruba 0,1 % na 662 bodů a prodloužil růstovou sérii na osm seancí. Německý DAX zpevnil přibližně o 0,2 %. Pražský index PX posílil o 0,17 % na 2 628 bodů, což byl jeho osmý růst za sebou."
+     "title": "Ropa zlevnila po růstu amerických zásob",
+     "text": "Brent klesl o 2,62 % na 87,03 USD za barel a americká WTI o 3,26 % na 76,36 USD. Komerční zásoby ropy v USA vzrostly téměř o 5 milionů barelů. Zlato mírně oslabilo a drželo se poblízku 3 550 USD za unci."
     },
     {
-     "title": "Ropa a zlato",
-     "text": "Ropa Brent podle závěrečných zpráv z Wall Street zlevnila asi o 1 % na 87,15 dolaru za barel, dříve během dne se obchodovala kolem 89 dolarů. Zlato se během dne pohybovalo kolem 3 600 dolarů za unci. Fond GLD, který cenu zlata sleduje, den zakončil poklesem o 1,45 %."
+     "title": "Nvidia táhla trh dolů, kyberbezpečnosti se dařilo",
+     "text": "Akcie Nvidie klesly zhruba o 2,5 % po zprávách, že někteří její distributoři čelí většímu počtu zrušených objednávek. Tlačí na ni i americký zákon omezující vývoz AI čipů. Naopak Okta přidala 4,8 %, CrowdStrike 3,4 % a Fortinet 3,3 %."
     },
     {
-     "title": "Bitcoin pod 48 tisíci dolarů",
-     "text": "Bitcoin večer za 24 hodin ztrácel 1,4 % a obchodoval se kolem 47 920 dolarů. Ether klesl o 1,25 % na zhruba 1 534 dolarů. Na trh doléhají rostoucí výnosy dluhopisů a slabá poptávka."
+     "title": "Bitcoin se drží nad 48 000 USD",
+     "text": "Bitcoin ve středu večer přidal 0,66 % na zhruba 48 349 USD a ethereum 1,45 % na 1 558 USD. Do spotových bitcoinových ETF přiteklo za tři seance téměř 450 milionů USD, za celý rok 2026 ale převažují výrazné odlivy."
     }
    ]
   }
