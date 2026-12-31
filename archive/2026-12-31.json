@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-31",
+ "date_cz": "31.12.2026",
+ "updated_at": "2026-12-31T23:29+01:00",
+ "sections": [
+  {
+   "key": "cr",
+   "title": "🇨🇿 Česká republika",
+   "items": [
+    {
+     "title": "Výbuch pyrotechniky vysklil okna v centru Prahy",
+     "text": "Exploze zábavní pyrotechniky na Praze 1 poškodila desítky oken, policie jich evidovala kolem 60. Podle hasičů se událost obešla bez zranění, po pachateli policie pátrá."
+    },
+    {
+     "title": "Požár od pyrotechniky v Praze, evakuace 33 lidí",
+     "text": "V Žandovské ulici na Praze 9 hořelo na balkoně, pravděpodobně kvůli zábavní pyrotechnice. Z budovy bylo evakuováno 33 lidí, nikdo nebyl zraněn. Mezi 19:00 a 22:30 evidovali pražští hasiči 18 případů spojených s pyrotechnikou."
+    },
+    {
+     "title": "Končí regulace cen benzinu a nafty",
+     "text": "Dnes naposledy platí maximální ceny pohonných hmot i strop marží 2,50 Kč na litr. Od 1. ledna si ceny určují čerpací stanice samy a zároveň končí snížená spotřební daň z nafty, která se zvýší zhruba o 2 Kč na litr."
+    },
+    {
+     "title": "Česko zasahuje bouře Eric",
+     "text": "ČHMÚ vydal čtyři výstrahy, které se týkají téměř celého území. Meteorologové varují před silným větrem a sněžením, na horách mohou nárazy dosáhnout kolem 110 km/h. Hrozí komplikace v dopravě a výpadky elektřiny."
+    },
+    {
+     "title": "Od 1. ledna se mění mzdy, dávky i pravidla pro podnikatele",
+     "text": "Minimální mzda roste na 24 900 Kč a rodičovský příspěvek na 400 000 Kč (u vícerčat 800 000 Kč). Rostou také důchody a začíná platit nový zákon o evidenci tržeb."
+    },
+    {
+     "title": "Pavel a Babiš se sejdou 5. ledna",
+     "text": "Tradiční novoroční oběd prezidenta Petra Pavla s premiérem Andrejem Babišem se uskuteční v úterý 5. ledna na Pražském hradě."
+    }
+   ]
+  },
+  {
+   "key": "svet",
+   "title": "🌍 Svět",
+   "items": [
+    {
+     "title": "Rusko a Ukrajina: novoroční příměří a výměna zajatců",
+     "text": "Začalo dvoudenní novoroční příměří a obě strany dokončily další velkou výměnu zajatců, při níž se domů vrátily stovky lidí. Kyjev i Moskva se zároveň viní z porušování klidu zbraní, Ukrajina hlásí téměř 4 000 případů."
+    },
+    {
+     "title": "Trump oznámil Kongresu údery na Kubu",
+     "text": "Prezident USA formálně informoval Kongres o pondělních úderech na vojenské cíle v Havaně včetně námořní loděnice a označil je za „omezené, přiměřené a plánované“. Demokraté, kteří 3. ledna přebírají kontrolu nad Kongresem, chtějí údery prověřit a další vojenské akce omezit."
+    },
+    {
+     "title": "USA zvažují nové údery na Írán",
+     "text": "Podle deníku New York Times Donald Trump zvažuje další rozsáhlé údery na Írán. Podle představitelů zatím konečné rozhodnutí nepadlo. Zpráva výrazně zvedla ceny ropy."
+    },
+    {
+     "title": "Lavina v Kašmíru zabila nejméně 65 lidí",
+     "text": "Lavina zasypala odlehlou vesnici v údolí Gurez v Indií spravovaném Kašmíru. Záchranářům pomáhá armáda. Při dalších událostech spojených se sněhem zemřelo v regionu přes 20 lidí."
+    },
+    {
+     "title": "V Ekvádoru narazil vojenský letoun do budov",
+     "text": "Letoun ekvádorského letectva ve středu přejel dráhu letiště ve městě Cuenca a narazil do okolních budov. Zahynuli dva členové posádky, tři lidé přežili. Pilot předtím hlásil úplnou ztrátu řízení, příčina se vyšetřuje."
+    }
+   ]
+  },
+  {
+   "key": "ekonomika",
+   "title": "📈 Ekonomika a trhy",
+   "items": [
+    {
+     "title": "Wall Street zakončila rok poklesem",
+     "text": "S&P 500 klesl o 0,9 % na 7 265,61 bodu, Dow Jones o 0,9 % na 49 520,78 a Nasdaq o 1 % na 24 493,17. Za celý rok 2026 si S&P 500 připsal 6,1 %, Dow 3 % a Nasdaq přes 5 %."
+    },
+    {
+     "title": "Ropa prudce zdražila kvůli Íránu",
+     "text": "Brent uzavřel na 90,33 USD a WTI na 80,87 USD za barel, americká ropa tak proti středě přidala zhruba 6 %. Za rok 2026 ropa zaznamenala největší růst za pět let, Brent přibližně o 48 % a WTI o 41 %."
+    },
+    {
+     "title": "Trump zavádí 15% clo na rafinovanou měď",
+     "text": "Clo platí od 1. ledna 2027 a v roce 2028 vzroste na 30 %. Ceny mědi po oznámení vyskočily a akcie těžaře Freeport-McMoRan před otevřením trhu rostly o více než 12 %."
+    },
+    {
+     "title": "Evropské burzy smíšeně, Praha už měla zavřeno",
+     "text": "STOXX 600 odepsal 0,05 % na 662,68 bodu, londýnský FTSE 100 přidal 0,11 % na 10 960,29 a pařížský CAC 40 ztratil 0,32 % na 8 377,92. V Německu se neobchodovalo. Pražský index PX skončil rok už ve středu na 2 628,22 bodu, za rok klesl asi o 2,1 %."
+    },
+    {
+     "title": "Zlato má za sebou nejhorší rok od roku 2013",
+     "text": "Zlato se poslední den roku obchodovalo zhruba mezi 3 550 a 3 600 USD za unci. Za rok 2026 ztratilo přibližně 17 %, tlačil na něj silnější dolar a přísný postoj Fedu."
+    },
+    {
+     "title": "Bitcoin kolem 50 000 dolarů",
+     "text": "Bitcoin se dnes ráno amerického času obchodoval za 50 823 USD, jiný dnešní zdroj uvádí hodnotu kolem 49 500 USD."
+    }
+   ]
+  }
+ ]
+}
