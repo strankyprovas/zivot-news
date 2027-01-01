@@ -1,0 +1,97 @@
+{
+ "date": "2027-01-01",
+ "date_cz": "01.01.2027",
+ "updated_at": "2027-01-01T23:33+01:00",
+ "sections": [
+  {
+   "key": "cr",
+   "title": "🇨🇿 Česká republika",
+   "items": [
+    {
+     "title": "Prezident Pavel v novoročním projevu vyzval k odvaze a debatě o dluzích",
+     "text": "Petr Pavel vyzval občany, aby se ozvali, když vidí nedostatky, a otevřel téma tempa zadlužování státu. Současnou spotřebu by podle něj měli platit dnešní občané, ne jejich děti. Vyzval také k podpoře případných vládních reforem."
+    },
+    {
+     "title": "Opozice projev chválí, Konečná ho kritizuje",
+     "text": "Opoziční politici přijali prezidentův projev převážně kladně, ostře se do něj naopak pustila Kateřina Konečná. Předseda Sněmovny Tomio Okamura ve vlastním projevu popřál mírový rok 2027 a označil klesající porodnost za úkol pro politiky."
+    },
+    {
+     "title": "Silvestrovská noc: 393 požárů, nejvíce za nejméně sedm let",
+     "text": "Hasiči evidovali mezi 20:00 a 6:00 celkem 393 požárů, o 113 více než loni. Jen v první hodině roku jich bylo 162. Nejčastěji hořely popelnice, kontejnery a krabice od pyrotechniky."
+    },
+    {
+     "title": "V Praze zemřel muž při manipulaci s pyrotechnikou",
+     "text": "Další člověk zemřel ve Zlínském kraji po nadměrném pití alkoholu. Policie řešila 3804 událostí, z toho asi 90 % souviselo s pyrotechnikou. Celkově noc hodnotí jako klidnější."
+    },
+    {
+     "title": "Od ledna rostou minimální mzda, důchody i rodičovský příspěvek",
+     "text": "Minimální mzda se zvýšila o 2 500 Kč na 24 900 Kč měsíčně a průměrný starobní důchod má vzrůst na 22 196 Kč. Rodičovský příspěvek stoupl na 400 000 Kč, ale jen u dětí narozených od 1. ledna 2027."
+    },
+    {
+     "title": "Vrací se elektronická evidence tržeb",
+     "text": "Od 1. ledna platí EET 2.0. Týká se hotovosti a za stanovených podmínek i plateb kartou nebo QR kódem při osobním kontaktu se zákazníkem. Leden má podle dostupných informací sloužit jako pilotní období."
+    }
+   ]
+  },
+  {
+   "key": "svet",
+   "title": "🌍 Svět",
+   "items": [
+    {
+     "title": "Británie dočasně stáhla personál ambasády z Íránu",
+     "text": "Britské ministerstvo zahraničí krok zdůvodnilo bezpečnostní situací, velvyslanectví v Teheránu funguje na dálku. Donald Trump zvažuje nové údery na Írán, podle svých slov ale nic bezprostředně nechystá. Teherán uvádí, že je na obnovení bojů připraven."
+    },
+    {
+     "title": "Novoroční příměří mezi Ruskem a Ukrajinou skončilo",
+     "text": "Dvoudenní klid zbraní zprostředkovaný USA vypršel v pátek, obě strany se viní z tisíců porušení. Velké letecké údery během něj hlášeny nebyly, podle Kyjeva ale ruské útoky zabily nejméně šest civilistů a 15 lidí zranily. Obě strany si 31. prosince vyměnily po 350 zajatcích."
+    },
+    {
+     "title": "Izraelské údery v Gaze zabily nejméně 18 až 20 lidí",
+     "text": "Údaje palestinských zdravotníků se v jednotlivých médiích liší, mezi oběťmi je sedm členů jedné rodiny. Podle CNN jde o nejvyšší denní bilanci od nástupu premiéra Gadiho Eisenkota. Izraelská armáda uvádí, že cílí na Hamás."
+    },
+    {
+     "title": "Laviny v indickém Kašmíru mají nejméně 72 obětí",
+     "text": "Nejméně deset lidí se podle policie pohřešuje, záchranáři pracují v oblastech Gurez a Tulail. Jedna z lavin zasypala vesnici poblízko hranic s Pákistánem."
+    },
+    {
+     "title": "Napětí mezi USA a Kubou po úderech na Havanu",
+     "text": "USA tento týden zaútočily na vojenské cíle v Havaně, mimo jiné na námořní loděnici. Trump nechává otevřené všechny možnosti. Náměstek kubánského ministra zahraničí připustil prostor pro dialog."
+    },
+    {
+     "title": "Kalifornii zasahují silné bouře",
+     "text": "Pro Los Angeles a San Diego platí vzácný nejvyšší, čtvrtý stupeň rizika život ohrožujících povodní."
+    }
+   ]
+  },
+  {
+   "key": "ekonomika",
+   "title": "📈 Ekonomika a trhy",
+   "items": [
+    {
+     "title": "Wall Street uzavřela rok čtvrtým poklesem v řadě",
+     "text": "Trhy jsou dnes kvůli svátku zavřené, poslední seance proběhla 31. prosince. S&P 500 ztratil 0,90 % na 7 265,61 bodu, Dow Jones 0,88 % na 49 520,78 bodu a Nasdaq zhruba 1 %. Za celý rok 2026 si S&P 500 připsal 6,14 %, Nasdaq 5,38 % a Dow 3,03 %, což je nejslabší rok od 2022."
+    },
+    {
+     "title": "Evropské akcie v roce 2026 překonaly USA, pražská burza klesla",
+     "text": "STOXX 600 zakončil rok kolem 662,7 bodu s ročním ziskem asi 12 %, FTSE 100 přidal zhruba 10 % a DAX kolem 8,5 %. Pražský index PX skončil 30. prosince na 2 628,22 bodu a za rok odepsal 2,14 %, včetně dividend však vynesl přibližně 2 %."
+    },
+    {
+     "title": "Ropa prudce zdražila kvůli Íránu",
+     "text": "Brent 31. prosince vzrostl o 7,1 % na 90,33 USD za barel po zprávách o jednání Washingtonu o vojenských možnostech vůči Íránu. Americká WTI zakončila rok na 80,87 USD, za rok 2026 zdražila o 40,8 %."
+    },
+    {
+     "title": "Výnosy amerických dluhopisů rostou, trh čeká vyšší sazby",
+     "text": "Výnos desetiletého dluhopisu USA stoupl 31. prosince na 5,21 % z 5,06 % a dvouletého na 4,99 % z 4,83 %. Trhy podle Kitco přisuzují dalšímu zvýšení sazeb Fedu v lednu pravděpodobnost asi 87 %."
+    },
+    {
+     "title": "Bitcoin vstoupil do roku 2027 pod 50 000 USD",
+     "text": "Bitcoin se dnes pohyboval zhruba mezi 48 300 a 49 500 USD, za 24 hodin ztrácel přibližně 2 až 4 %. Za rok 2026 odepsal asi 43,6 %. Ether se obchodoval kolem 1 620 USD."
+    },
+    {
+     "title": "USA zvyšují cla na kanadská auta z 25 na 35 %",
+     "text": "Vyšší sazba se týká osobních vozů a klíčových dílů, u zboží splňujícího pravidla USMCA jen jejich neamerického obsahu. Premiér Mark Carney označil krok za zcela neodůvodněný a nevyloučil odvetu."
+    }
+   ]
+  }
+ ]
+}
